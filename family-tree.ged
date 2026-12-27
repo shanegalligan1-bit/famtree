@@ -1068,7 +1068,7 @@
 1 NOTE Grew up at Coole; married Jimmy McCormack (after 1950) and moved to Corbally
 1 NOTE Siblings Margaret, Elizabeth, Patrick, Michael and Annie
 1 NOTE Died 1981; buried with Jimmy at Fore
-1 NOTE Family memory of a Plunkett connection to Loughcrew — not yet placed; possibly through her Gilsenan or Donnelly grandmothers
+1 NOTE Family memory of a Plunkett connection to Loughcrew — not yet placed; none of her grandparents or likely great-grandparents found so far is a Plunkett, so the link would be earlier or on a branch still missing
 1 SOUR
 2 TITL Civil birth, Bridget Gilsenan, 11 Jul 1912, Coole (Granard district, entry 48)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-1002832
@@ -1078,6 +1078,9 @@
 1 SOUR
 2 TITL Census of Ireland 1911 — same townlands
 2 NOTE https://downtheroad.dev/census/townland/gortnakillew
+1 SOUR
+2 TITL Dictionary of Irish Biography: St Oliver Plunkett (1625–81)
+2 NOTE https://www.dib.ie/biography/plunkett-st-oliver-a7392
 1 FAMC @F21@
 1 FAMS @F23@
 0 @I50@ INDI
@@ -1391,7 +1394,7 @@
 1 NOTE Married Kelley Shine, 2018
 1 NOTE Siblings Cormac, Niamh and Rory
 1 FAMC @F32@
-1 FAMS @F63@
+1 FAMS @F64@
 0 @I95@ INDI
 1 NAME Kelley /Galligan/
 1 SEX F
@@ -1403,7 +1406,7 @@
 1 NOTE Married Shane in 2018; mother of Bridget and Laura
 1 NOTE Daughter of John Shine and Teresa; granddaughter of John (Seán) Shine of Newmarket, Co. Cork, and Laura Verling of Lakeview, Oregon
 1 FAMC @F26@
-1 FAMS @F63@
+1 FAMS @F64@
 0 @I96@ INDI
 1 NAME William /Shine/
 1 SEX M
@@ -1547,7 +1550,7 @@
 2 TITL Civil birth index, John Shine, 14 June 1920, Kanturk district, mother's surname McCarthy (image not online — later registration)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cibinf-1773540
 1 FAMC @F36@
-1 FAMS @F50@
+1 FAMS @F51@
 0 @I106@ INDI
 1 NAME Laura /Verling/
 1 SEX F
@@ -1565,7 +1568,7 @@
 2 TITL Find a Grave memorial 254297273, Laura Verling Shine (1927–2015), Sunset Park Cemetery, Lakeview
 2 NOTE https://www.findagrave.com/memorial/254297273/laura-shine
 1 FAMC @F37@
-1 FAMS @F50@
+1 FAMS @F51@
 0 @I107@ INDI
 1 NAME John P. /Shine/
 1 SEX M
@@ -1877,18 +1880,49 @@
 1 FAMS @F42@
 1 FAMC @F45@
 0 @I121@ INDI
+1 NAME Patrick /Ronayne/
+1 SEX M
+1 BIRT
+2 PLAC Ballinacrusha, Great Island, Co. Cork
+1 DEAT
+2 DATE 1789
+1 NOTE Gentleman, of Ballinacrusha on Great Island. His will was made on 28 April 1789 and proved on 19 May 1802
+1 NOTE From a published family history of 1917 that quotes the will; we have not read the will itself
+1 SOUR
+2 TITL Frederick W. Knight, 'Notes on the Family of Ronayne or Ronan', Journal of the Cork Historical and Archaeological Society, vol. 23, no. 115 (1917), pp. 142–152
+2 NOTE https://corkhist.ie/wp-content/uploads/jfiles/1917/b1917-027.pdf
+1 FAMS @F46@
+0 @I122@ INDI
+1 NAME Jane /Cashman/
+1 SEX F
+1 BIRT
+2 PLAC Ballinacrusha, Great Island, Co. Cork
+1 DEAT
+2 DATE 12 JUN 1794
+1 NOTE Wife, perhaps second wife, of Patrick Ronayne. She made her will as a widow on 12 June 1794
+1 NOTE From a published family history of 1917 that quotes the will; we have not read the will itself
+1 SOUR
+2 TITL Frederick W. Knight, 'Notes on the Family of Ronayne or Ronan', Journal of the Cork Historical and Archaeological Society, vol. 23, no. 115 (1917), pp. 142–152
+2 NOTE https://corkhist.ie/wp-content/uploads/jfiles/1917/b1917-027.pdf
+1 FAMS @F46@
+0 @I123@ INDI
 1 NAME Anne /Ronayne/
 1 SEX F
 1 BIRT
 2 DATE ABT 1770
-2 PLAC Co. Cork
+2 PLAC Ballinacrusha, Great Island, Co. Cork
 1 NOTE Birth year is an estimate, not from a record
-1 NOTE Named as Dr Bartholomew Verling's mother; sister of John Roche of Aghada's wife or a Roche by marriage — the pedigree calls Bartholomew John Roche's nephew through her
+1 NOTE Daughter of Patrick Ronayne and Jane Cashman of Ballinacrusha, and married to Edward Verling before 12 June 1794, according to a 1917 history of the Ronayne family
+1 NOTE Mother of Dr Bartholomew Verling
 1 SOUR
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
+1 SOUR
+2 TITL Frederick W. Knight, 'Notes on the Family of Ronayne or Ronan', Journal of the Cork Historical and Archaeological Society, vol. 23, no. 115 (1917), pp. 142–152
+2 NOTE https://corkhist.ie/wp-content/uploads/jfiles/1917/b1917-027.pdf
 1 FAMS @F42@
-0 @I122@ INDI
+1 FAMC @F46@
+0 @I124@ INDI
 1 NAME Walter Hervey /Kavanagh/
 1 SEX M
 1 BIRT
@@ -1902,8 +1936,8 @@
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
 1 FAMS @F44@
-1 FAMC @F46@
-0 @I123@ INDI
+1 FAMC @F47@
+0 @I125@ INDI
 1 NAME Dr Walter Kavanagh /Verling/
 1 SEX M
 1 BIRT
@@ -1925,8 +1959,8 @@
 2 TITL Find a Grave memorial 38301531, Francis Kavanaugh Verling (1881–1929), Sunset Park Cemetery, Lakeview — with his 1929 Lake County Examiner obituary
 2 NOTE https://www.findagrave.com/memorial/38301531/francis_kavanaugh-verling
 1 FAMC @F43@
-1 FAMS @F48@
-0 @I124@ INDI
+1 FAMS @F49@
+0 @I126@ INDI
 1 NAME Mary /Malpas/
 1 SEX F
 1 BIRT
@@ -1940,9 +1974,9 @@
 1 SOUR
 2 TITL 1911 census, Garraunawarrig Upper, Newmarket, Co. Cork — house 1: Walter Kavanagh Verling 61, physician and surgeon, married 37 years, 19 children born, 15 living; Mary 57 (England, Church of Ireland); Anabella 30, Laura A. 25, Thomas 14, E
 2 NOTE https://www.census.nationalarchives.ie/pages/1911/Cork/Newmarket/Garraunawarrig_Upper/
-1 FAMC @F47@
-1 FAMS @F48@
-0 @I125@ INDI
+1 FAMC @F48@
+1 FAMS @F49@
+0 @I127@ INDI
 1 NAME Francis Kavanaugh /Verling/
 1 SEX M
 1 BIRT
@@ -1972,8 +2006,8 @@
 2 TITL Lake County Examiner, 17 March 2023, 'Shine and Dillavou are 2023 Grand Wee Leprechauns' — 'Shine is the son of John and Laura Shine … all four of his grandparents were born in County Cork … his grandfather on his mother's side, Francis Kav
 2 NOTE https://www.lakecountyexam.com/lifestyles/shine-and-dillavou-are-2023-grand-wee-leprechauns/article_92a87246-c1e2-11ed-8399-73a5fd24c83a.html
 1 FAMS @F37@
-1 FAMC @F48@
-0 @I126@ INDI
+1 FAMC @F49@
+0 @I128@ INDI
 1 NAME Mary Josephine /O'Keefe/
 1 SEX F
 1 BIRT
@@ -2000,8 +2034,8 @@
 2 TITL Clonfert graveyard: O'Keeffe of Gooseberry Hill headstone (Historic Graves)
 2 NOTE https://historicgraves.com/node/64592
 1 FAMS @F37@
-1 FAMC @F49@
-0 @I127@ INDI
+1 FAMC @F50@
+0 @I129@ INDI
 1 NAME John /Shine/
 1 SEX M
 1 BIRT
@@ -2009,8 +2043,8 @@
 1 NOTE Living — details held by the family
 1 NOTE Son of John (Seán) Shine and Laura Verling; married to Teresa
 1 FAMS @F26@
-1 FAMC @F50@
-0 @I128@ INDI
+1 FAMC @F51@
+0 @I130@ INDI
 1 NAME Teresa /Shine/
 1 SEX F
 1 BIRT
@@ -2018,8 +2052,8 @@
 1 NOTE Living — details held by the family
 1 NOTE Daughter of Howard Hopkins and Velma Klein; raised in Vernonia, Oregon
 1 FAMS @F26@
-1 FAMC @F51@
-0 @I129@ INDI
+1 FAMC @F52@
+0 @I131@ INDI
 1 NAME Howard Keith /Hopkins/
 1 SEX M
 1 BIRT
@@ -2051,9 +2085,9 @@
 1 SOUR
 2 TITL 1950 US census, Oakridge, Lane County, Oregon, ED 20-127, page 17, lines 27–29 (7 April 1950): Marcus A. Hopkins, 50, born Indiana (father born Wales, mother England), railroad; Rose A., 46, born Nebraska; Howard, 19, born Oregon, forester,
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XVR-XLTG
-1 FAMS @F51@
-1 FAMC @F52@
-0 @I130@ INDI
+1 FAMS @F52@
+1 FAMC @F53@
+0 @I132@ INDI
 1 NAME Velma /Hopkins/
 1 SEX F
 1 BIRT
@@ -2062,9 +2096,9 @@
 1 NOTE May have grown up in Oakridge, Oregon; raised her family in Vernonia, Oregon
 1 NOTE Lives in Vancouver, Washington
 1 NOTE Daughter of Robert and Alice — in the records the family name is spelled Cline
-1 FAMS @F51@
-1 FAMC @F53@
-0 @I131@ INDI
+1 FAMS @F52@
+1 FAMC @F54@
+0 @I133@ INDI
 1 NAME Marcus Arelius /Hopkins/
 1 SEX M
 1 BIRT
@@ -2096,9 +2130,12 @@
 1 SOUR
 2 TITL 1910 US census, Elwood (Ward 1), Madison County, Indiana: William T. Hopkins, 42, born Wales; Mariah, 32, born England; Archibald 12, Marcus 10, Edward 8, Gladys 6, Mary 4, Florence — ED 118, image 29 of 34. Census image read: William a rol
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MKPV-P6Y
-1 FAMS @F52@
-1 FAMC @F54@
-0 @I132@ INDI
+1 SOUR
+2 TITL Veterans Administration index: Marcus Arulius Hopkins, born 23 Feb 1900, of Woodlawn, Aliquippa, Pennsylvania (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPTM-YHLV
+1 FAMS @F53@
+1 FAMC @F55@
+0 @I134@ INDI
 1 NAME Rose A. /Hopkins/
 1 SEX F
 1 BIRT
@@ -2109,9 +2146,9 @@
 1 SOUR
 2 TITL 1950 US census, Oakridge, Lane County, Oregon, ED 20-127, page 17, lines 27–29 (7 April 1950): Marcus A. Hopkins, 50, born Indiana (father born Wales, mother England), railroad; Rose A., 46, born Nebraska; Howard, 19, born Oregon, forester,
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XVR-XLTG
-1 FAMS @F52@
-1 FAMC @F55@
-0 @I133@ INDI
+1 FAMS @F53@
+1 FAMC @F56@
+0 @I135@ INDI
 1 NAME William T. /Hopkins/
 1 SEX M
 1 BIRT
@@ -2135,8 +2172,8 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Marcus Arelius Hopkins: born 23 Feb 1900, Atlanta, Hamilton County, Indiana; died 15 Jan 1977; father William T. Hopkins — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KW1-Z6GB
-1 FAMS @F54@
-0 @I134@ INDI
+1 FAMS @F55@
+0 @I136@ INDI
 1 NAME Maria Emily /Aurelius/
 1 SEX F
 1 BIRT
@@ -2159,9 +2196,12 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Marcus Arelius Hopkins: born 23 Feb 1900, Atlanta, Hamilton County, Indiana; died 15 Jan 1977; father William T. Hopkins — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KW1-Z6GB
-1 FAMS @F54@
-1 FAMC @F56@
-0 @I135@ INDI
+1 SOUR
+2 TITL 1881 census, Aberystruth, Monmouthshire: Edward and Eliza Ann Aurelius with Maria Emily, 3 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2WM-TLNJ
+1 FAMS @F55@
+1 FAMC @F57@
+0 @I137@ INDI
 1 NAME Alpheus Jerald /Tucker/
 1 SEX M
 1 BIRT
@@ -2187,9 +2227,9 @@
 1 SOUR
 2 TITL 1930 US census, Timber, Washington County, Oregon, sheet 6A: Marcus A. Hopkins, 27, born Indiana (father Wales, mother England); Rose Anna, 23, born Nebraska; Betty Rose (6) and Helen L. Ellis (4), both born Colorado; Howard K., a few weeks
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XCSF-21N
-1 FAMS @F55@
-1 FAMC @F57@
-0 @I136@ INDI
+1 FAMS @F56@
+1 FAMC @F58@
+0 @I138@ INDI
 1 NAME Rose /Wright/
 1 SEX F
 1 BIRT
@@ -2214,9 +2254,9 @@
 1 SOUR
 2 TITL 1930 US census, Timber, Washington County, Oregon, sheet 6A: Marcus A. Hopkins, 27, born Indiana (father Wales, mother England); Rose Anna, 23, born Nebraska; Betty Rose (6) and Helen L. Ellis (4), both born Colorado; Howard K., a few weeks
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XCSF-21N
-1 FAMS @F55@
-1 FAMC @F58@
-0 @I137@ INDI
+1 FAMS @F56@
+1 FAMC @F59@
+0 @I139@ INDI
 1 NAME Robert Clarence /Cline/
 1 SEX M
 1 BIRT
@@ -2245,9 +2285,9 @@
 1 SOUR
 2 TITL Oregon WWII draft registration, Robert Clarence Cline, Westfir, 16 Feb 1942: born 10 Aug 1902, Dewey County, Oklahoma — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QGZ3-JV6P
-1 FAMS @F53@
-1 FAMC @F59@
-0 @I138@ INDI
+1 FAMS @F54@
+1 FAMC @F60@
+0 @I140@ INDI
 1 NAME Alice E. /Ransdell/
 1 SEX F
 1 BIRT
@@ -2268,9 +2308,9 @@
 1 SOUR
 2 TITL 1940 US census, Westfir, Lane County, Oregon: Robert Kline, 37, born Oklahoma; Alice, 34, born Oregon; Percy, Patricia, Velma, Ralph and Delores, with a lodger, Gilbert Bain, 20, of Oklahoma — ED 20-118, image 20 of 27. Census image read: t
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:VRT9-HZ2
-1 FAMS @F53@
-1 FAMC @F60@
-0 @I139@ INDI
+1 FAMS @F54@
+1 FAMC @F61@
+0 @I141@ INDI
 1 NAME Herbert Taylor /Ransdell/
 1 SEX M
 1 BIRT
@@ -2294,9 +2334,9 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Alice E. Ransdell: born 12 May 1906, Antelope, Oregon; died 16 Apr 1997; parents Herbert T. Ransdell and Mittie Jones — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWR-J8YV
-1 FAMS @F60@
-1 FAMC @F61@
-0 @I140@ INDI
+1 FAMS @F61@
+1 FAMC @F62@
+0 @I142@ INDI
 1 NAME Mittie Jane /Jones/
 1 SEX F
 1 BIRT
@@ -2313,19 +2353,19 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Alice E. Ransdell: born 12 May 1906, Antelope, Oregon; died 16 Apr 1997; parents Herbert T. Ransdell and Mittie Jones — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWR-J8YV
-1 FAMS @F60@
-1 FAMC @F62@
-0 @I141@ INDI
+1 FAMS @F61@
+1 FAMC @F63@
+0 @I143@ INDI
 1 NAME Bridget /Galligan/
 1 SEX F
 1 NOTE Living — details held by the family
-1 FAMC @F63@
-0 @I142@ INDI
+1 FAMC @F64@
+0 @I144@ INDI
 1 NAME Laura /Galligan/
 1 SEX F
 1 NOTE Living — details held by the family
-1 FAMC @F63@
-0 @I143@ INDI
+1 FAMC @F64@
+0 @I145@ INDI
 1 NAME Edward /Aurelius/
 1 SEX M
 1 BIRT
@@ -2335,17 +2375,20 @@
 2 DATE 1915
 1 NOTE Named as Maria's father in the FamilySearch shared family tree (dates 1846–1915)
 1 NOTE Supported by the 1910 census, read from the image: Edward Aurelius, 64, widower, born in England, arrived 1887 and naturalised, lives next door to William and Mariah Hopkins at Elwood, with his son James, 43, a tin plate roller, daughter Sa
-1 NOTE Still amber: no record yet states outright that Maria was his daughter
 1 NOTE The shared tree has him born at Blaina, Monmouthshire, Wales, and dying at Elwood, Indiana — not yet checked
+1 NOTE Maria Emily, 3, is in his household in the 1881 census of Aberystruth, Monmouthshire, where he was a tin bar roller, 35
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
 1 SOUR
 2 TITL 1910 US census, Elwood (Ward 1), Madison County, Indiana: William T. Hopkins, 42, born Wales; Mariah, 32, born England; Archibald 12, Marcus 10, Edward 8, Gladys 6, Mary 4, Florence — ED 118, image 29 of 34. Census image read: William a rol
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MKPV-P6Y
-1 FAMS @F56@
-1 FAMC @F64@
-0 @I144@ INDI
+1 SOUR
+2 TITL 1881 census, Aberystruth, Monmouthshire: Edward and Eliza Ann Aurelius with Maria Emily, 3 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2WM-TLNJ
+1 FAMS @F57@
+1 FAMC @F65@
+0 @I146@ INDI
 1 NAME Elizabeth Ann /Oates/
 1 SEX F
 1 BIRT
@@ -2356,59 +2399,74 @@
 1 NOTE Places, from the shared tree and not yet checked: born at Bryn Mawr in Trefeglwys, Montgomeryshire, Wales; died at Elwood, Pipe Creek Township, Madison, Indiana
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1844–1906
+1 NOTE Edward's wife is Eliza Ann, 35, born at Nantyglo, in the 1881 census. The surname Oates and the birthplace come only from the shared tree, and the census disagrees with the birthplace
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F56@
-1 FAMC @F65@
-0 @I145@ INDI
-1 NAME Samuel Saul /Tucker/
+1 SOUR
+2 TITL 1881 census, Aberystruth, Monmouthshire: Edward and Eliza Ann Aurelius with Maria Emily, 3 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2WM-TLNJ
+1 FAMS @F57@
+1 FAMC @F66@
+0 @I147@ INDI
+1 NAME Samuel Stephen /Tucker/
 1 SEX M
 1 BIRT
-2 DATE ABT 1838
-2 PLAC Illinois
+2 DATE 2 OCT 1838
+2 PLAC Ohio
 1 DEAT
-2 DATE 1918
+2 DATE 29 JAN 1918
 1 NOTE Named as Samuel Tucker, father of the groom, on the 1897 marriage record of Alpheus J. Tucker and Rosa Wright at Boomer Township, Pottawattamie County, Iowa
 1 NOTE His son was born in Illinois about 1865 to an Ohio-born father (1910 census)
 1 NOTE Dates 1838–1918 are from the FamilySearch shared tree, not yet checked
 1 NOTE From the FamilySearch index of the marriage register; the image is not available online
 1 NOTE The shared tree has him born in Ohio and dying at Weston, Pottawattamie County, Iowa — not yet checked
+1 NOTE His marriage of 27 December 1900 in Nebraska, to a later wife, names his parents as Samuel Tucker and Sidney Smith, and his middle name as Stephen, not Saul
 1 SOUR
 2 TITL Marriage of Alpheus J. Tucker, 32, born Illinois, and Rosa Wright, 24, born Iowa — Boomer Township, Pottawattamie County, Iowa, 31 March 1897 (register pp. 208–209); his parents Samuel Tucker and Clarinda Parish, hers Elias Wright and Amand
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XJ64-BLG
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F57@
-1 FAMC @F66@
-0 @I146@ INDI
+1 SOUR
+2 TITL Marriage index, Nebraska, 27 Dec 1900: Samuel Stephen Tucker, born Ohio, son of Samuel Tucker and Sidney Smith (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X58H-WLQ
+1 FAMS @F58@
+1 FAMC @F67@
+0 @I148@ INDI
 1 NAME Clarinda /Parish/
 1 SEX F
 1 BIRT
-2 DATE ABT 1844
-2 PLAC Illinois
+2 DATE 3 FEB 1844
+2 PLAC Canada
 1 DEAT
-2 DATE 1877
+2 DATE 6 MAR 1877
 1 NOTE Named as Clarinda Parish, mother of the groom, on the 1897 marriage record of Alpheus J. Tucker and Rosa Wright
 1 NOTE Born in Illinois, according to her son's 1910 census entry
 1 NOTE Dates 1844–1877 are from the FamilySearch shared tree, not yet checked
 1 NOTE From the FamilySearch index of the marriage register; the image is not available online
 1 NOTE The shared tree has her born at Bastard Township, Leeds County, Canada West (Ontario), and dying in Pottawattamie County, Iowa — not yet checked; her son's 1910 census entry says Illinois
+1 NOTE Aged 5, born in Canada, with Hiram and Anna Parish in the 1850 census, which settles that she was not born in Illinois
 1 SOUR
 2 TITL Marriage of Alpheus J. Tucker, 32, born Illinois, and Rosa Wright, 24, born Iowa — Boomer Township, Pottawattamie County, Iowa, 31 March 1897 (register pp. 208–209); his parents Samuel Tucker and Clarinda Parish, hers Elias Wright and Amand
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XJ64-BLG
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F57@
-1 FAMC @F67@
-0 @I147@ INDI
+1 SOUR
+2 TITL 1850 US census: Hiram and Anna Parish with eight children, among them Clarinda, 5, born Canada (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MZ4X-RFJ
+1 SOUR
+2 TITL Iowa grave registration of Elida Parish, naming his parents as Hiram Parish and Anna Bullard (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QL2J-RVN4
+1 FAMS @F58@
+1 FAMC @F68@
+0 @I149@ INDI
 1 NAME Elias /Wright/
 1 SEX M
 1 BIRT
 2 DATE ABT 1849
-2 PLAC Iowa
+2 PLAC Putnam County, Indiana
 1 DEAT
 2 DATE 1888
 1 NOTE Named as Elias Wright, father of the bride, on the 1897 marriage record of Alpheus J. Tucker and Rosa Wright
@@ -2416,16 +2474,23 @@
 1 NOTE Dates 1849–1888 are from the FamilySearch shared tree, not yet checked
 1 NOTE From the FamilySearch index of the marriage register; the image is not available online
 1 NOTE The shared tree has him born in Putnam County, Indiana, and dying at Honey Creek, Pottawattamie County, Iowa — not yet checked; his daughter's 1910 census entry says Iowa
+1 NOTE Aged 10, born in Indiana, with Ellis and Minasha Wright in the 1860 census
 1 SOUR
 2 TITL Marriage of Alpheus J. Tucker, 32, born Illinois, and Rosa Wright, 24, born Iowa — Boomer Township, Pottawattamie County, Iowa, 31 March 1897 (register pp. 208–209); his parents Samuel Tucker and Clarinda Parish, hers Elias Wright and Amand
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XJ64-BLG
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F58@
-1 FAMC @F68@
-0 @I148@ INDI
-1 NAME Amanda M Jones /Bullard/
+1 SOUR
+2 TITL 1860 US census, Wright Township, Wayne County, Iowa: Ellis and Minasha Wright with Elias, 10 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M82T-H37
+1 SOUR
+2 TITL Marriage index, Pottawattamie County, Iowa, 16 Dec 1868: Elias Wright and Amanda M. Bullard (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QJDS-DMQP
+1 FAMS @F59@
+1 FAMC @F69@
+0 @I150@ INDI
+1 NAME Amanda M. /Jones/
 1 SEX F
 1 BIRT
 2 DATE ABT 1853
@@ -2433,19 +2498,25 @@
 1 DEAT
 2 DATE 1927
 1 NOTE Named as the bride's mother on the 1897 marriage record of Alpheus J. Tucker and Rosa Wright — indexed as 'Amond Jones', that is Amanda Jones
-1 NOTE The second surname Bullard is from the shared tree — presumably a later marriage after Elias Wright died
 1 NOTE Dates 1853–1927 are from the FamilySearch shared tree, not yet checked
 1 NOTE From the FamilySearch index of the marriage register; the image is not available online
 1 NOTE The shared tree has her born in North Carolina and dying in Iowa — not yet checked
+1 NOTE Married Elias Wright as Amanda M. Bullard in 1868. Her Find a Grave page says a Bullard family raised her as an orphan, so Jones was probably her birth name; her second husband was Jesse Graham
 1 SOUR
 2 TITL Marriage of Alpheus J. Tucker, 32, born Illinois, and Rosa Wright, 24, born Iowa — Boomer Township, Pottawattamie County, Iowa, 31 March 1897 (register pp. 208–209); his parents Samuel Tucker and Clarinda Parish, hers Elias Wright and Amand
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XJ64-BLG
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F58@
-1 FAMC @F69@
-0 @I149@ INDI
+1 SOUR
+2 TITL Marriage index, Pottawattamie County, Iowa, 16 Dec 1868: Elias Wright and Amanda M. Bullard (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QJDS-DMQP
+1 SOUR
+2 TITL Find a Grave: Amanda M. Graham, formerly Wright, Rose Hill Cemetery, Missouri Valley, Iowa
+2 NOTE https://www.findagrave.com/memorial/64523860/amanda_m_graham
+1 FAMS @F59@
+1 FAMC @F70@
+0 @I151@ INDI
 1 NAME James /Aurelius/
 1 SEX M
 1 BIRT
@@ -2459,9 +2530,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F64@
-1 FAMC @F70@
-0 @I150@ INDI
+1 FAMS @F65@
+1 FAMC @F71@
+0 @I152@ INDI
 1 NAME Margaret /Edwards/
 1 SEX F
 1 BIRT
@@ -2475,8 +2546,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F64@
-0 @I151@ INDI
+1 FAMS @F65@
+0 @I153@ INDI
 1 NAME James /Oats/
 1 SEX M
 1 BIRT
@@ -2488,8 +2559,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F65@
-0 @I152@ INDI
+1 FAMS @F66@
+0 @I154@ INDI
 1 NAME Sarah /Vaughan/
 1 SEX F
 1 BIRT
@@ -2503,8 +2574,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F65@
-0 @I153@ INDI
+1 FAMS @F66@
+0 @I155@ INDI
 1 NAME Samuel /Tucker/
 1 SEX M
 1 BIRT
@@ -2512,15 +2583,18 @@
 2 PLAC Washington, Pennsylvania
 1 DEAT
 2 DATE 1881
-1 NOTE Places, from the shared tree and not yet checked: born at Washington, Pennsylvania; died at Brimfield, Peoria, Illinois
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1800–1881
+1 NOTE Named as father on his son Samuel Stephen's marriage in 1900
+1 NOTE From an index entry; the original image has not been read
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL Marriage index, Nebraska, 27 Dec 1900: Samuel Stephen Tucker, born Ohio, son of Samuel Tucker and Sidney Smith (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X58H-WLQ
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F66@
-1 FAMC @F71@
-0 @I154@ INDI
+1 FAMS @F67@
+1 FAMC @F72@
+0 @I156@ INDI
 1 NAME Sidney /Smith/
 1 SEX F
 1 BIRT
@@ -2528,14 +2602,17 @@
 2 PLAC Pennsylvania
 1 DEAT
 2 DATE 1853
-1 NOTE Places, from the shared tree and not yet checked: born at Pennsylvania; died at Illinois
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1809–1853
+1 NOTE Named as mother on her son Samuel Stephen's marriage in 1900
+1 NOTE From an index entry; the original image has not been read
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL Marriage index, Nebraska, 27 Dec 1900: Samuel Stephen Tucker, born Ohio, son of Samuel Tucker and Sidney Smith (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X58H-WLQ
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F66@
-0 @I155@ INDI
+1 FAMS @F67@
+0 @I157@ INDI
 1 NAME Hiram A /Parrish/
 1 SEX M
 1 BIRT
@@ -2543,15 +2620,22 @@
 2 PLAC Yonge Township, Leeds, Upper Canada
 1 DEAT
 2 DATE 1854
-1 NOTE Places, from the shared tree and not yet checked: born at Yonge Township, Leeds, Upper Canada; died at Lee, Iowa
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1808–1854
+1 NOTE Aged 45 in the 1850 census with Anna and eight children, including Clarinda, 5
+1 NOTE An Iowa grave record of a son names him and Anna Bullard as parents
+1 NOTE From an index entry; the original image has not been read
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL 1850 US census: Hiram and Anna Parish with eight children, among them Clarinda, 5, born Canada (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MZ4X-RFJ
+1 SOUR
+2 TITL Iowa grave registration of Elida Parish, naming his parents as Hiram Parish and Anna Bullard (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QL2J-RVN4
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F67@
-1 FAMC @F72@
-0 @I156@ INDI
+1 FAMS @F68@
+1 FAMC @F73@
+0 @I158@ INDI
 1 NAME Anna M /Bullard/
 1 SEX F
 1 BIRT
@@ -2559,15 +2643,22 @@
 2 PLAC Delta, Leeds and Grenville, Ontario, Canada
 1 DEAT
 2 DATE 1852
-1 NOTE Places, from the shared tree and not yet checked: born at Delta, Leeds and Grenville, Ontario, Canada; died at Lee, Iowa
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1808–1852
+1 NOTE Aged 43 in the 1850 census with Hiram Parish and their children
+1 NOTE An Iowa grave record of a son names her as Anna Bullard
+1 NOTE From an index entry; the original image has not been read
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL 1850 US census: Hiram and Anna Parish with eight children, among them Clarinda, 5, born Canada (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MZ4X-RFJ
+1 SOUR
+2 TITL Iowa grave registration of Elida Parish, naming his parents as Hiram Parish and Anna Bullard (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QL2J-RVN4
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F67@
-1 FAMC @F73@
-0 @I157@ INDI
+1 FAMS @F68@
+1 FAMC @F74@
+0 @I159@ INDI
 1 NAME Ellis /Wright/
 1 SEX M
 1 BIRT
@@ -2575,15 +2666,18 @@
 2 PLAC Wayne, Kentucky
 1 DEAT
 2 DATE 1877
-1 NOTE Places, from the shared tree and not yet checked: born at Wayne, Kentucky; died at Craig, Holt, Missouri
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1802–1877
+1 NOTE Aged 58, born in Kentucky, in the 1860 census of Wayne County, Iowa, with Minasha and Elias
+1 NOTE From an index entry; the original image has not been read
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL 1860 US census, Wright Township, Wayne County, Iowa: Ellis and Minasha Wright with Elias, 10 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M82T-H37
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F68@
-1 FAMC @F74@
-0 @I158@ INDI
+1 FAMS @F69@
+1 FAMC @F75@
+0 @I160@ INDI
 1 NAME Manasha /Graham/
 1 SEX F
 1 BIRT
@@ -2591,15 +2685,21 @@
 2 PLAC Wayne, Kentucky
 1 DEAT
 2 DATE 1881
-1 NOTE Places, from the shared tree and not yet checked: born at Wayne, Kentucky; died at Craig, Holt, Missouri
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1805–1881
+1 NOTE Named first among the children of his dead daughter Hannah Graham in Levi Hinds's will of 28 August 1817 (image read)
+1 NOTE In the 1860 census she is Minasha Wright, 55, born in Kentucky
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL Will of Levi Hinds, 28 Aug 1817, recorded in Wayne County, Kentucky (probate records, image 96): names the children of his dead daughter Hannah Graham, Manasha first — image read 26 Dec 2026
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GP34-18Z
+1 SOUR
+2 TITL 1860 US census, Wright Township, Wayne County, Iowa: Ellis and Minasha Wright with Elias, 10 (FamilySearch index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M82T-H37
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F68@
-1 FAMC @F75@
-0 @I159@ INDI
+1 FAMS @F69@
+1 FAMC @F76@
+0 @I161@ INDI
 1 NAME Amos /Jones/
 1 SEX M
 1 BIRT
@@ -2610,11 +2710,12 @@
 1 NOTE Places, from the shared tree and not yet checked: born at United States
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1833–1860
+1 NOTE No record found links him to Amanda, who was raised as an orphan
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F69@
-0 @I160@ INDI
+1 FAMS @F70@
+0 @I162@ INDI
 1 NAME Mary /Walters/
 1 SEX F
 1 BIRT
@@ -2625,11 +2726,12 @@
 1 NOTE Places, from the shared tree and not yet checked: born at United States
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1833–1860
+1 NOTE No record found links her to Amanda, who was raised as an orphan
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F69@
-0 @I161@ INDI
+1 FAMS @F70@
+0 @I163@ INDI
 1 NAME Edward /Aurelius/
 1 SEX M
 1 BIRT
@@ -2643,8 +2745,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F70@
-0 @I162@ INDI
+1 FAMS @F71@
+0 @I164@ INDI
 1 NAME Margaret /Watkins/
 1 SEX F
 1 BIRT
@@ -2658,8 +2760,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F70@
-0 @I163@ INDI
+1 FAMS @F71@
+0 @I165@ INDI
 1 NAME John F Tucker /II/
 1 SEX M
 1 BIRT
@@ -2673,9 +2775,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F71@
-1 FAMC @F76@
-0 @I164@ INDI
+1 FAMS @F72@
+1 FAMC @F77@
+0 @I166@ INDI
 1 NAME Catherine /Bartlet/
 1 SEX F
 1 BIRT
@@ -2689,8 +2791,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F71@
-0 @I165@ INDI
+1 FAMS @F72@
+0 @I167@ INDI
 1 NAME Eliada /Parish/
 1 SEX M
 1 BIRT
@@ -2704,9 +2806,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F72@
-1 FAMC @F77@
-0 @I166@ INDI
+1 FAMS @F73@
+1 FAMC @F78@
+0 @I168@ INDI
 1 NAME Catherine /Root/
 1 SEX F
 1 BIRT
@@ -2715,12 +2817,12 @@
 1 NOTE Places, from the shared tree and not yet checked: born at London, England; died at Rideau Lakes Township, Leeds and Grenville, Ontario, Canada
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree gives a birth year of 1782
+1 NOTE The line stops here: the shared tree gave her parents in London, another tree gives a different couple, and neither cites a source
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F72@
-1 FAMC @F78@
-0 @I167@ INDI
+1 FAMS @F73@
+0 @I169@ INDI
 1 NAME Josiah /Bullard/
 1 SEX M
 1 BIRT
@@ -2734,9 +2836,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F73@
+1 FAMS @F74@
 1 FAMC @F79@
-0 @I168@ INDI
+0 @I170@ INDI
 1 NAME Susanna Almira /Sly/
 1 SEX F
 1 BIRT
@@ -2750,8 +2852,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F73@
-0 @I169@ INDI
+1 FAMS @F74@
+0 @I171@ INDI
 1 NAME Jesse John /Wright/
 1 SEX M
 1 BIRT
@@ -2765,9 +2867,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F74@
+1 FAMS @F75@
 1 FAMC @F80@
-0 @I170@ INDI
+0 @I172@ INDI
 1 NAME Doshua /Peyton/
 1 SEX F
 1 BIRT
@@ -2781,9 +2883,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F74@
+1 FAMS @F75@
 1 FAMC @F81@
-0 @I171@ INDI
+0 @I173@ INDI
 1 NAME Gabriel /Graham/
 1 SEX M
 1 BIRT
@@ -2794,43 +2896,50 @@
 1 NOTE Places, from the shared tree and not yet checked: born at Rowan, North Carolina; died at Mercer, Kentucky
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1761–1812
+1 NOTE Levi Hinds's 1817 will gives Hannah's married name as Graham but not her husband's first name, so Gabriel is unproved
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F75@
-0 @I172@ INDI
+1 SOUR
+2 TITL Will of Levi Hinds, 28 Aug 1817, recorded in Wayne County, Kentucky (probate records, image 96): names the children of his dead daughter Hannah Graham, Manasha first — image read 26 Dec 2026
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GP34-18Z
+1 FAMS @F76@
+0 @I174@ INDI
 1 NAME Hannah /Hinds/
 1 SEX F
 1 BIRT
-2 DATE ABT 1765
+2 DATE ABT 1770
 2 PLAC Rowan, North Carolina
 1 DEAT
-2 DATE 1812
-1 NOTE Places, from the shared tree and not yet checked: born at Rowan, North Carolina; died at Wayne, Kentucky
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1765–1812
+2 DATE 28 AUG 1817
+1 NOTE Levi Hinds's will of 28 August 1817 calls her his daughter Hannah Graham, already dead, and names her children: Manasha, Sarah, Linna and Charity (image read)
+1 NOTE All her children were under 18 in 1817, so the shared tree's birth year of 1765 is probably too early
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
 1 SOUR
-2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
-2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F75@
-1 FAMC @F82@
-0 @I173@ INDI
-1 NAME John Tucker /Sr./
-1 SEX M
-1 BIRT
-2 DATE ABT 1731
-2 PLAC Dartmouth, Bristol, Massachusetts
-1 DEAT
-2 DATE 1831
-1 NOTE The tree stops here on purpose. The shared tree gives him Abraham Tucker as father, but Dartmouth records show that the John Tucker born there in 1731 died in 1733
-1 NOTE Places, from the shared tree and not yet checked: born at Dartmouth, Bristol, Massachusetts; died at Hanover Township, Washington, Pennsylvania
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1731–1831
+2 TITL Will of Levi Hinds, 28 Aug 1817, recorded in Wayne County, Kentucky (probate records, image 96): names the children of his dead daughter Hannah Graham, Manasha first — image read 26 Dec 2026
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GP34-18Z
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
 1 FAMS @F76@
-0 @I174@ INDI
+1 FAMC @F82@
+0 @I175@ INDI
+1 NAME John Tucker /Sr./
+1 SEX M
+1 BIRT
+2 DATE ABT 1731
+2 PLAC Maryland (probably)
+1 DEAT
+2 DATE 1831
+1 NOTE The tree stops here on purpose. The shared tree gives him Abraham Tucker as father, but Dartmouth records show that the John Tucker born there in 1731 died in 1733
+1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
+1 NOTE Tree dates: 1731–1831
+1 NOTE An 1893 county history says he came from Maryland before 1770, which rules out the Dartmouth, Massachusetts, birth in the shared tree
+1 SOUR
+2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
+2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
+1 FAMS @F77@
+0 @I176@ INDI
 1 NAME Henrietta /Shipley/
 1 SEX F
 1 BIRT
@@ -2844,24 +2953,25 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F76@
-0 @I175@ INDI
+1 FAMS @F77@
+0 @I177@ INDI
 1 NAME Ezekiel /Parrish/
 1 SEX M
 1 BIRT
 2 DATE ABT 1742
 2 PLAC Canterbury, Windham, Connecticut
 1 DEAT
-2 DATE 1792
+2 DATE 1783
 1 NOTE Places, from the shared tree and not yet checked: born at Canterbury, Windham, Connecticut; died at Halifax, Nova Scotia, Canada
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1742–1792
+1 NOTE A family history site says his estate was being handled in August 1783, so the shared tree's death in 1792 looks wrong
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F77@
+1 FAMS @F78@
 1 FAMC @F83@
-0 @I176@ INDI
+0 @I178@ INDI
 1 NAME Mary /Pennock/
 1 SEX F
 1 BIRT
@@ -2874,32 +2984,8 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F77@
+1 FAMS @F78@
 1 FAMC @F84@
-0 @I177@ INDI
-1 NAME Goodchild /Root/
-1 SEX M
-1 BIRT
-2 DATE ABT 1755
-2 PLAC Covent Garden, London, England
-1 NOTE Places, from the shared tree and not yet checked: baptised at Covent Garden, London, England
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree gives a birth year of 1755
-1 SOUR
-2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
-2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F78@
-0 @I178@ INDI
-1 NAME Catharine /Millner/
-1 SEX F
-1 BIRT
-2 DATE ABT 1756
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree gives a birth year of 1756
-1 SOUR
-2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
-2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
-1 FAMS @F78@
 0 @I179@ INDI
 1 NAME Sea Capt. Josiah /Bullard/
 1 SEX M
@@ -3004,9 +3090,11 @@
 2 PLAC Morristown, Morris Township, Morris, New Jersey
 1 DEAT
 2 DATE 1817
-1 NOTE Places, from the shared tree and not yet checked: born at Morristown, Morris Township, Morris, New Jersey; died at Knox, Tennessee
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1742–1817
+1 NOTE His will of 28 August 1817, recorded in Wayne County, Kentucky, names sons Joseph, Levi and John, daughters Ruth, Sarah and Rhoda, and the children of his dead daughter Hannah Graham (image read)
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
+1 SOUR
+2 TITL Will of Levi Hinds, 28 Aug 1817, recorded in Wayne County, Kentucky (probate records, image 96): names the children of his dead daughter Hannah Graham, Manasha first — image read 26 Dec 2026
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GP34-18Z
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
@@ -3020,13 +3108,15 @@
 2 PLAC Rowan, Bladen, North Carolina
 1 DEAT
 2 DATE 1819
-1 NOTE An account outside the shared tree also supports the link to her parents; we have not read the original records
-1 NOTE Places, from the shared tree and not yet checked: born at Rowan, Bladen, North Carolina; died at Morris Township, Morris, New Jersey
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1746–1819
+1 NOTE This is the weak link in the long line. Nothing found shows that Levi Hinds's wife was Sarah Oliphant, or that she was a daughter of Ephraim Oliphant and Sarah Stout
+1 NOTE Everyone above her on this line, back to the Throckmortons and Cornwallises, depends on that unproved step
+1 NOTE Other dates and places are from the FamilySearch shared tree, not yet checked
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Howard Keith Hopkins (LV6R-CR4), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/LV6R-CR4
+1 SOUR
+2 TITL WikiTree: Freegift Stout, describing his will and 1768 codicil
+2 NOTE https://www.wikitree.com/wiki/Stout-4703
 1 FAMS @F82@
 1 FAMC @F90@
 0 @I187@ INDI
@@ -3047,7 +3137,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F59@
+1 FAMS @F60@
 1 FAMC @F91@
 0 @I188@ INDI
 1 NAME Hattie Jane /Brannum/
@@ -3067,7 +3157,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F59@
+1 FAMS @F60@
 1 FAMC @F92@
 0 @I189@ INDI
 1 NAME Volney /Cline/
@@ -3156,7 +3246,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F61@
+1 FAMS @F62@
 0 @I194@ INDI
 1 NAME Ann Eliza /Heacock/
 1 SEX F
@@ -3178,7 +3268,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F61@
+1 FAMS @F62@
 1 FAMC @F97@
 0 @I195@ INDI
 1 NAME Alvin Pierce /Jones/
@@ -3194,7 +3284,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F62@
+1 FAMS @F63@
 1 FAMC @F98@
 0 @I196@ INDI
 1 NAME Elizabeth Saltana /Kelsey/
@@ -3210,7 +3300,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
-1 FAMS @F62@
+1 FAMS @F63@
 1 FAMC @F99@
 0 @I197@ INDI
 1 NAME William /Cline/
@@ -4232,7 +4322,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
-1 FAMS @F47@
+1 FAMS @F48@
 1 FAMC @F148@
 0 @I263@ INDI
 1 NAME Anne /Brookes/
@@ -4246,7 +4336,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
-1 FAMS @F47@
+1 FAMS @F48@
 1 FAMC @F149@
 0 @I264@ INDI
 1 NAME Mary /Nowlan/
@@ -4334,7 +4424,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
-1 FAMS @F46@
+1 FAMS @F47@
 1 FAMC @F152@
 0 @I270@ INDI
 1 NAME Lady Frances /Butler/
@@ -4348,7 +4438,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
-1 FAMS @F46@
+1 FAMS @F47@
 1 FAMC @F153@
 0 @I271@ INDI
 1 NAME Edward /Newland/
@@ -4534,7 +4624,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Mary Josephine O'Keeffe (G6VY-KQS), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-KQS
-1 FAMS @F49@
+1 FAMS @F50@
 1 FAMC @F162@
 0 @I283@ INDI
 1 NAME Julia /O'Keeffe/
@@ -4556,7 +4646,7 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Mary Josephine O'Keeffe (G6VY-KQS), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-KQS
-1 FAMS @F49@
+1 FAMS @F50@
 1 FAMC @F163@
 0 @I284@ INDI
 1 NAME Jeremiah /O'Keeffe/
@@ -16993,8 +17083,8 @@
 1 CHIL @I56@
 1 CHIL @I71@
 0 @F26@ FAM
-1 HUSB @I127@
-1 WIFE @I128@
+1 HUSB @I129@
+1 WIFE @I130@
 1 CHIL @I57@
 1 CHIL @I61@
 1 CHIL @I65@
@@ -17059,8 +17149,8 @@
 1 CHIL @I104@
 1 CHIL @I105@
 0 @F37@ FAM
-1 HUSB @I125@
-1 WIFE @I126@
+1 HUSB @I127@
+1 WIFE @I128@
 1 CHIL @I106@
 0 @F38@ FAM
 1 HUSB @I110@
@@ -17080,15 +17170,15 @@
 1 CHIL @I116@
 0 @F42@ FAM
 1 HUSB @I120@
-1 WIFE @I121@
+1 WIFE @I123@
 1 CHIL @I117@
 0 @F43@ FAM
 1 HUSB @I117@
 1 WIFE @I119@
 1 CHIL @I118@
-1 CHIL @I123@
+1 CHIL @I125@
 0 @F44@ FAM
-1 HUSB @I122@
+1 HUSB @I124@
 1 WIFE @I264@
 1 CHIL @I119@
 0 @F45@ FAM
@@ -17096,110 +17186,110 @@
 1 WIFE @I360@
 1 CHIL @I120@
 0 @F46@ FAM
+1 HUSB @I121@
+1 WIFE @I122@
+1 CHIL @I123@
+0 @F47@ FAM
 1 HUSB @I269@
 1 WIFE @I270@
-1 CHIL @I122@
-0 @F47@ FAM
-1 HUSB @I262@
-1 WIFE @I263@
 1 CHIL @I124@
 0 @F48@ FAM
-1 HUSB @I123@
-1 WIFE @I124@
-1 CHIL @I125@
+1 HUSB @I262@
+1 WIFE @I263@
+1 CHIL @I126@
 0 @F49@ FAM
+1 HUSB @I125@
+1 WIFE @I126@
+1 CHIL @I127@
+0 @F50@ FAM
 1 HUSB @I282@
 1 WIFE @I283@
-1 CHIL @I126@
-0 @F50@ FAM
+1 CHIL @I128@
+0 @F51@ FAM
 1 HUSB @I105@
 1 WIFE @I106@
-1 CHIL @I127@
-0 @F51@ FAM
-1 HUSB @I129@
-1 WIFE @I130@
-1 CHIL @I128@
+1 CHIL @I129@
 0 @F52@ FAM
 1 HUSB @I131@
 1 WIFE @I132@
-1 CHIL @I129@
-0 @F53@ FAM
-1 HUSB @I137@
-1 WIFE @I138@
 1 CHIL @I130@
-0 @F54@ FAM
+0 @F53@ FAM
 1 HUSB @I133@
 1 WIFE @I134@
 1 CHIL @I131@
+0 @F54@ FAM
+1 HUSB @I139@
+1 WIFE @I140@
+1 CHIL @I132@
 0 @F55@ FAM
 1 HUSB @I135@
 1 WIFE @I136@
-1 CHIL @I132@
+1 CHIL @I133@
 0 @F56@ FAM
-1 HUSB @I143@
-1 WIFE @I144@
+1 HUSB @I137@
+1 WIFE @I138@
 1 CHIL @I134@
 0 @F57@ FAM
 1 HUSB @I145@
 1 WIFE @I146@
-1 CHIL @I135@
+1 CHIL @I136@
 0 @F58@ FAM
 1 HUSB @I147@
 1 WIFE @I148@
-1 CHIL @I136@
-0 @F59@ FAM
-1 HUSB @I187@
-1 WIFE @I188@
 1 CHIL @I137@
-0 @F60@ FAM
-1 HUSB @I139@
-1 WIFE @I140@
-1 CHIL @I138@
-0 @F61@ FAM
-1 HUSB @I193@
-1 WIFE @I194@
-1 CHIL @I139@
-0 @F62@ FAM
-1 HUSB @I195@
-1 WIFE @I196@
-1 CHIL @I140@
-0 @F63@ FAM
-1 HUSB @I94@
-1 WIFE @I95@
-1 CHIL @I141@
-1 CHIL @I142@
-0 @F64@ FAM
+0 @F59@ FAM
 1 HUSB @I149@
 1 WIFE @I150@
+1 CHIL @I138@
+0 @F60@ FAM
+1 HUSB @I187@
+1 WIFE @I188@
+1 CHIL @I139@
+0 @F61@ FAM
+1 HUSB @I141@
+1 WIFE @I142@
+1 CHIL @I140@
+0 @F62@ FAM
+1 HUSB @I193@
+1 WIFE @I194@
+1 CHIL @I141@
+0 @F63@ FAM
+1 HUSB @I195@
+1 WIFE @I196@
+1 CHIL @I142@
+0 @F64@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
 1 CHIL @I143@
+1 CHIL @I144@
 0 @F65@ FAM
 1 HUSB @I151@
 1 WIFE @I152@
-1 CHIL @I144@
+1 CHIL @I145@
 0 @F66@ FAM
 1 HUSB @I153@
 1 WIFE @I154@
-1 CHIL @I145@
+1 CHIL @I146@
 0 @F67@ FAM
 1 HUSB @I155@
 1 WIFE @I156@
-1 CHIL @I146@
+1 CHIL @I147@
 0 @F68@ FAM
 1 HUSB @I157@
 1 WIFE @I158@
-1 CHIL @I147@
+1 CHIL @I148@
 0 @F69@ FAM
 1 HUSB @I159@
 1 WIFE @I160@
-1 CHIL @I148@
+1 CHIL @I149@
 0 @F70@ FAM
 1 HUSB @I161@
 1 WIFE @I162@
-1 CHIL @I149@
+1 CHIL @I150@
 0 @F71@ FAM
 1 HUSB @I163@
 1 WIFE @I164@
-1 CHIL @I153@
+1 CHIL @I151@
 0 @F72@ FAM
 1 HUSB @I165@
 1 WIFE @I166@
@@ -17207,19 +17297,19 @@
 0 @F73@ FAM
 1 HUSB @I167@
 1 WIFE @I168@
-1 CHIL @I156@
+1 CHIL @I157@
 0 @F74@ FAM
 1 HUSB @I169@
 1 WIFE @I170@
-1 CHIL @I157@
+1 CHIL @I158@
 0 @F75@ FAM
 1 HUSB @I171@
 1 WIFE @I172@
-1 CHIL @I158@
+1 CHIL @I159@
 0 @F76@ FAM
 1 HUSB @I173@
 1 WIFE @I174@
-1 CHIL @I163@
+1 CHIL @I160@
 0 @F77@ FAM
 1 HUSB @I175@
 1 WIFE @I176@
@@ -17227,31 +17317,31 @@
 0 @F78@ FAM
 1 HUSB @I177@
 1 WIFE @I178@
-1 CHIL @I166@
+1 CHIL @I167@
 0 @F79@ FAM
 1 HUSB @I179@
 1 WIFE @I180@
-1 CHIL @I167@
+1 CHIL @I169@
 0 @F80@ FAM
 1 HUSB @I181@
 1 WIFE @I182@
-1 CHIL @I169@
+1 CHIL @I171@
 0 @F81@ FAM
 1 HUSB @I183@
 1 WIFE @I184@
-1 CHIL @I170@
+1 CHIL @I172@
 0 @F82@ FAM
 1 HUSB @I185@
 1 WIFE @I186@
-1 CHIL @I172@
+1 CHIL @I174@
 0 @F83@ FAM
 1 HUSB @I361@
 1 WIFE @I362@
-1 CHIL @I175@
+1 CHIL @I177@
 0 @F84@ FAM
 1 HUSB @I363@
 1 WIFE @I364@
-1 CHIL @I176@
+1 CHIL @I178@
 0 @F85@ FAM
 1 HUSB @I365@
 1 CHIL @I179@
