@@ -633,6 +633,9 @@
 1 SOUR
 2 TITL Baptism index: William Gilshenan, May 1808, Mayne — parents Thomas Gilshenan and Anny Murray
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6JBV-TXZC
+1 SOUR
+2 TITL Civil death record (image read): William Gilsenan, 8 February 1874, Coole — married, 70, farmer; informant Patrick Gilsenan, his mark, present at death
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7514279
 1 FAMS @F23@
 0 @I28@ INDI
 1 NAME Margaret /Curren/
@@ -687,10 +690,14 @@
 1 BIRT
 2 DATE ABT 1808
 2 PLAC Mullagh, near Coole, Co. Westmeath
+1 DEAT
+2 DATE 1864
 1 NOTE Very probably Patrick Donnelly's mother: she and Francis Donnelly had Elizabeth baptised in December 1830 and John in February 1833
 1 NOTE Francis was the only Donnelly holding land at Mullagh in 1854, and four Halton households — Nicholas, Owen, Philip and Thomas — held land in the same townland
 1 NOTE Birth year is an estimate, not from a record
 1 NOTE Two more children were baptised at Castlepollard: Biddy in 1837 and Anne in 1840. A son Thomas emigrated and named both parents when he married in Milwaukee, Wisconsin, in 1869 (indexes)
+1 NOTE She died before 1864, when civil registration began: Francis was already a widower when he died in March 1874, and no Bridget Donnelly death in the Granard district between 1864 and 1874 fits her
+1 NOTE That closes this line of enquiry — there is no civil death record to find
 1 SOUR
 2 TITL Mayne (Coole) Catholic baptisms: Elizabeth, 12 Dec 1830, and John, Feb 1833, of Francis Donnelly and Bridget Halton (NLI microfilm 04167/09, images 54 and 72)
 2 NOTE https://registers.nli.ie/pages/vtls000635121_054
@@ -709,6 +716,9 @@
 1 SOUR
 2 TITL Baptism index: Bridget Halton, 9 Mar 1803, Mayne
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KXH-HG5V
+1 SOUR
+2 TITL Civil death record (image read): Francis Donnelly, 27 March 1874, Mullagh — widower, 77, farmer; informant his son Patrick Donnelly
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7503995
 1 FAMC @F12@
 1 FAMS @F24@
 0 @I32@ INDI
@@ -811,6 +821,8 @@
 1 BIRT
 2 DATE 23 SEP 1807
 2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE 17 NOV 1870
 1 NOTE The 1829 tithe book lists John and Peter McCormick at Corbally — the generation before him, though neither is named as his father
 1 NOTE A lead for his wife: a Michael McCormick and Mary Reilly baptised Catherine (February 1836), James (7 July 1838) and Anne (5 August 1842) in the Collinstown and Fore register. Terence would fit the gap between James and Anne, but his own ba
 1 NOTE Birth year is an estimate, not from a record
@@ -832,6 +844,9 @@
 1 SOUR
 2 TITL Baptism index: Mich'l McCormick, 23 Sep 1807, Collinstown — parents John McCormick and Mary Fay
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KTH-LSSY
+1 SOUR
+2 TITL Civil death record (image read): Michael McCormick, 17 November 1870, Corbally — married, 70, farmer; reported by the County Westmeath coroner after an inquest
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7362008
 1 FAMC @F13@
 1 FAMS @F17@
 0 @I38@ INDI
@@ -858,12 +873,17 @@
 1 NOTE Died at Hilltown on 26 January 1869, aged 40 — the only James Fitzpatrick death indexed in Delvin district between 1865 and 1874
 1 NOTE This explains the farm: Catherine was at Hilltown as a widow and farmer when she married Terence McCormack in 1874, so the land came through James
 1 NOTE Index entries only
+1 NOTE His death record image was read: he died 26 January 1869 at Hilltown, married, aged 40, a farmer, of disease of the stomach over two years
+1 NOTE The informant was John Reilly, by his mark, present at the death, at Hilltown — Catherine's father. This proves John Reilly was alive in January 1869 and living at Hilltown
 1 SOUR
 2 TITL Marriage index: James Fitzpatrick and Catherine Rielly, 11 May 1865, Collinstown
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QGV8-YYHC
 1 SOUR
 2 TITL Death index: James Fitzpatrick, aged 40, 26 Jan 1869, Hilltown, Co. Westmeath (Delvin district)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPTF-NVBZ
+1 SOUR
+2 TITL Civil death record (image read): James Fitzpatrick, 26 January 1869, Hilltown — married, 40, farmer; informant John Reilly, his mark, present at death
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-8318800
 1 FAMC @F14@
 1 FAMS @F15@
 0 @I40@ INDI
@@ -958,15 +978,16 @@
 1 NAME Andrew /McCormick/
 1 SEX M
 1 BIRT
-2 DATE ABT 1846
+2 DATE ABT 1840
 2 PLAC Ballinacree, Killeagh, Co. Meath
 1 DEAT
-2 DATE 1911
+2 DATE 4 JAN 1923
 1 NOTE Farmer, Ballinacree
 1 NOTE Married Mary Gilsenan at Mount Nugent chapel, 27 Nov 1874, aged 28; father Michael McCormick, farmer
 1 NOTE Census: 60 in 1901 with wife Maria 46; 69 and widowed in 1911 with daughter Julia
 1 NOTE A rival fit: an Andrew McCormick was baptised at Castlepollard on 5 May 1841, son of Michael McCormick and Mary Merriman (index). That matches his census ages better than his marriage age, so Anne Reilly as his mother is less certain than i
 1 NOTE In the 1911 census he is 69, a widowed farmer at Killeagh, and born in Co. WESTMEATH — which points away from Ballinacree in Meath and towards the Castlepollard baptism of 1841. The 1901 census says Co. Meath. The two disagree, so his paren
+1 NOTE His death record was read: he died 4 January 1923 at Ballinacree, a widower of 83, a farmer, of senile decay
 1 SOUR
 2 TITL Civil marriage, Andrew McCormick and Mary Gilsenan, Mount Nugent chapel, 27 Nov 1874 (Ballyjamesduff district, entry 22)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2832744
@@ -985,6 +1006,12 @@
 1 SOUR
 2 TITL Census of Ireland 1911 — Andrew McCormick, 69, widowed farmer, Killeagh, Co. Meath, born Co. Westmeath
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QYRQ-NN3Z
+1 SOUR
+2 TITL Civil death record (image read): Andrew McCormick, 4 January 1923, Ballinacree — widower, 83, farmer
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-3293100
+1 SOUR
+2 TITL Civil death record (image read): Michael McCormack, 12 March 1874, Ballinacree — married, 70, farmer; informant Andrew McCormick, present at death
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7535679
 1 FAMC @F18@
 1 FAMS @F21@
 0 @I45@ INDI
@@ -994,10 +1021,12 @@
 2 DATE ABT 1851
 2 PLAC Co. Meath, then Ballinacree
 1 DEAT
-2 DATE 1901
+2 DATE 3 SEP 1907
 1 NOTE Daughter of Hugh Gilsenan, farmer
 1 NOTE Aged 23 at her 1874 marriage; 46 in the 1901 census as 'Maria'
 1 NOTE Family memory independently recalled that Bridget's mother was a Gilsenan
+1 NOTE Her death record was read: she died 3 September 1907 at Ballinacree, married, aged 57, a farmer's wife, of fatty degeneration of the heart. The clerk wrote her name as Maria
+1 NOTE The informant was Bridget McCormack — her own daughter
 1 SOUR
 2 TITL Civil marriage, Andrew McCormick and Mary Gilsenan, Mount Nugent chapel, 27 Nov 1874 (Ballyjamesduff district, entry 22)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2832744
@@ -1007,6 +1036,9 @@
 1 SOUR
 2 TITL Census of Ireland 1901 — Cuttragh and Corfeehone (Cavan); Carrickmore, Ballyhaise; Ballynacree (Meath); Hammondstown or Tonaghmore, Hiltown DED (Westmeath)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Civil death record (image read): Maria Gilsenan, 3 September 1907, Ballinacree — married, 57; informant Bridget McCormack
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4925718
 1 FAMC @F19@
 1 FAMS @F21@
 0 @I46@ INDI
@@ -1015,10 +1047,14 @@
 1 BIRT
 2 DATE ABT 1810
 2 PLAC Ballinacree, Co. Meath
+1 DEAT
+2 DATE 12 MAR 1874
 1 NOTE Birth year is an estimate, worked back from the children's ages (Andrew b. c.1846; in Griffith's Valuation 1854), not from a record
 1 NOTE Farmer; named as father on Andrew's 1874 marriage record
 1 NOTE The only McCormick occupier in Killeagh parish in Griffith's Valuation (c.1854), at Ballynacree — almost certainly the same man, holding the farm Andrew later farmed
 1 NOTE A Michael McCormick married Anne Reilly in this parish on 24 September 1833 and had children baptised from 1840 to 1845; no other Michael McCormick couple was seen there (register images read)
+1 NOTE His death record was read: he died 12 March 1874 at Ballinacree, married, aged 70, a farmer, of old age with no medical attendant
+1 NOTE The informant was Andrew McCormick, present at the death, at Ballinacree — his son
 1 SOUR
 2 TITL Civil marriage, Andrew McCormick and Mary Gilsenan, Mount Nugent chapel, 27 Nov 1874 (Ballyjamesduff district, entry 22)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2832744
@@ -1031,6 +1067,9 @@
 1 SOUR
 2 TITL Kilbride and Mountnugent Catholic baptisms to Michael McCormick and Anne Reilly: Mary, 9 Aug 1840; twins Michael and Bridget, 4 Feb 1843; Simon, 6 Apr 1845 (NLI microfilm 04172/08, images 42, 52 and 60)
 2 NOTE https://registers.nli.ie/pages/vtls000635219_042
+1 SOUR
+2 TITL Civil death record (image read): Michael McCormack, 12 March 1874, Ballinacree — married, 70, farmer; informant Andrew McCormick, present at death
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7535679
 1 FAMS @F18@
 0 @I47@ INDI
 1 NAME Bridget /McCabe/
@@ -1052,12 +1091,15 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1820
-2 PLAC Co. Meath
+2 PLAC Moate, Oldcastle district, Co. Meath
+1 DEAT
+2 DATE 10 NOV 1902
 1 NOTE Birth year is an estimate, worked back from the children's ages (Mary b. c.1851), not from a record
 1 NOTE Farmer; named as father on Mary's 1874 marriage record
 1 NOTE Anne Gilsenan, probably a daughter, witnessed it
 1 NOTE Probably the Hugh Gilsenan whose wife was Bridget McCabe, with children baptised at Kilbride in 1854 and born in Oldcastle district in 1865
 1 NOTE No baptism found for him in Co. Meath between 1810 and 1832; the Kilbride register does not open until 1832
+1 NOTE Probably died 10 November 1902 at Moate in the Oldcastle district, a widower of 82, a farmer, of senile decay. The informant was another Hugh Gilsenan of Moate, present at the death — probably a son
 1 SOUR
 2 TITL Civil marriage, Andrew McCormick and Mary Gilsenan, Mount Nugent chapel, 27 Nov 1874 (Ballyjamesduff district, entry 22)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2832744
@@ -1067,6 +1109,9 @@
 1 SOUR
 2 TITL Birth index: Julia, daughter of Hugh Gilsenan and Bridget McCabe, 4 Jun 1865, Oldcastle
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:FRHP-RFV
+1 SOUR
+2 TITL Civil death record (image read): Hugh Gilsenan, 10 November 1902, Moate, Oldcastle district — widower, 82, farmer
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-8630860
 1 FAMS @F19@
 0 @I49@ INDI
 1 NAME James /McCormack/
@@ -1192,8 +1237,10 @@
 1 NAME Patrick /Gilsenan/
 1 SEX M
 1 BIRT
-2 DATE ABT 1835
+2 DATE ABT 1831
 2 PLAC Coole, Co. Westmeath
+1 DEAT
+2 DATE 13 APR 1904
 1 NOTE Birth year is an estimate, worked back from the children's ages (Michael b. 1867), not from a record
 1 NOTE Farmer at Coole; named as father on Michael Gilsenan's 1905 marriage record
 1 NOTE Wife Margaret Moran — a daughter born to them at Coole on 29 March 1874 (registered unnamed, by Patrick's mark)
@@ -1215,6 +1262,9 @@
 1 SOUR
 2 TITL Griffith's Valuation, parish of Mayne, Co. Westmeath (c.1854): William Gilshinan (three holdings) and James Gilshinan at Coole; Nicholas and Thomas at Simonstown
 2 NOTE https://www.askaboutireland.ie/griffith-valuation/index.xml?action=doNameSearch&familyname=Gils&countyname=Westmeath&wildcard=1
+1 SOUR
+2 TITL Civil death record (image read): Patrick Gilsenan, 13 April 1904, Coole — widower, 73, farmer; informant Michael Gilsenan, his mark, son of deceased
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4702537
 1 FAMC @F23@
 1 FAMS @F27@
 0 @I56@ INDI
@@ -1275,16 +1325,21 @@
 2 DATE ABT 1845
 2 PLAC Street area, Co. Westmeath; then Mullagh
 1 DEAT
-2 DATE 1901
+2 DATE 9 JUL 1894
 1 NOTE Aged 25, spinster, farmer's daughter, when she married Patrick Donnelly at Street chapel on 13 January 1870; her residence 'Caralana' (Corralanna); father Michael Early, farmer
 1 NOTE Mother of Mary Donnelly (b. 1 Oct 1873) and at least Francis and Lizzie
 1 NOTE Dead by 1901, when Patrick is a widower
+1 NOTE Her death record was read: she died 9 July 1894 at Mullagh, aged 52, a farmer's wife, of cancer over two years
+1 NOTE The informant was her husband Patrick Donnelly, by his mark
 1 SOUR
 2 TITL Civil marriage, Patrick Donnelly (35, farmer, Mullagh; father Francis Donnelly, farmer) and Elizabeth Early (25, farmer's daughter, of 'Caralana'; father Michael Early, farmer), RC chapel of Street, 13 Jan 1870 (Granard district, Coolamber 
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2720743
 1 SOUR
 2 TITL Civil birth, Mary Donnelly, 1 Oct 1873, Mullagh — father Patrick Donnelly, farmer; mother Eliza formerly Early (Granard district, Coole registrar, entry 412)
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cibi-10700791
+1 SOUR
+2 TITL Civil death record (image read): Eliza Donnelly, 9 July 1894, Mullagh — 52, farmer's wife; informant her husband Patrick Donnelly, his mark
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-3983914
 1 FAMC @F25@
 1 FAMS @F28@
 0 @I59@ INDI
@@ -1325,6 +1380,8 @@
 1 BIRT
 2 DATE 19 JUL 1799
 2 PLAC Mullagh, Lickbla parish (near Coole), Co. Westmeath
+1 DEAT
+2 DATE 27 MAR 1874
 1 NOTE Birth year is an estimate, not from a record
 1 NOTE Farmer; named as Patrick Donnelly's father on the 1870 marriage record
 1 NOTE Griffith's Valuation (c.1854): Francis Donnelly, occupier at Mullagh, parish of Lickbla — the only Donnelly in the townland, among Haltons, Tevlins and Kiernans
@@ -1349,14 +1406,19 @@
 1 SOUR
 2 TITL Baptism index: Fran Donelly, 19 Jul 1799, Mayne — parents Pat Donelly and B. Kainan
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6VB3-5YH8
+1 SOUR
+2 TITL Civil death record (image read): Francis Donnelly, 27 March 1874, Mullagh — widower, 77, farmer; informant his son Patrick Donnelly
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7503995
 1 FAMS @F24@
 1 FAMC @F26@
 0 @I62@ INDI
 1 NAME Michael /Early/
 1 SEX M
 1 BIRT
-2 DATE ABT 1795
+2 DATE ABT 1802
 2 PLAC Corralanna (Coolalanna), Street parish, Co. Westmeath
+1 DEAT
+2 DATE 13 MAY 1877
 1 NOTE Birth year is an estimate, not from a record
 1 NOTE Farmer; named as Elizabeth Early's father on the 1870 marriage record, which gives her residence as 'Caralana' — Corralanna (register image read 15 Nov 2026)
 1 NOTE Griffith's Valuation (c.1854), parish of Street: Michael Early and Peter Early at Corralanna; Peters at Clonmore and Milkernagh, Edward at Kilshallow, Catherine at Correaly. Michael of Corralanna is the only Michael Early in the parish, and
@@ -1381,6 +1443,9 @@
 1 SOUR
 2 TITL Baptism index: Catherine Early, 1 Jul 1821, Streete — parents Michael Early and Anne Reilly
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6BXH-9ND2
+1 SOUR
+2 TITL Civil death record (image read): Michael Early, 13 May 1877, Corralanna — married, 75, farmer; informant James Early of Corralanna
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7760722
 1 FAMS @F25@
 0 @I63@ INDI
 1 NAME Michael /Gilsenan/
