@@ -943,6 +943,11 @@ body:not(.fan) .rings{display:none}
 .modal{position:fixed;inset:0;background:rgba(29,51,40,.55);z-index:50;display:grid;place-items:center;padding:16px}
 .modal[hidden]{display:none}
 .llcard{background:var(--panel);color:var(--fg);border:1px solid var(--rule);border-radius:16px;width:min(560px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;overflow:hidden}
+.dccard{width:min(760px,100%)}.dcsearch{padding:6px 18px}.dcsearch input{width:100%;box-sizing:border-box;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:9px 14px}
+#dc-list{overflow-y:auto;flex:1;min-height:0;padding:4px 18px 18px}#dc-list details{border-top:1px solid var(--rule)}#dc-list details:first-child{border-top:0}
+#dc-list summary{cursor:pointer;padding:12px 0;font-weight:600}#dc-list summary span{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:6px}
+.dcitem{padding:0 0 14px}.dcitem>a{color:var(--accent);line-height:1.45;overflow-wrap:anywhere}.dcitem .who{font-size:.85rem;color:var(--muted);margin-top:3px}.dcitem .who button{font:inherit;background:none;border:0;padding:4px 0;color:var(--fg);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.drawer ul.dcp,.dcp{list-style:none;padding:0;margin:4px 0 12px}.drawer .dcp li,.dcp li{margin:0 0 6px}.dcp a span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.dcp .more{font:inherit;font-size:.85rem;background:none;border:0;color:var(--accent);cursor:pointer;padding:6px 0}.dcp a{display:block;border:1px solid var(--rule);border-radius:10px;padding:8px 11px;text-decoration:none;color:var(--fg);font-size:.88rem;line-height:1.4;overflow-wrap:anywhere}.dcp a:hover,.dcp a:focus-visible{border-color:var(--accent)}.dcp a b{display:block;color:var(--accent);font-size:.8rem;font-weight:600}
 .llhead{display:flex;justify-content:space-between;gap:12px;padding:16px 18px 6px}.llhead h2{margin:0;font-size:1.3rem}.llhead p{margin:4px 0 0;color:var(--muted);font-size:.88rem}
 .llx{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;min-width:40px;height:40px;flex:none}
 .llpick{display:flex;align-items:center;gap:8px;padding:6px 18px;font-size:.9rem;color:var(--muted)}.llpick select{flex:1;min-width:0;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:7px 12px}
@@ -1084,7 +1089,7 @@ h2{font-size:1.5rem}
         <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
         <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span>
         <span class="zoomctl"><button id="zin" aria-label="Zoom in">＋</button> <button id="zout" aria-label="Zoom out">－</button> <button id="zfit" title="Shrink to see everything">Overview</button><button id="zhome" title="Back to the default size">Reset</button> <span class="eyebrow" id="zlvl">100%</span></span>
-        <button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
+        <button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="dc-open" class="btn ghost sm">Documents</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
         <span class="spacer"></span>
         <div class="legend"><span><i class="sw rec"></i>From a record</span><span><i class="sw hyp"></i>Family account, lead or best guess</span><span><i class="sw liv"></i>Living</span><span id="legend-hint" hidden></span></div>
       </div>
@@ -1187,7 +1192,7 @@ h2{font-size:1.5rem}
   <div class="tscroll"><table id="ptable"><thead><tr><th>Person</th><th>Born</th><th>Died</th><th>Place</th><th>Line</th><th>Status</th></tr></thead><tbody></tbody></table></div>
   <h2 style="margin-top:28px">Sources</h2>
   <p class="sub">Every green box rests on one of these. Links open the original register image where one exists.</p>
-  <ul class="srcs" id="slist"></ul>
+  <p><button class="btn" id="dc-open2">Browse the documents</button></p>
   <h3 style="margin-top:20px">How the research is done</h3>
   <p class="note">Living people are recorded only from what the family has said and are never searched for. Irish civil birth records are public after 100 years, marriages after 75 and deaths after 50; the 1901, 1911 and 1926 censuses are public in full. Ages in old records drift — a census age can be five or ten years out — so birth years marked "c." are estimates from several sources.</p>
 </section>
@@ -1230,6 +1235,10 @@ h2{font-size:1.5rem}
     <p class="why" id="tell-status" style="margin:10px 0 0"></p>
   </div>
 </div>
+<div class="modal" id="docs" hidden role="dialog" aria-modal="true" aria-labelledby="dc-title"><div class="llcard dccard">
+  <div class="llhead"><div><h2 id="dc-title">Documents</h2><p id="dc-sum"></p></div><button class="llx" id="dc-x" aria-label="Close">✕</button></div>
+  <div class="dcsearch"><input id="dc-q" type="search" placeholder="Search by person, place or document…" aria-label="Search the documents"></div>
+  <div id="dc-list" tabindex="0" aria-label="Documents by type"></div></div></div>
 <div class="modal" id="lline" hidden role="dialog" aria-modal="true" aria-labelledby="ll-title"><div class="llcard">
   <div class="llhead"><div><h2 id="ll-title">Longest line</h2><p id="ll-sum"></p></div><button class="llx" id="ll-x" aria-label="Close">✕</button></div>
   <label class="llpick">Start from <select id="ll-who"></select></label><div id="ll-hint"></div>
@@ -1799,7 +1808,7 @@ const SRC = {
  hg_clonfert505:{t:"Clonfert graveyard, Newmarket — Historic Graves CO-CLFT-0505: 'Erected by Patrick Js Shine of Inchinlotane in memory of his beloved wife Margaret Shine alias Sullivan who departed Feby 3rd 1859 aged 54 years'",u:"https://historicgraves.com/clonfert/co-clft-0505/grave"},
  hg_nmcc24:{t:"Newmarket Church of Ireland graveyard — Historic Graves CO-NMCC-0024: Bartholomew Verling d. at Oxclose 20 July 1865 aged 12, and Arabella Verling d. at Queenstown 4 Dec aged 19, children of Bartholomew Verling Esq. of Oxclose and Sabina Kavanagh",u:"https://historicgraves.com/node/27376"},
  navy1840:{t:"Navy List, January 1840 — Surgeons (transcription, pdavis.nl): 'Verling Bartholomew 21.12.1829 Volage East Indies'",u:"https://pdavis.nl/Surgeons_1840.htm"},
- jchas1916:{t:"J. Redmond, 'Dr. James Roche Verling [with a pedigree of the Verlings of Cove]', Journal of the Cork Historical and Archaeological Society, 2nd ser. vol. XXII (1916), pp. 64–71 — James the second son of John Verling and Eleanor Roche; the annexed pedigree (as transcribed on forgottenvictorians.com) gives Edward Verling, Staff Captain RN, m. Anne Ronayne, as John's brother",u:"https://corkhist.ie/wp-content/uploads/jfiles/1916/b1916-013.pdf"},
+ jchas1916:{t:"Gabriel O'Connell Redmond, 'Dr James Roche Verling', with a pedigree of the Verlings of Cove, Journal of the Cork Historical and Archaeological Society, 2nd ser. vol. XXII (1916), pp. 64–71 — the family of Napoleon's doctor on St Helena, with a printed family chart",u:"https://corkhist.ie/wp-content/uploads/jfiles/1916/b1916-013.pdf"},
  le_verling:{t:"Landed Estates Database (University of Galway) — Verling (Newmarket): Bartholomew Verling, medical doctor, of Springfield Lodge (Oxclose), 883 acres Co. Limerick and 110 acres Co. Cork in the 1876 landowners return; 'a naval surgeon of Oxclose, Newmarket', son of Edward Verling and Anne Ronayne",u:"https://landedestates.ie/estate/2728"},
  gv_lickbla:{t:"Griffith's Valuation, parish of Lickbla, Co. Westmeath (c.1854), surname index: Francis Donnelly, Mullagh — the only Donnelly in the townland (17 occupiers)",u:"https://www.failteromhat.com/griffiths/westmeath/lickbla.php"},
  gv_street:{t:"Griffith's Valuation, parish of Street, Co. Westmeath (c.1854), surname index: Early — Michael and Peter at Corralanna; Peter at Clonmore; Peter at Milkernagh; Edward at Kilshallow; Catherine at Correaly",u:"https://www.failteromhat.com/griffiths/westmeath/street.php"},
@@ -2273,6 +2282,22 @@ document.getElementById('lay-fan').addEventListener('click',()=>setLayout('fan')
 {const lab=document.getElementById('ring-n');function upd(){const n=Math.min(window.fanRings||6,window.fanMaxN||6);lab.textContent=window.innerWidth<700?(n+(window.fanMaxN>n?' of '+window.fanMaxN:'')+' gens'):(n+' generation'+(n===1?'':'s')+(window.fanMaxN>n?' of '+window.fanMaxN:''))}function setRings(d){const cur=Math.min(window.fanRings||6,window.fanMaxN||6);window.fanRings=Math.max(1,Math.min(6,cur+d));if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()}document.getElementById('ring-less').addEventListener('click',()=>setRings(-1));document.getElementById('ring-more').addEventListener('click',()=>setRings(1));window.updRings=upd}document.getElementById('lay-classic').addEventListener('click',()=>setLayout('classic'));
 try{setLayout(fanMode?'fan':'classic')}catch(e){console.error('layout',e)}
 
+// ---------- DOCUMENTS ----------
+const DOCT={art:['Article','Articles and histories'],reg:['Parish register','Parish registers'],civ:['Civil record','Civil births, marriages and deaths'],stone:['Headstone','Headstones and graveyards'],obit:['Death notice','Obituaries and death notices'],cen:['Census','Census'],land:['Land record','Land and tax records'],ped:['Published pedigree','Published pedigrees'],web:['Record or web page','Other records and web pages'],fs:['Shared tree lead','FamilySearch shared trees (unproven leads)']};
+function docType(s){const u=s.u||'',t=s.t||'';if(/familysearch\.org\/en\/tree/.test(u))return 'fs';if(/corkhist|forgottenvictorians|duchas|irishfolksinger|archive\.org/.test(u)||/\bJournal\b|Schools. Collection|county history/i.test(t))return 'art';if(/registers\.nli/.test(u))return 'reg';if(/irishgenealogy\.ie/.test(u))return 'civ';if(/thepeerage|wikipedia|landedestates/.test(u))return 'ped';if(/graveyard|headstone|findagrave|historicgraves|interment|igp-web/i.test(u+' '+t))return 'stone';if(/rip\.ie|obituar|death notice|tdn\.com|columbian|lakecountyexam/i.test(u+' '+t))return 'obit';if(/census/i.test(t))return 'cen';if(/griffith|tithe|valuation|townland|flax/i.test(u+' '+t))return 'land';return 'web'}
+function docRank(s){return Object.keys(DOCT).indexOf(docType(s))}
+{const box=document.getElementById('docs'),q=document.getElementById('dc-q'),list=document.getElementById('dc-list'),openB=document.getElementById('dc-open');let by=null,back=null;
+ function index(){const m={};for(const id in P)(P[id].src||[]).forEach(k=>{(m[k]=m[k]||[]).push(id)});return m}
+ function draw(){const s=q.value.trim().toLowerCase();const seen=new Set();list.innerHTML='';let n=0;
+  for(const ty in DOCT){const items=Object.keys(SRC).filter(k=>docType(SRC[k])===ty&&(ty!=='fs'||(by[k]||[]).length)).filter(k=>!s||(SRC[k].t+' '+(by[k]||[]).map(i=>P[i].n+' '+P[i].pl).join(' ')).toLowerCase().includes(s));
+   if(!items.length)continue;n+=items.length;const d=document.createElement('details');d.open=s?items.length<=40:ty==='art';const sm=document.createElement('summary');sm.textContent=DOCT[ty][1];const c=document.createElement('span');c.textContent=items.length;sm.appendChild(c);d.appendChild(sm);
+   const fill=()=>{if(d.dataset.f)return;d.dataset.f=1;items.forEach(k=>{const it=document.createElement('div');it.className='dcitem';const a=document.createElement('a');a.href=SRC[k].u;a.target='_blank';a.rel='noopener';a.textContent=SRC[k].t+' ↗';it.appendChild(a);const ids=by[k]||[];if(ids.length){const w=document.createElement('div');w.className='who';w.append('On the tree: ');ids.slice(0,6).forEach((i,x)=>{if(x)w.append(', ');const b=document.createElement('button');b.type='button';b.textContent=P[i].n;b.addEventListener('click',()=>{close();goTo(i)});w.appendChild(b)});if(ids.length>6)w.append(' and '+(ids.length-6)+' more');it.appendChild(w)}d.appendChild(it)})};
+   if(d.open)fill();d.addEventListener('toggle',()=>{if(d.open)fill()});list.appendChild(d)}
+  if(!n){const p=document.createElement('p');p.textContent='No documents match that. Try a surname or a townland.';list.appendChild(p)}}
+ function close(){box.hidden=true;if(back)back.focus()}
+ function open(e){back=e&&e.currentTarget||openB;by=index();const all=Object.keys(SRC).filter(k=>docType(SRC[k])!=='fs').length;document.getElementById('dc-sum').textContent=all+' records, articles and pages behind this tree, plus the shared-tree leads. Each one opens in a new tab.';q.value='';draw();box.hidden=false;q.focus()}
+ openB.addEventListener('click',open);window.openDocs=open;q.addEventListener('input',draw);document.getElementById('dc-x').addEventListener('click',close);box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()})}
+
 // ---------- LONGEST LINE: one person per generation, as far back as the tree goes ----------
 {const box=document.getElementById('lline'),who=document.getElementById('ll-who'),list=document.getElementById('ll-list'),hint=document.getElementById('ll-hint'),openB=document.getElementById('ll-open');
  function lineOf(id){pedDepth(id);const out=[id];let c=id;while(P[c].par.length){c=P[c].par.reduce((a,b)=>PD[b]>PD[a]?b:a);out.push(c)}return out}
@@ -2359,6 +2384,7 @@ function select(id,view){if(typeof hideTip==='function')hideTip();const p=P[id];
   const h=document.createElement('h3');h.textContent=p.n;drawer.appendChild(h);
   {const rl=relLabel(id);const txt=[rl?rl.charAt(0).toUpperCase()+rl.slice(1):'',p.role].filter(Boolean).join(' · ');if(txt){const r=document.createElement('div');r.className='eyebrow';r.textContent=txt;drawer.appendChild(r);}}
   const kin=document.createElement('div');kin.className='kin';kin.innerHTML=kinLine(p);kin.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>goTo(a.dataset.go)));drawer.appendChild(kin);
+  if(p.src.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent=p.src.length===1?'Document':'Documents ('+p.src.length+')';drawer.appendChild(h4);const ul=document.createElement('ul');ul.className='dcp';p.src.filter(k=>SRC[k]).sort((a,b)=>docRank(SRC[a])-docRank(SRC[b])).forEach(k=>{const li=document.createElement('li');const a=document.createElement('a');a.href=SRC[k].u;a.target='_blank';a.rel='noopener';const t=document.createElement('b');t.textContent=DOCT[docType(SRC[k])][0]+' ↗';const tx=document.createElement('span');tx.textContent=SRC[k].t;a.title=SRC[k].t;a.append(t,tx);li.appendChild(a);ul.appendChild(li)});drawer.appendChild(ul);const L=[...ul.children];if(L.length>3){L.slice(3).forEach(l=>l.hidden=true);const li=document.createElement('li');const mb=document.createElement('button');mb.type='button';mb.className='more';mb.textContent='Show '+(L.length-3)+' more';mb.addEventListener('click',()=>{L.forEach(l=>l.hidden=false);li.remove()});li.appendChild(mb);ul.appendChild(li)}}
   // photo from merged/any doc contributions with an image
   const pic=sugDocs.find(d=>d.person===id&&d.files&&d.files.some(f=>(f.type||'').startsWith('image/')));
   if(pic){const f=pic.files.find(f=>(f.type||'').startsWith('image/'));const im=document.createElement('img');im.className='photo';im.src='/_blob/'+f.id;im.alt=p.n;drawer.appendChild(im)}
@@ -2368,7 +2394,6 @@ function select(id,view){if(typeof hideTip==='function')hideTip();const p=P[id];
   const stories=sugDocs.filter(d=>d.person===id&&d.type==='note'&&d.details);
   if(stories.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent='Stories from the family';drawer.appendChild(h4);stories.forEach(st=>{const d=document.createElement('div');d.className='story';d.textContent=st.details;const by=document.createElement('span');by.className='by';by.textContent='— '+(st.byName||'a family member');d.appendChild(by);drawer.appendChild(d)})}
   if(p.gaps.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent='Still missing';drawer.appendChild(h4);const ul=document.createElement('ul');p.gaps.forEach(f=>{const li=document.createElement('li');li.textContent=f;ul.appendChild(li)});drawer.appendChild(ul);}
-  if(p.src.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent='Sources';drawer.appendChild(h4);const ul=document.createElement('ul');ul.className='src';p.src.forEach(k=>{const li=document.createElement('li');const a=document.createElement('a');a.href=SRC[k].u;a.target='_blank';a.rel='noopener';a.textContent=SRC[k].t;li.appendChild(a);ul.appendChild(li)});drawer.appendChild(ul);}
   const acts=document.createElement('div');acts.className='acts';
   const b=document.createElement('button');b.className='btn ghost sm';b.textContent=(p.st==='liv'?'Add a story or photo of ':'Know something about ')+first(p.n)+'?';b.addEventListener('click',()=>{if(canWrite)openContribute(id);else comment(h,'about '+p.n)});acts.appendChild(b);
   if(view==='tree'&&fanMode&&id!==fanRoot&&p.par.length){const cb=document.createElement('button');cb.className='btn sm';cb.textContent='Centre the chart on '+first(p.n);cb.addEventListener('click',()=>setFanRoot(id));acts.appendChild(cb)}
@@ -2672,7 +2697,7 @@ ranked.forEach(([id,p])=>{const tr=document.createElement('tr');
   tr.style.cursor='pointer';tr.addEventListener('click',()=>goTo(id));tb.appendChild(tr);});
 // initial personalisation
 {let m=null;try{m=localStorage.getItem('gt-me')}catch(e){}setMe(m&&P[m]?m:(BRANCH_ME||null),false)}
-const sl=document.getElementById('slist');Object.values(SRC).forEach(s=>{const li=document.createElement('li');const a=document.createElement('a');a.href=s.u;a.target='_blank';a.rel='noopener';a.textContent=s.t;li.appendChild(a);sl.appendChild(li)});
+document.getElementById('dc-open2').addEventListener('click',e=>openDocs(e));
 // ---------- LANDING ----------
 {const body=document.body;let entered=true;
  if(location.hash==='#start')entered=false;
