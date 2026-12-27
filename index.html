@@ -2696,7 +2696,9 @@ const P = {
  michaelmc:{n:"Michael McCormack",b:"",d:"",pl:"",st:"liv",line:"McCormack",role:"Uncle — Jimmy and Bridget's son",facts:["Margaret's brother; father of Niall and Colin"],src:[],gaps:["His wife's name, if the family would like her shown"]},
  niall:{n:"Niall McCormack",b:"",d:"",pl:"",st:"liv",line:"McCormack",role:"First cousin — Michael's son",facts:[],src:[],gaps:[]},
  colin:{n:"Colin McCormack",b:"",d:"",pl:"",st:"liv",line:"McCormack",role:"First cousin — Michael's son",facts:[],src:[],gaps:[]},
- cormac:{n:"Cormac Galligan",b:"",d:"",pl:"",st:"liv",line:"Galligan",role:"",facts:[],src:[],gaps:[]},
+ cormac:{n:"Cormac Galligan",b:"",d:"",pl:"",st:"liv",line:"Galligan",role:"",facts:[],src:[],gaps:[],pt:["clairea"]},
+ clairea:{n:"Claire Atkinson",b:"",d:"",pl:"",st:"liv",line:"Galligan (partner)",role:"Cormac's partner",facts:["Partner of Cormac Galligan and mother of Aoife"],src:[],gaps:[],pt:["cormac"]},
+ aoifeg:{n:"Aoife Bridget Galligan",b:"2026",d:"",pl:"",st:"liv",line:"Galligan",role:"Cormac and Claire's daughter",facts:["Daughter of Cormac Galligan and Claire Atkinson, born in 2026"],src:[],gaps:[]},
  niamh:{n:"Niamh Galligan",b:"",d:"",pl:"",st:"liv",line:"Galligan",role:"",facts:[],src:[],gaps:[]},
  rory:{n:"Rory Galligan",b:"",d:"",pl:"",st:"liv",line:"Galligan",role:"",facts:["Married to Donna Ní Gheargáin"],src:[],gaps:[]},
  donna:{n:"Donna Ní Gheargáin (Gargan)",b:"",d:"",pl:"",st:"liv",line:"Gargan",role:"Rory's wife",facts:["Daughter of Martin Gargan and Bernadette (Berna) Droney of Newcastle, Moynalty, Co. Meath"],src:[],gaps:["Her grandparents and where the Gargans are from — from the family"]},
@@ -3859,7 +3861,7 @@ const REL={
  chris:{g:'m',par:['jimmy','bridgetw'],sp:['vera']}, vera:{g:'f'}, sarahf:{g:'f',par:['chris','vera'],sp:['matthewf']}, eleanorf:{g:'f',par:['sarahf','matthewf']}, danielf:{g:'m',par:['sarahf','matthewf']}, stephen:{g:'m',par:['chris','vera']}, fiona:{g:'f',par:['chris','vera']},
  matthewf:{g:'m',sp:['sarahf']},
  michaelmc:{g:'m',par:['jimmy','bridgetw']}, niall:{g:'m',par:['michaelmc']}, colin:{g:'m',par:['michaelmc']},
- cormac:{g:'m',par:['john','margaret']}, niamh:{g:'f',par:['john','margaret'],sp:['jamesf']}, jamesf:{g:'m'}, liamf:{g:'m',par:['niamh','jamesf']}, seanf:{g:'m',par:['niamh','jamesf']}, rory:{g:'m',par:['john','margaret'],sp:['donna']}, donna:{g:'f',par:['martingargan','berniegargan']}, martingargan:{g:'m',sp:['berniegargan']}, berniegargan:{g:'f',sp:['martingargan']}, colingargan:{g:'m',par:['martingargan','berniegargan']}, finn:{g:'m',par:['rory','donna']}, katie:{g:'f',par:['rory','donna']}, eloise:{g:'f',par:['rory','donna']},
+ cormac:{g:'m',par:['john','margaret'],sp:['clairea']}, clairea:{g:'f',sp:['cormac']}, aoifeg:{g:'f',par:['cormac','clairea']}, niamh:{g:'f',par:['john','margaret'],sp:['jamesf']}, jamesf:{g:'m'}, liamf:{g:'m',par:['niamh','jamesf']}, seanf:{g:'m',par:['niamh','jamesf']}, rory:{g:'m',par:['john','margaret'],sp:['donna']}, donna:{g:'f',par:['martingargan','berniegargan']}, martingargan:{g:'m',sp:['berniegargan']}, berniegargan:{g:'f',sp:['martingargan']}, colingargan:{g:'m',par:['martingargan','berniegargan']}, finn:{g:'m',par:['rory','donna']}, katie:{g:'f',par:['rory','donna']}, eloise:{g:'f',par:['rory','donna']},
  shane:{g:'m',par:['john','margaret'],sp:['kelley']}, kelley:{g:'f',par:['johnshine2','theresa']}, johnshine2:{g:'m',par:['seanshine','lauraverling'],sp:['theresa']}, katies:{g:'f',par:['johnshine2','theresa'],sp:['johnrice']}, johnrice:{g:'m'}, cormacr:{g:'m',par:['katies','johnrice']}, ronanr:{g:'m',par:['katies','johnrice']}, mollys:{g:'f',par:['johnshine2','theresa'],sp:['jimmym']}, jimmym:{g:'m'}, jemison:{g:'m',par:['mollys','jimmym']}, sullivan:{g:'m',par:['mollys','jimmym']}, patricks:{g:'m',par:['johnshine2','theresa'],sp:['nicoles']}, nicoles:{g:'f'}, eleanors:{g:'f',par:['patricks','nicoles']}, theresa:{g:'f',par:['howardh','velmak']}, howardh:{g:'m',par:['marcush','roseh'],sp:['velmak']}, marcush:{g:'m',par:['wthopkins','mariehopkins'],sp:['roseh']}, roseh:{g:'f',par:['hatucker','rosewright'],sp:['marcush']}, wthopkins:{g:'m',sp:['mariehopkins']}, mariehopkins:{g:'f',sp:['wthopkins'],par:['h4_2','h4_3']}, hatucker:{g:'m',sp:['rosewright'],par:['h4_4','h4_5']}, rosewright:{g:'f',sp:['hatucker'],par:['h4_6','h4_7']}, velmak:{g:'f',par:['robertk','alicek']}, robertk:{g:'m',sp:['alicek'],par:['v3_0','v3_1']}, alicek:{g:'f',par:['htransdell','mittiejones'],sp:['robertk']}, htransdell:{g:'m',sp:['mittiejones'],par:['v4_4','v4_5']}, mittiejones:{g:'f',sp:['htransdell'],par:['v4_6','v4_7']}, humphreys:{g:'m',par:['jackshine','hannahmcc']}, billyshine:{g:'m',par:['jackshine','hannahmcc'],sp:['hannahshine2']}, hannahshine2:{g:'f',sp:['billyshine']},
 mollies:{g:'f',par:['jackshine','hannahmcc']},
 patricks2:{g:'m',par:['jackshine','hannahmcc']},
@@ -5691,7 +5693,7 @@ drawFamilyNodes();
 
 // ---------- SELECT / DRAWER ----------
 let sugDocs=[];
-function kinLine(p){const out=[];if(p.par.length)out.push('Child of '+p.par.map(i=>`<a data-go="${i}">${P[i].n}</a>`).join(' and '));if(p.sp.length)out.push('Married to '+p.sp.map(i=>`<a data-go="${i}">${P[i].n}</a>`).join(', '));const k=kidsOf(Object.keys(P).find(i=>P[i]===p));if(k.length)out.push((k.length===1?'Child: ':'Children: ')+k.map(i=>`<a data-go="${i}">${first(P[i].n)}</a>`).join(', '));return out.join(' · ')}
+function kinLine(p){const out=[];if(p.par.length)out.push('Child of '+p.par.map(i=>`<a data-go="${i}">${P[i].n}</a>`).join(' and '));{const pt=p.pt||[],lk=i=>`<a data-go="${i}">${P[i].n}</a>`,m=p.sp.filter(i=>!pt.includes(i)),u=p.sp.filter(i=>pt.includes(i));if(m.length)out.push('Married to '+m.map(lk).join(', '));if(u.length)out.push('Partner of '+u.map(lk).join(', '))}const k=kidsOf(Object.keys(P).find(i=>P[i]===p));if(k.length)out.push((k.length===1?'Child: ':'Children: ')+k.map(i=>`<a data-go="${i}">${first(P[i].n)}</a>`).join(', '));return out.join(' · ')}
 function select(id,view){if(typeof hideTip==='function')hideTip();const p=P[id];const drawer=document.getElementById(view==='family'?'fdrawer':'drawer');
   document.querySelectorAll('.node').forEach(n=>n.classList.toggle('sel',n.dataset.id===id));
   drawer.innerHTML='';drawer.classList.add('open');{const xb=document.createElement('button');xb.className='close';xb.setAttribute('aria-label','Close');xb.textContent='✕';xb.addEventListener('click',()=>{drawer.classList.remove('open');document.querySelectorAll('.node').forEach(n=>n.classList.remove('sel'))});drawer.appendChild(xb)}
@@ -5810,7 +5812,7 @@ function lifeFact(){const us=/Oregon|Washington|Adel|Lakeview|Vernonia|Oakridge|
 
 
 // ---------- "I AM…" PERSONALISATION ----------
-function relLabel(id){if(!myPerson||id===myPerson)return id===myPerson?'you':'';try{if(P[myPerson].sp.includes(id))return 'your '+g(id,'husband','wife');const r=blood(myPerson,id);if(r)return 'your '+r.t;
+function relLabel(id){if(!myPerson||id===myPerson)return id===myPerson?'you':'';try{if(P[myPerson].sp.includes(id))return (P[myPerson].pt||[]).includes(id)?'your partner':'your '+g(id,'husband','wife');const r=blood(myPerson,id);if(r)return 'your '+r.t;
   for(const sp of P[id].sp){const x=blood(myPerson,sp);if(x)return 'your '+x.t+"'s "+g(id,'husband','wife')}
   for(const sp of P[myPerson].sp){const x=blood(sp,id);if(x)return 'your '+x.t+'-in-law'}}catch(e){}return ''}
 const whoami=document.getElementById('whoami');
