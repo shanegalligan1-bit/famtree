@@ -388,7 +388,6 @@
 2 TITL Civil death record (image read): Patrick Reilly, 22 October 1905, Shankill — widower, 55, farmer; informant John Reilly, his mark, son, present at death. Ballyhaise registrar's district, union of Cavan, entry 102
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4810248
 1 FAMS @F5@
-1 FAMS @F649@
 0 @I14@ INDI
 1 NAME James /Brady/
 1 SEX M
@@ -570,7 +569,7 @@
 2 TITL Civil death record (image read): Bernard McEnroe, 10 September 1946, Tonyin — widower, 81, farmer; informant James McEnroe, son, present at death
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-2819577
 1 FAMC @F6@
-1 FAMS @F650@
+1 FAMS @F649@
 0 @I25@ INDI
 1 NAME Mary Anne /McGuire/
 1 SEX F
@@ -588,7 +587,7 @@
 1 SOUR
 2 TITL Civil death record (image read): Bernard McEnroe, 10 September 1946, Tonyin — widower, 81, farmer; informant James McEnroe, son, present at death
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-2819577
-1 FAMS @F650@
+1 FAMS @F649@
 0 @I26@ INDI
 1 NAME Mary /Gilsenan/
 1 SEX F
@@ -638,7 +637,7 @@
 1 SOUR
 2 TITL Civil marriage record (image read): Peter Reilly, 24, bachelor, farmer, father James Reilly farmer, and Mary Fitzsymons, 20, spinster, father James Fitzsymons farmer — 24 August 1876, Roman Catholic chapel of Killoughter, Drung registrar's 
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-2881213
-1 FAMS @F649@
+1 FAMS @F5@
 0 @I29@ INDI
 1 NAME Francis Joseph /Donnelly/
 1 SEX M
@@ -1493,7 +1492,7 @@
 2 TITL Fore, St Feichin's new cemetery (opened 1885) — transcription of 103 stones, interment.net: McCormack, Andy, d. 13 Sep 1991, age 77, h/o Margaret, Corbally; McCormack, Margaret, d. 13 Dec 1975, age 73, w/o Andy, Corbally
 2 NOTE https://interment.net/data/ireland/westmeath/newfechin/newfechin.htm
 1 FAMC @F25@
-1 FAMS @F651@
+1 FAMS @F650@
 0 @I67@ INDI
 1 NAME Margaret /McCormack/
 1 SEX F
@@ -1510,7 +1509,7 @@
 1 SOUR
 2 TITL Fore, St Feichin's new cemetery (opened 1885) — transcription of 103 stones, interment.net: McCormack, Andy, d. 13 Sep 1991, age 77, h/o Margaret, Corbally; McCormack, Margaret, d. 13 Dec 1975, age 73, w/o Andy, Corbally
 2 NOTE https://interment.net/data/ireland/westmeath/newfechin/newfechin.htm
-1 FAMS @F651@
+1 FAMS @F650@
 0 @I68@ INDI
 1 NAME Fr Pat /McCormack/
 1 SEX M
@@ -2009,13 +2008,13 @@
 1 NOTE Living — details held by the family
 1 NOTE Married name Fassihi
 1 FAMC @F38@
-1 FAMS @F652@
+1 FAMS @F651@
 0 @I106@ INDI
 1 NAME Matthew /Fassihi/
 1 SEX M
 1 NOTE Living — details held by the family
 1 NOTE Married to Sarah (née McCormack)
-1 FAMS @F652@
+1 FAMS @F651@
 0 @I107@ INDI
 1 NAME Stephen /McCormack/
 1 SEX M
@@ -2176,7 +2175,7 @@
 2 TITL Clonfert graveyard, Newmarket, Co. Cork — Historic Graves CO-CLFT-1423: Maura Shine, Inchintotane, d. 28 Dec 1983 aged 19; her father William d. 23 Jan 1991 aged 72; her mother Hannah d. 13 Apr 2011 aged 92
 2 NOTE https://historicgraves.com/clonfert/co-clft-1423/grave
 1 FAMC @F44@
-1 FAMS @F653@
+1 FAMS @F652@
 0 @I128@ INDI
 1 NAME Hannah /Shine/
 1 SEX F
@@ -2189,7 +2188,7 @@
 1 SOUR
 2 TITL Clonfert graveyard, Newmarket, Co. Cork — Historic Graves CO-CLFT-1423: Maura Shine, Inchintotane, d. 28 Dec 1983 aged 19; her father William d. 23 Jan 1991 aged 72; her mother Hannah d. 13 Apr 2011 aged 92
 2 NOTE https://historicgraves.com/clonfert/co-clft-1423/grave
-1 FAMS @F653@
+1 FAMS @F652@
 0 @I129@ INDI
 1 NAME Humphrey /Shine/
 1 SEX M
@@ -17745,6 +17744,7 @@
 1 CHIL @I23@
 0 @F5@ FAM
 1 HUSB @I13@
+1 WIFE @I28@
 1 CHIL @I12@
 0 @F6@ FAM
 1 HUSB @I32@
@@ -20197,18 +20197,15 @@
 1 HUSB @I1181@
 1 CHIL @I1155@
 0 @F649@ FAM
-1 HUSB @I13@
-1 WIFE @I28@
-0 @F650@ FAM
 1 HUSB @I24@
 1 WIFE @I25@
-0 @F651@ FAM
+0 @F650@ FAM
 1 HUSB @I66@
 1 WIFE @I67@
-0 @F652@ FAM
+0 @F651@ FAM
 1 HUSB @I106@
 1 WIFE @I105@
-0 @F653@ FAM
+0 @F652@ FAM
 1 HUSB @I127@
 1 WIFE @I128@
 0 TRLR
