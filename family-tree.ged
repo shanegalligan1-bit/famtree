@@ -14333,7 +14333,7 @@
 1 NAME Thomas /Plunkett/
 1 SEX M
 1 BIRT
-2 DATE 1813
+2 DATE 10 JAN 1812
 2 PLAC Born at Oldcastle, Co. Meath, by the family chart; farmed at Castletown, near Finnea, Co. Westmeath
 1 DEAT
 2 DATE 9 OCT 1880
@@ -14342,6 +14342,7 @@
 1 NOTE His children Rose and Patrick stayed in the area; Patrick kept the Castletown farm
 1 NOTE Born in 1813 at Oldcastle, Co. Meath, according to the 2002 family chart by Claire F. McCormack, which also names his parents as Patrick Plunkett and Mary O'Donoghue. A birth in 1813 makes him 67 at his death, the reading the index gives
 1 NOTE Oldcastle is the parish beside Loughcrew. So the family tradition has a place to attach, though no record yet ties these Plunketts to Loughcrew itself
+1 NOTE A Thomas Plunkett was baptised at Oldcastle on 10 January 1812, son of Patrick Plunkett and Mary Glannon; the sponsors were Thomas Smyth and Judith Smyth. The place and the father's name match the family chart, and the date fits his age at 
 1 SOUR
 2 TITL Civil birth: Catherine Plunket, 11 Feb 1865, Castletown; father Thomas Plunket, farmer; mother Mary formerly Gaffney (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-8374152
@@ -14353,6 +14354,8 @@
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-6015641
 1 SOUR
 2 TITL Family chart: Ancestors of Sarah, Stephen and Fiona McCormack, prepared by Claire F. McCormack, March 2002; shared by Brendan McCormack, December 2026
+1 SOUR
+2 TITL RootsIreland (Meath Heritage Centre) transcript: baptism of Thomas Plunkett, Oldcastle RC parish, 10 Jan 1812; parents Patrick Plunkett and Mary Glannon; sponsors Thomas Smyth and Judith Smyth. Read by Shane, 27 Dec 2026
 1 FAMS @F746@
 1 FAMC @F747@
 0 @I1285@ INDI
@@ -14528,20 +14531,26 @@
 2 PLAC Oldcastle, Co. Meath
 1 NOTE Father of Thomas Plunkett, according to a family chart drawn up by Claire F. McCormack in 2002. It gives his birth as 1776, at Oldcastle with a question mark
 1 NOTE Oldcastle is the parish beside Loughcrew, so this is where the family's Loughcrew tradition would attach
-1 NOTE Not yet found in any record
+1 NOTE His own birth, given as 1776 on the chart, is before the Oldcastle register begins
+1 NOTE Found in the Oldcastle parish register: Patrick Plunkett and his wife Mary had a son Thomas baptised at Oldcastle on 10 January 1812. This is the first record of him, and it bears out the family chart
 1 SOUR
 2 TITL Family chart: Ancestors of Sarah, Stephen and Fiona McCormack, prepared by Claire F. McCormack, March 2002; shared by Brendan McCormack, December 2026
+1 SOUR
+2 TITL RootsIreland (Meath Heritage Centre) transcript: baptism of Thomas Plunkett, Oldcastle RC parish, 10 Jan 1812; parents Patrick Plunkett and Mary Glannon; sponsors Thomas Smyth and Judith Smyth. Read by Shane, 27 Dec 2026
 1 FAMS @F747@
 0 @I1297@ INDI
-1 NAME Mary /O'Donoghue/
+1 NAME Mary Glannon or /O'Donoghue/
 1 SEX F
 1 BIRT
 2 DATE 1785
 2 PLAC Ireland
 1 NOTE Mother of Thomas Plunkett, according to the 2002 family chart, which gives her birth as 1785
-1 NOTE Not yet found in any record
+1 NOTE Named as Mary, wife of Patrick Plunkett, at their son's baptism in 1812
+1 NOTE The Oldcastle register of 1812 gives her maiden name as Glannon; the family chart has O'Donoghue. Her first name, Mary, is the same in both. Which surname is right is open: the chart may rest on a different record, or the register entry may
 1 SOUR
 2 TITL Family chart: Ancestors of Sarah, Stephen and Fiona McCormack, prepared by Claire F. McCormack, March 2002; shared by Brendan McCormack, December 2026
+1 SOUR
+2 TITL RootsIreland (Meath Heritage Centre) transcript: baptism of Thomas Plunkett, Oldcastle RC parish, 10 Jan 1812; parents Patrick Plunkett and Mary Glannon; sponsors Thomas Smyth and Judith Smyth. Read by Shane, 27 Dec 2026
 1 FAMS @F747@
 0 @I1298@ INDI
 1 NAME James /McEnroe/
