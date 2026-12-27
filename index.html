@@ -5813,7 +5813,7 @@ function lifeFact(){const us=/Oregon|Washington|Adel|Lakeview|Vernonia|Oakridge|
 
 // ---------- "I AM…" PERSONALISATION ----------
 function relLabel(id){if(!myPerson||id===myPerson)return id===myPerson?'you':'';try{if(P[myPerson].sp.includes(id))return (P[myPerson].pt||[]).includes(id)?'your partner':'your '+g(id,'husband','wife');const r=blood(myPerson,id);if(r)return 'your '+r.t;
-  for(const sp of P[id].sp){const x=blood(myPerson,sp);if(x)return 'your '+x.t+"'s "+g(id,'husband','wife')}
+  for(const sp of P[id].sp){const x=blood(myPerson,sp);if(x)return 'your '+x.t+"'s "+((P[id].pt||[]).includes(sp)?'partner':g(id,'husband','wife'))}
   for(const sp of P[myPerson].sp){const x=blood(sp,id);if(x)return 'your '+x.t+'-in-law'}}catch(e){}return ''}
 const whoami=document.getElementById('whoami');
 if(!whoami.options.length)fillPicker(whoami);
@@ -5855,7 +5855,7 @@ function chain(from,to,anc){ // path of ids from `from` up to ancestor `to`
   const path=[from];let cur=from;while(cur!==to){const next=(P[cur].par||[]).find(p=>p===to||(p in anc&&ancestors(p)[to]!==undefined&&anc[p]<anc[to]));if(!next)break;path.push(next);cur=next}return path}
 function relate(){const a=relA.value,b=relB.value;const ans=document.getElementById('relAns'),pth=document.getElementById('relPath');pth.innerHTML='';if(!P[a]||!P[b]){ans.textContent='—';return}
   let r=null,how='';
-  if(P[a].sp.includes(b)){r={t:g(b,'husband','wife'),path:[a,b]}}
+  if(P[a].sp.includes(b)){r={t:(P[a].pt||[]).includes(b)?'partner':g(b,'husband','wife'),path:[a,b]}}
   else{r=blood(a,b);
     if(!r){for(const s of P[b].sp){const x=blood(a,s);if(x){r={s:`${P[b].n} is married to ${first(P[a].n)}'s ${x.t}, ${P[s].n}`,path:[...x.path,b]};break}}}
     if(!r){for(const s of P[a].sp){const x=blood(s,b);if(x){r={s:`${P[b].n} is ${first(P[a].n)}'s ${x.t}-in-law — ${P[s].n}'s ${x.t}`,path:[a,...x.path]};break}}}
