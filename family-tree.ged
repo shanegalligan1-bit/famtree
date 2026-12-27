@@ -202,10 +202,10 @@
 1 NAME John /Smith/
 1 SEX M
 1 BIRT
-2 DATE ABT 1850
+2 DATE ABT 1851
 2 PLAC Carrickmore, Ballyhaise, Co. Cavan
 1 DEAT
-2 DATE 1901
+2 DATE 17 JAN 1915
 1 NOTE Birth year is an estimate, worked back from the children's ages (Mary b. c.1881), not from a record
 1 NOTE Farmer; named as father (deceased) on Mary Smith's 1916 marriage record
 1 NOTE Wife Catherine Fay: daughter Margaret born 9 Aug 1890 at Carrickmore to John Smith, farmer, and Catherine formerly Fay — he registered the birth himself, by his mark
@@ -230,6 +230,9 @@
 1 SOUR
 2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
 2 NOTE https://rootsireland.ie/
+1 SOUR
+2 TITL Civil death record (image read): John Smith, 17 January 1915, Carrickmore — widower, 64, farmer; informant Mary Smith, present at death, Carrickmore. Ballyhaise registrar's district, Cavan union, entry 78
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-5430578
 1 FAMS @F4@
 0 @I9@ INDI
 1 NAME James /Galligan/
@@ -275,7 +278,7 @@
 2 DATE ABT 1855
 2 PLAC Carrickmore, Ballyhaise, Co. Cavan
 1 DEAT
-2 DATE 1890
+2 DATE 01 AND 1915
 1 NOTE Confirmed as Mary Smith's mother. The Castletara parish register names John Smith and Catherine Fay as the parents of seven children at Carrickmore, Mary among them
 1 NOTE Named as mother — 'Catherine Smith formerly Fay' — on the birth of Margaret Smith, 9 Aug 1890 at Carrickmore; father John Smith, farmer, who registered it himself by his mark
 1 NOTE Her children, from the Castletara register: Anne 1880, Catherine 1882, Mary 1884, Elizabeth 1886, John 1888, Margaret 1890 and Bridget 1893
@@ -291,6 +294,9 @@
 1 SOUR
 2 TITL Census 1901, Carrickmore, Ballyhaise DED, Co. Cavan — Smith households (houses 5, 6, 7, 9, 10); house 7: John 50 farmer, Eliza 14, John 12, Margaret 10. Census 1911: Smith houses 3, 4 and 9 only — house 7's family gone
 2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&county=Cavan&townland=Carrickmore&surname=Smith&firstname=
+1 SOUR
+2 TITL Civil death record (image read): John Smith, 17 January 1915, Carrickmore — widower, 64, farmer; informant Mary Smith, present at death, Carrickmore. Ballyhaise registrar's district, Cavan union, entry 78
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-5430578
 1 FAMS @F4@
 0 @I11@ INDI
 1 NAME Mary /Smith/
@@ -324,6 +330,9 @@
 1 SOUR
 2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
 2 NOTE https://rootsireland.ie/
+1 SOUR
+2 TITL Civil death record (image read): John Smith, 17 January 1915, Carrickmore — widower, 64, farmer; informant Mary Smith, present at death, Carrickmore. Ballyhaise registrar's district, Cavan union, entry 78
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-5430578
 1 FAMC @F4@
 1 FAMS @F12@
 0 @I12@ INDI
