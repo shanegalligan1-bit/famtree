@@ -342,14 +342,14 @@
 1 NAME Rose /Reilly/
 1 SEX F
 1 BIRT
-2 DATE ABT 1881
+2 DATE 8 APR 1882
 2 PLAC Shankill Lower, Cavan
 1 NOTE Farmer's daughter of Shankill, Cavan; married Michael Brady at Cavan Cathedral, 4 June 1916 — father Peter Reilly, farmer; witnesses Bernard Lynch and Mary Cullivan
 1 NOTE 1911 census, Shankill Lower house 11: Rose Reilly, 30, single, keeping house for her brother John, 27 — their father already dead
 1 NOTE 1926 census, Shankill Lower: Rose Brady, 45, married nine years, four children
 1 NOTE Mother of John (c.1917), Michael (c.1919), Maggie (4 Mar 1921) and Rose (c.1925). Shown in amber because the link from Maggie to Gretta still needs the family's word
 1 NOTE Shankill Lower sits in the Ballyhaise registrar's district, in the union of Cavan. That was read off the header of her daughter Maggie's 1921 birth register page, and it is the filter that makes all further work on this family possible — th
-1 NOTE Her mother died before 31 March 1901, because her father was already a widower in that year's census
+1 NOTE Her mother, Margaret Conaty, died before 31 March 1901, because her father was already a widower in that year's census
 1 SOUR
 2 TITL Civil marriage, Michael Brady of Larah and Rose Reilly of Shankill, Cavan Cathedral, 4 June 1916 (Cavan district, entry 250; register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-1735208
@@ -365,10 +365,13 @@
 1 SOUR
 2 TITL Civil death record (image read): Patrick Reilly, 22 October 1905, Shankill — widower, 55, farmer; informant John Reilly, his mark, son, present at death. Ballyhaise registrar's district, union of Cavan, entry 102
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4810248
+1 SOUR
+2 TITL Church baptism record: Rose Reilly, 8 Apr 1882, Shankhill, Cavan parish; father Patrick Reilly, mother Margaret Conaty; sponsors Michael McGennis and Rose McKenna (RootsIreland transcript, read by Shane)
+2 NOTE https://www.rootsireland.ie/
 1 FAMC @F5@
 1 FAMS @F732@
 0 @I13@ INDI
-1 NAME Peter /Reilly/
+1 NAME Patrick /Reilly/
 1 SEX M
 1 BIRT
 2 DATE ABT 1850
@@ -398,6 +401,9 @@
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-8954367
 1 SOUR
 2 TITL Church marriage record: Patrick Reilly and Margaret Conaty, both of Shankhill, 27 Sep 1872, Cavan parish; fathers John Reilly and Philip Conaty; witnesses Eugene McKenna and Susan Fleming (RootsIreland transcript, read by Shane)
+2 NOTE https://www.rootsireland.ie/
+1 SOUR
+2 TITL Church baptism record: Rose Reilly, 8 Apr 1882, Shankhill, Cavan parish; father Patrick Reilly, mother Margaret Conaty; sponsors Michael McGennis and Rose McKenna (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
 1 FAMS @F5@
 1 FAMC @F6@
@@ -13647,11 +13653,16 @@
 1 NOTE Likely the mother of Rose and John too, but no birth record of either has been found. Rose gave her age as 30 in 1911, so she may be this Margaret under another name, or a sister born a year or two later
 1 NOTE With the 1872 marriage and the 1881 birth both at Shankill, she is very probably the mother of Rose and John. Only a second wife before 1901 could change that
 1 NOTE Her marriage is found: Margaret Conaty of Shankill married Patrick Reilly of Shankill in Cavan parish on 27 September 1872. Her father was Philip Conaty; the witnesses were Eugene McKenna and Susan Fleming
+1 NOTE Proved as Rose's mother: Rose's baptism on 8 April 1882 names her parents as Patrick Reilly and Margaret Conaty of Shankill
+1 NOTE Rose McKenna stood sponsor in 1882 and Eugene McKenna was a witness at the 1872 wedding, so the McKennas were close to one of the two families
 1 SOUR
 2 TITL Civil birth: Margaret Reilly, 24 Jan 1881, Shankill; father Patrick Reilly, farmer; mother Margaret formerly Connerty (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-8923342
 1 SOUR
 2 TITL Church marriage record: Patrick Reilly and Margaret Conaty, both of Shankhill, 27 Sep 1872, Cavan parish; fathers John Reilly and Philip Conaty; witnesses Eugene McKenna and Susan Fleming (RootsIreland transcript, read by Shane)
+2 NOTE https://www.rootsireland.ie/
+1 SOUR
+2 TITL Church baptism record: Rose Reilly, 8 Apr 1882, Shankhill, Cavan parish; father Patrick Reilly, mother Margaret Conaty; sponsors Michael McGennis and Rose McKenna (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
 1 FAMS @F5@
 1 FAMC @F727@
@@ -13662,7 +13673,7 @@
 2 PLAC Shankill, Co. Cavan
 1 NOTE Named as the groom's father when Patrick Reilly of Shankill married Margaret Conaty in Cavan parish on 27 September 1872
 1 NOTE Patrick named his own son John, who was the informant at his death in 1905
-1 NOTE Amber only because the step from Patrick to Rose still rests on one forename; the marriage record itself is clear
+1 NOTE The step from Patrick down to Rose is now proved by her 1882 baptism
 1 SOUR
 2 TITL Church marriage record: Patrick Reilly and Margaret Conaty, both of Shankhill, 27 Sep 1872, Cavan parish; fathers John Reilly and Philip Conaty; witnesses Eugene McKenna and Susan Fleming (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
