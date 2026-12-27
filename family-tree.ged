@@ -214,6 +214,9 @@
 1 SOUR
 2 TITL 1821 census, Carrickmore ('Carickmore'), parish of Castletara, Co. Cavan — National Archives pre-1901 census search: Smith households at houses 9, 10, 12 and 13
 2 NOTE https://nationalarchives.ie/collections/search-the-census-c19/
+1 SOUR
+2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
+2 NOTE https://rootsireland.ie/
 1 FAMS @F4@
 0 @I9@ INDI
 1 NAME James /Galligan/
@@ -256,25 +259,25 @@
 1 NAME Catherine /Fay/
 1 SEX F
 1 BIRT
-2 DATE ABT 1850
+2 DATE ABT 1855
 2 PLAC Carrickmore, Ballyhaise, Co. Cavan
 1 DEAT
 2 DATE 1890
-1 NOTE Named as mother — 'Catherine Smith formerly Fay' — on the birth of Margaret Smith, 9 Aug 1890 at Carrickmore; father John Smith, farmer, Carrickmore, who registered it (Ballyhaise registrar, entry 271)
-1 NOTE That Margaret is the Margaret, 10, in John Smith's house at Carrickmore in 1901 — the household of Mary's father. So Catherine is very probably Mary's mother too, but Mary's own birth record has not been found
+1 NOTE Confirmed as Mary Smith's mother. The Castletara parish register names John Smith and Catherine Fay as the parents of seven children at Carrickmore, Mary among them
+1 NOTE Named as mother — 'Catherine Smith formerly Fay' — on the birth of Margaret Smith, 9 Aug 1890 at Carrickmore; father John Smith, farmer, who registered it himself by his mark
+1 NOTE Her children, from the Castletara register: Anne 1880, Catherine 1882, Mary 1884, Elizabeth 1886, John 1888, Margaret 1890 and Bridget 1893
+1 NOTE The register and the census agree exactly: Eliza 14, John 12 and Margaret 10 in the 1901 house at Carrickmore match the baptisms of 1886, 1888 and 1890
 1 NOTE Not in the house in 1901, though John is returned as married
+1 NOTE Her sister was probably Bridget Fay, who stood as godmother to the eldest child Anne in 1880
 1 SOUR
-2 TITL Birth of Margaret Smith, 9 Aug 1890, Carrickmore — Ballyhaise registrar's district, Cavan, entry 271; father John Smith, farmer; mother Catherine formerly Fay (register image read)
-2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1890/02417/1900756.pdf
-1 SOUR
-2 TITL Census 1901, Carrickmore, Ballyhaise DED, Co. Cavan — Smith households (houses 5, 6, 7, 9, 10); house 7: John 50 farmer, Eliza 14, John 12, Margaret 10. Census 1911: Smith houses 3, 4 and 9 only — house 7's family gone
-2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&county=Cavan&townland=Carrickmore&surname=Smith&firstname=
+2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
+2 NOTE https://rootsireland.ie/
 1 FAMS @F4@
 0 @I11@ INDI
 1 NAME Mary /Smith/
 1 SEX F
 1 BIRT
-2 DATE ABT 1881
+2 DATE 1884
 2 PLAC Carrickmore, Ballyhaise; then Cuttragh
 1 DEAT
 2 DATE 7 SEP 1975
@@ -282,6 +285,8 @@
 1 NOTE Married James Galligan in 1916, 'full age'
 1 NOTE Mother of James (1916), Rose (1918), James (1920), Tom (1923) and at least one more son, John (c.1917, d. 2003)
 1 NOTE Died 7 Sep 1975 at Cuttragh, aged 94, farmer's widow — congestive cardiac failure; informant her granddaughter Mrs Mary Kearns, Aughadreena
+1 NOTE Her baptism has been found at last, in the Castletara parish register: Mary Smith of Carrickmore, 1884, daughter of John Smith and Catherine Fay
+1 NOTE That is three years later than the c.1881 worked back from her age at death. Ages on death records drift, and a baptism written at the time is the better evidence
 1 SOUR
 2 TITL Birth of Margaret Smith, 9 Aug 1890, Carrickmore — Ballyhaise registrar's district, Cavan, entry 271; father John Smith, farmer; mother Catherine formerly Fay (register image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1890/02417/1900756.pdf
@@ -297,6 +302,9 @@
 1 SOUR
 2 TITL St Dympna's graveyard, Lavey — headstone transcriptions, Ireland Genealogy Projects Archives (Galligan of Cuttragh, photo 83; Galligan grandparents James and Rose née Rudden, photo 84)
 2 NOTE https://www.igp-web.com/IGPArchives/ire/cavan/photos/tombstones/1st-dympna/st-dympna1.html
+1 SOUR
+2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
+2 NOTE https://rootsireland.ie/
 1 FAMC @F4@
 1 FAMS @F10@
 0 @I12@ INDI
