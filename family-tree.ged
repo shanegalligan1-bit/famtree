@@ -360,6 +360,8 @@
 1 NOTE Named as Michael Brady's father in the 1867 marriage register, which was read: James Brady, farmer
 1 NOTE Michael was living at Killycrone in Larah parish when he married, so that is probably where James farmed
 1 NOTE An earlier note here put him at Monelty, from Griffith's Valuation. Killycrone is what the marriage record actually says
+1 NOTE No James Brady appears in the Tullyvin register at Killycrone or Monelty between 1867 and 1890. Six candidates were opened and ruled out on district or townland
+1 NOTE He probably died before 1867, and possibly before civil registration began in 1864
 1 SOUR
 2 TITL Civil marriage record (image read): Michal Brady and Mary McEnroe, 2 Nov 1867, Roman Catholic chapel of Kill — Tullyvin registrar's district, Cootehill union, Co. Cavan, entry 16
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-3004000
@@ -379,6 +381,7 @@
 1 NOTE Possibly James McEnroe's father. A James (written Jacobum) was baptised at Kilsherdany in April 1814 to Philip McEnroe and Judith McDermott, and that age fits a man whose daughter Mary was born about 1845
 1 NOTE A weak lead, and it may well be wrong: several McEnroe families were baptising children at Kilsherdany at the time, including another James, and Mary's own baptism falls in a gap in the index, so there is no way to check
 1 NOTE Other children of this couple: Catherine (1810) and Bridget (1812)
+1 NOTE This link is now doubtful. It rested on a James McEnroe baptised at Kilsherdany in April 1814, but James's death record gives his age as 80 in 1887, so he was born about 1807. Seven years is more drift than a death record usually carries, a
 1 SOUR
 2 TITL Baptism index: Jacobum (James) McEnroe, April 1814, Kilsherdany — parents Philippi McEnroe and Judith McDermott
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:66KF-DB33
@@ -393,6 +396,7 @@
 2 DATE ABT 1788
 2 PLAC Kilsherdany parish, Co. Cavan
 1 NOTE Named as the mother in three Kilsherdany baptisms, 1810 to 1814. On the same weak lead as her husband
+1 NOTE This link is now doubtful, for the same reason as Philip's: the 1814 baptism does not fit a man who was 80 in 1887
 1 SOUR
 2 TITL Baptism index: Jacobum (James) McEnroe, April 1814, Kilsherdany — parents Philippi McEnroe and Judith McDermott
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:66KF-DB33
@@ -404,27 +408,32 @@
 1 NAME James /McEnroe/
 1 SEX M
 1 BIRT
-2 DATE 1814
-2 PLAC Kildrumsherdan parish, Co. Cavan
-1 NOTE Named as Mary McEnroe's father in the 1867 marriage register, which was read: James McEnroe, farmer
-1 NOTE Mary's address is written Lunnygin or Tonnygin, hard to read. Griffith's Valuation lists a James McEnroe at Tonyin in Kildrumsherdan, the parish whose chapel at Kill is where the marriage took place, so that is probably the place
-1 NOTE Possibly the James baptised at Kilsherdany in April 1814, son of Philip McEnroe and Judith McDermott, though more than one James McEnroe was in that parish
+2 DATE ABT 1807
+2 PLAC Tonyin, Kildrumsherdan, Co. Cavan
+1 DEAT
+2 DATE 4 APR 1887
+1 NOTE His death record was read: he died 4 April 1887 at Tonyin, married, aged 80, a farmer, of old age with no medical attendant. The informant was Bernard McEnroe, his son, present at the death, at Tonyin
+1 NOTE That settles the townland. The hand on the 1867 marriage record was cramped and could have read Lunnygin or Tonnygin; it is Tonyin, the same place Griffith's Valuation lists him at
+1 NOTE Named as Mary McEnroe's father on the 1867 marriage register: James McEnroe, farmer
+1 NOTE Aged 80 in 1887 means born about 1807
+1 NOTE He was still married in April 1887, so his wife was alive then. She is not yet in this tree
+1 NOTE A new name from the record: his son Bernard McEnroe of Tonyin, Mary's brother
 1 SOUR
 2 TITL Civil marriage record (image read): Michal Brady and Mary McEnroe, 2 Nov 1867, Roman Catholic chapel of Kill — Tullyvin registrar's district, Cootehill union, Co. Cavan, entry 16
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-3004000
 1 SOUR
-2 TITL Baptism index: Jacobum (James) McEnroe, April 1814, Kilsherdany — parents Philippi McEnroe and Judith McDermott
-2 NOTE https://www.familysearch.org/ark:/61903/1:1:66KF-DB33
+2 TITL Civil death record (image read): James McEnroe, 4 April 1887, Tonyin — married, 80, farmer; informant Bernard McEnroe, son, present at death. Tullyvin registrar's district, entry 205
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-6152105
 1 FAMC @F6@
 1 FAMS @F8@
 0 @I18@ INDI
 1 NAME Michael /Brady/
 1 SEX M
 1 BIRT
-2 DATE ABT 1831
+2 DATE ABT 1835
 2 PLAC Monelty, Larah, Co. Cavan
 1 DEAT
-2 DATE 1901
+2 DATE 6 SEP 1904
 1 NOTE Farmer; named as the groom's father when Michael Brady of Larah married Rose Reilly in 1916
 1 NOTE Very probably the Michael Brady, 70, farmer, at Monelty (Larah South) in 1901 with wife Mary 50, and children James 30, Kate 21 and Michael 16 — the only Michael Brady of the right age in Larah whose father was also Michael
 1 NOTE Dead by 1911, when his widow Mary, 68, lives at Monelty with sons James (married to Bridget), Andrew and Michael, 26
@@ -443,6 +452,9 @@
 1 SOUR
 2 TITL Civil marriage record (image read): Michal Brady and Mary McEnroe, 2 Nov 1867, Roman Catholic chapel of Kill — Tullyvin registrar's district, Cootehill union, Co. Cavan, entry 16
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-3004000
+1 SOUR
+2 TITL Civil death record (image read): Michael Brady, 6 September 1904, Monelty — married, 69; informant James Brady, present at death. Tullyvin registrar's district, Cootehill union, entry 392
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4714833
 1 FAMC @F7@
 1 FAMS @F9@
 0 @I19@ INDI
@@ -474,6 +486,9 @@
 1 SOUR
 2 TITL Civil marriage record (image read): Michal Brady and Mary McEnroe, 2 Nov 1867, Roman Catholic chapel of Kill — Tullyvin registrar's district, Cootehill union, Co. Cavan, entry 16
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-3004000
+1 SOUR
+2 TITL Civil death record (image read): James McEnroe, 4 April 1887, Tonyin — married, 80, farmer; informant Bernard McEnroe, son, present at death. Tullyvin registrar's district, entry 205
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-6152105
 1 FAMC @F8@
 1 FAMS @F9@
 0 @I20@ INDI
