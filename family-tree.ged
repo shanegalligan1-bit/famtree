@@ -309,6 +309,8 @@
 1 NOTE 1911 census, Shankill Lower house 11: Rose Reilly, 30, single, keeping house for her brother John, 27 — their father already dead
 1 NOTE 1926 census, Shankill Lower: Rose Brady, 45, married nine years, four children
 1 NOTE Mother of John (c.1917), Michael (c.1919), Maggie (4 Mar 1921) and Rose (c.1925). Shown in amber because the link from Maggie to Gretta still needs the family's word
+1 NOTE Shankill Lower sits in the Ballyhaise registrar's district, in the union of Cavan. That was read off the header of her daughter Maggie's 1921 birth register page, and it is the filter that makes all further work on this family possible — th
+1 NOTE Her mother died before 31 March 1901, because her father was already a widower in that year's census
 1 SOUR
 2 TITL Civil marriage, Michael Brady of Larah and Rose Reilly of Shankill, Cavan Cathedral, 4 June 1916 (Cavan district, entry 250; register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-1735208
@@ -321,26 +323,34 @@
 1 SOUR
 2 TITL Birth of Maggie Brady, 4 Mar 1921, Shankill — Ballyhaise registrar's district, Cavan, entry 113; father Michael Brady, farmer; mother Rose formerly Reilly (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-1892634
+1 SOUR
+2 TITL Civil death record (image read): Patrick Reilly, 22 October 1905, Shankill — widower, 55, farmer; informant John Reilly, his mark, son, present at death. Ballyhaise registrar's district, union of Cavan, entry 102
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4810248
 1 FAMC @F5@
 1 FAMS @F11@
 0 @I13@ INDI
 1 NAME Peter /Reilly/
 1 SEX M
 1 BIRT
-2 DATE ABT 1840
+2 DATE ABT 1850
 2 PLAC Shankill Lower, Cavan
 1 DEAT
-2 DATE 1911
-1 NOTE Farmer; named as Rose Reilly's father on her 1916 marriage record
-1 NOTE Birth year is an estimate from his children's ages, not from a record
-1 NOTE Not at Shankill Lower in 1911, when his son John, 27, heads the house
-1 NOTE A puzzle: in 1901 the only Reilly boy called John at Shankill Lower is 15, son of Patrick Reilly, 50, a widowed farmer (house 9). Either Peter and Patrick are the same man, or Rose and John belong to a different house
+2 DATE 22 OCT 1905
+1 NOTE Farmer of Shankill; named as Rose Reilly's father on her 1916 marriage record, where the priest wrote Peter
+1 NOTE The 1901 census puzzle is now solved, or very nearly. A death record was read: Patrick Reilly, farmer of Shankill, died 22 October 1905 a widower aged 55, of broncho pneumonia. The informant was John Reilly, by his mark, written down as his
+1 NOTE That is the same household as the 1901 census — Patrick Reilly, 50, widowed farmer of Shankill Lower, with a son John aged 15 — and the same John who in 1911 heads the house at 27 with his sister Rose keeping house
+1 NOTE So Peter and Patrick are almost certainly one man known by both names, which was common. The only thing against it is the forename on Rose's marriage record. No rival Reilly household at Shankill was found
+1 NOTE Aged 55 in 1905 means born about 1850
+1 NOTE Seven Peter Reilly marriages and five Peter Reilly deaths in the Cavan district were read and ruled out; none is at Shankill
 1 SOUR
 2 TITL Civil marriage, Michael Brady of Larah and Rose Reilly of Shankill, Cavan Cathedral, 4 June 1916 (Cavan district, entry 250; register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-1735208
 1 SOUR
 2 TITL Census of Ireland 1911, Shankill Lower, Co. Cavan, house 11 — John Reilly 27, head, and sister Rose 30 (index read)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Civil death record (image read): Patrick Reilly, 22 October 1905, Shankill — widower, 55, farmer; informant John Reilly, his mark, son, present at death. Ballyhaise registrar's district, union of Cavan, entry 102
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4810248
 1 FAMS @F5@
 0 @I14@ INDI
 1 NAME James /Brady/
