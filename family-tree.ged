@@ -18,13 +18,14 @@
 1 NOTE William is recorded as married when he died, so his wife was alive at that date
 1 NOTE The record does not actually say she was his wife, so this is a strong inference rather than a proven fact
 1 NOTE A Margaret Galligan of Cuttragh took out the dog licence in 1878. She may be the same woman under a different form of the name
+1 NOTE Shown here as James Galligan's mother, which is the natural reading but not proved: she could in principle have been a second wife who was not his mother
 1 SOUR
 2 TITL Civil death record (image read): William Galligan, 20 Feb 1870, Cuttragh — Stradone registrar's district, Cavan union, entry 44
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-8096117
 1 SOUR
 2 TITL Dog licence register, 1878: Margaret Galligan, Cuttragh, Lavey
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TZL-3R11
-1 FAMS @F649@
+1 FAMS @F1@
 0 @I2@ INDI
 1 NAME William /Galligan/
 1 SEX M
@@ -58,7 +59,6 @@
 2 TITL Civil death record (image read): William Galligan, 20 Feb 1870, Cuttragh — Stradone registrar's district, Cavan union, entry 44
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-8096117
 1 FAMS @F1@
-1 FAMS @F649@
 0 @I3@ INDI
 1 NAME Rose /Rudden/
 1 SEX F
@@ -1127,7 +1127,7 @@
 2 TITL Fore, St Feichin's new cemetery (opened 1885) — transcription of 103 stones, interment.net: McCormack, Andy, d. 13 Sep 1991, age 77, h/o Margaret, Corbally; McCormack, Margaret, d. 13 Dec 1975, age 73, w/o Andy, Corbally
 2 NOTE https://interment.net/data/ireland/westmeath/newfechin/newfechin.htm
 1 FAMC @F22@
-1 FAMS @F650@
+1 FAMS @F649@
 0 @I52@ INDI
 1 NAME Margaret /McCormack/
 1 SEX F
@@ -1144,7 +1144,7 @@
 1 SOUR
 2 TITL Fore, St Feichin's new cemetery (opened 1885) — transcription of 103 stones, interment.net: McCormack, Andy, d. 13 Sep 1991, age 77, h/o Margaret, Corbally; McCormack, Margaret, d. 13 Dec 1975, age 73, w/o Andy, Corbally
 2 NOTE https://interment.net/data/ireland/westmeath/newfechin/newfechin.htm
-1 FAMS @F650@
+1 FAMS @F649@
 0 @I53@ INDI
 1 NAME Fr Pat /McCormack/
 1 SEX M
@@ -1623,13 +1623,13 @@
 1 NOTE Living — details held by the family
 1 NOTE Married name Fassihi
 1 FAMC @F38@
-1 FAMS @F651@
+1 FAMS @F650@
 0 @I91@ INDI
 1 NAME Matthew /Fassihi/
 1 SEX M
 1 NOTE Living — details held by the family
 1 NOTE Married to Sarah (née McCormack)
-1 FAMS @F651@
+1 FAMS @F650@
 0 @I92@ INDI
 1 NAME Stephen /McCormack/
 1 SEX M
@@ -1790,7 +1790,7 @@
 2 TITL Clonfert graveyard, Newmarket, Co. Cork — Historic Graves CO-CLFT-1423: Maura Shine, Inchintotane, d. 28 Dec 1983 aged 19; her father William d. 23 Jan 1991 aged 72; her mother Hannah d. 13 Apr 2011 aged 92
 2 NOTE https://historicgraves.com/clonfert/co-clft-1423/grave
 1 FAMC @F44@
-1 FAMS @F652@
+1 FAMS @F651@
 0 @I113@ INDI
 1 NAME Hannah /Shine/
 1 SEX F
@@ -1803,7 +1803,7 @@
 1 SOUR
 2 TITL Clonfert graveyard, Newmarket, Co. Cork — Historic Graves CO-CLFT-1423: Maura Shine, Inchintotane, d. 28 Dec 1983 aged 19; her father William d. 23 Jan 1991 aged 72; her mother Hannah d. 13 Apr 2011 aged 92
 2 NOTE https://historicgraves.com/clonfert/co-clft-1423/grave
-1 FAMS @F652@
+1 FAMS @F651@
 0 @I114@ INDI
 1 NAME Humphrey /Shine/
 1 SEX M
@@ -17336,6 +17336,7 @@
 1 FAMS @F648@
 0 @F1@ FAM
 1 HUSB @I2@
+1 WIFE @I1@
 1 CHIL @I5@
 0 @F2@ FAM
 1 HUSB @I4@
@@ -19797,15 +19798,12 @@
 1 HUSB @I1166@
 1 CHIL @I1140@
 0 @F649@ FAM
-1 HUSB @I2@
-1 WIFE @I1@
-0 @F650@ FAM
 1 HUSB @I51@
 1 WIFE @I52@
-0 @F651@ FAM
+0 @F650@ FAM
 1 HUSB @I91@
 1 WIFE @I90@
-0 @F652@ FAM
+0 @F651@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
 0 TRLR
