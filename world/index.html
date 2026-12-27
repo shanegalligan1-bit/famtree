@@ -1024,7 +1024,7 @@ const FAMCOL=['#8b9cff','#4fd1b5','#f6b24a','#ff8a7a','#c084fc','#60a5fa'];
 async function load(){let idx;try{idx=await (await fetch('../data/index.json')).json()}catch(e){idx={families:[]}}
   for(const f of idx.families){try{const d=await (await fetch('../'+f.file)).json();d.color=FAMCOL[FAMS.length%FAMCOL.length];FAMS.push(d);for(const id in d.people){const key=d.id+':'+id;P[key]={...d.people[id],id:key,fam:d.id,par:(d.people[id].par||[]).map(x=>d.id+':'+x),sp:(d.people[id].sp||[]).map(x=>d.id+':'+x)};FAMOF[key]=d}(d.places||[]).forEach(pl=>PLACES.push({...pl,fam:d.id,ids:(pl.ids||[]).map(x=>d.id+':'+x)}))}catch(e){console.error('family',f,e)}}
   stats();drawMap();finder();famcards()}
-function stats(){const ppl=Object.keys(P).length;const years=Object.values(P).map(p=>yearOf(p.b)).filter(Boolean);const span=years.length?Math.round((new Date().getFullYear()-Math.min(...years))/28):0;
+function stats(){const ppl=Object.keys(P).length;const years=Object.values(P).filter(p=>p.st!=='hyp').map(p=>yearOf(p.b)).filter(Boolean);const span=years.length?Math.round((new Date().getFullYear()-Math.min(...years))/28):0;
   document.getElementById('s-fam').textContent=FAMS.length;document.getElementById('s-ppl').textContent=ppl.toLocaleString();document.getElementById('s-plc').textContent=PLACES.length;document.getElementById('s-gen').textContent=span||'—'}
 // ---------- map ----------
 function drawMap(){const m=L.map('map',{zoomControl:true,attributionControl:false,worldCopyJump:true,minZoom:2,maxZoom:12,scrollWheelZoom:false});L.geoJSON(WORLD,{style:{color:'#4a5668',weight:.7,fillColor:'#222b38',fillOpacity:1},interactive:false}).addTo(m);m.setView([38,-40],3);
