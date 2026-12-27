@@ -942,6 +942,17 @@ body:not(.fan) .rings{display:none}
 /* start-your-branch */
 .modal{position:fixed;inset:0;background:rgba(29,51,40,.55);z-index:50;display:grid;place-items:center;padding:16px}
 .modal[hidden]{display:none}
+.llcard{background:var(--panel);color:var(--fg);border:1px solid var(--rule);border-radius:16px;width:min(560px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;overflow:hidden}
+.llhead{display:flex;justify-content:space-between;gap:12px;padding:16px 18px 6px}.llhead h2{margin:0;font-size:1.3rem}.llhead p{margin:4px 0 0;color:var(--muted);font-size:.88rem}
+.llx{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;min-width:40px;height:40px;flex:none}
+.llpick{display:flex;align-items:center;gap:8px;padding:6px 18px;font-size:.9rem;color:var(--muted)}.llpick select{flex:1;min-width:0;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:7px 12px}
+#ll-hint{padding:0 18px;font-size:.88rem}#ll-hint:empty{display:none}
+#ll-list{list-style:none;margin:8px 0 0;padding:6px 18px 18px;overflow-y:auto;flex:1;min-height:0}
+#ll-list li{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:stretch}
+#ll-list .no{color:var(--muted);font-size:.82rem;text-align:right;padding-top:12px;font-variant-numeric:tabular-nums}
+#ll-list button{font:inherit;text-align:left;width:100%;cursor:pointer;margin:3px 0;padding:8px 12px;border-radius:10px;border:1px solid var(--liv);background:var(--liv-bg);color:var(--fg)}
+#ll-list button.rec{border-color:var(--rec);background:var(--rec-bg)}#ll-list button.hyp{border:1px dashed var(--hyp);background:var(--hyp-bg)}
+#ll-list b{display:block;font-weight:600}#ll-list button span{display:block;font-size:.82rem;opacity:.8}
 .mbox{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:16px;width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:26px 26px 22px;box-shadow:var(--shadow)}
 .mbox .close{position:absolute;top:8px;right:10px;font:inherit;font-size:1.1rem;background:none;border:0;color:var(--muted);cursor:pointer;padding:4px 8px}
 .mbox .step{font-family:var(--display);font-style:italic;color:var(--muted);margin:0 0 4px}
@@ -1073,7 +1084,7 @@ h2{font-size:1.5rem}
         <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
         <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span>
         <span class="zoomctl"><button id="zin" aria-label="Zoom in">＋</button> <button id="zout" aria-label="Zoom out">－</button> <button id="zfit" title="Shrink to see everything">Overview</button><button id="zhome" title="Back to the default size">Reset</button> <span class="eyebrow" id="zlvl">100%</span></span>
-        <button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
+        <button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
         <span class="spacer"></span>
         <div class="legend"><span><i class="sw rec"></i>From a record</span><span><i class="sw hyp"></i>Family account, lead or best guess</span><span><i class="sw liv"></i>Living</span><span id="legend-hint" hidden></span></div>
       </div>
@@ -1219,6 +1230,10 @@ h2{font-size:1.5rem}
     <p class="why" id="tell-status" style="margin:10px 0 0"></p>
   </div>
 </div>
+<div class="modal" id="lline" hidden role="dialog" aria-modal="true" aria-labelledby="ll-title"><div class="llcard">
+  <div class="llhead"><div><h2 id="ll-title">Longest line</h2><p id="ll-sum"></p></div><button class="llx" id="ll-x" aria-label="Close">✕</button></div>
+  <label class="llpick">Start from <select id="ll-who"></select></label><div id="ll-hint"></div>
+  <ol id="ll-list" tabindex="0" aria-label="The line, one generation at a time"></ol></div></div>
 <div class="modal" id="branch" hidden role="dialog" aria-modal="true" aria-labelledby="br-title">
   <div class="mbox">
     <button class="close" id="br-x" aria-label="Close">✕</button>
@@ -2227,6 +2242,20 @@ function setLayout(m){window.descMode=m==='desc';fanMode=m==='fan'||m==='desc';d
 document.getElementById('lay-fan').addEventListener('click',()=>setLayout('fan'));document.getElementById('lay-desc').addEventListener('click',()=>setLayout('desc'));
 {const lab=document.getElementById('ring-n');function upd(){const n=Math.min(window.fanRings||6,window.fanMaxN||6);lab.textContent=window.innerWidth<700?(n+(window.fanMaxN>n?' of '+window.fanMaxN:'')+' gens'):(n+' generation'+(n===1?'':'s')+(window.fanMaxN>n?' of '+window.fanMaxN:''))}function setRings(d){const cur=Math.min(window.fanRings||6,window.fanMaxN||6);window.fanRings=Math.max(1,Math.min(6,cur+d));if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()}document.getElementById('ring-less').addEventListener('click',()=>setRings(-1));document.getElementById('ring-more').addEventListener('click',()=>setRings(1));window.updRings=upd}document.getElementById('lay-classic').addEventListener('click',()=>setLayout('classic'));
 try{setLayout(fanMode?'fan':'classic')}catch(e){console.error('layout',e)}
+
+// ---------- LONGEST LINE: one person per generation, as far back as the tree goes ----------
+{const box=document.getElementById('lline'),who=document.getElementById('ll-who'),list=document.getElementById('ll-list'),hint=document.getElementById('ll-hint'),openB=document.getElementById('ll-open');
+ function lineOf(id){pedDepth(id);const out=[id];let c=id;while(P[c].par.length){c=P[c].par.reduce((a,b)=>PD[b]>PD[a]?b:a);out.push(c)}return out}
+ const rel=(d,p)=>{if(!d)return 'Starts here';const w=p.g==='m'?'father':p.g==='f'?'mother':'parent';return d===1?w[0].toUpperCase()+w.slice(1):d===2?'Grand'+w:d===3?'Great-grand'+w:(d-2)+'× great-grand'+w};
+ function fill(id){const ids=[...new Set([id,...Object.keys(P).filter(k=>P[k].st==='liv')])].sort((a,b)=>P[a].n.localeCompare(P[b].n));who.innerHTML='';ids.forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=P[k].n;who.appendChild(o)});who.value=id}
+ function draw(id){const L=lineOf(id);const n=s=>L.filter(k=>P[k].st===s).length;const lv=n('liv'),rc=n('rec'),hy=n('hyp');
+  document.getElementById('ll-sum').textContent=`${L.length-1} generation${L.length===2?'':'s'} of ancestors: `+[lv?`${lv} living`:'',rc?`${rc} from records`:'',hy?`${hy} unproven (amber)`:''].filter(Boolean).join(', ')+(L.length>1?', counting the person it starts from.':'.');
+  hint.innerHTML='';const near=[...P[id].sp,...kidsOf(id)].map(k=>[k,lineOf(k).length]).sort((a,b)=>b[1]-a[1])[0];
+  if(near&&near[1]>L.length+1){const a=document.createElement('button');a.className='btn ghost sm';a.textContent=`${first(P[near[0]].n)}'s line goes back ${near[1]-1} generations`;a.addEventListener('click',()=>{fill(near[0]);draw(near[0])});hint.appendChild(a)}
+  list.innerHTML='';L.forEach((k,i)=>{const p=P[k];const li=document.createElement('li');const no=document.createElement('div');no.className='no';no.textContent=i||'';const b=document.createElement('button');b.type='button';b.className=p.st;const nm=document.createElement('b');nm.textContent=p.n;const sp=document.createElement('span');sp.textContent=[rel(i,p),yearsOf(p),(p.pl||'').split(';')[0].split('→')[0].trim()].filter(Boolean).join(' · ');b.append(nm,sp);b.addEventListener('click',()=>{close();goTo(k)});li.append(no,b);list.appendChild(li)});list.scrollTop=0}
+ function close(){box.hidden=true;openB.focus()}
+ openB.addEventListener('click',()=>{const id=fanRoot||myPerson||'shane';fill(id);draw(id);box.hidden=false;who.focus()});
+ who.addEventListener('change',()=>draw(who.value));document.getElementById('ll-x').addEventListener('click',close);box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()})}
 
 // ---------- HOVER CARD + MINI-MAP ----------
 const tipEl=document.getElementById('tip');let tipTimer=null,tipId=null;
