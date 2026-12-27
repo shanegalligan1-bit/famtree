@@ -19169,6 +19169,8 @@
 1 NOTE His headstone at Clonfert gives his death as 28 August 1936
 1 NOTE The FamilySearch shared tree names him as Mary Josephine's father but dates him to 1866, which the census contradicts
 1 NOTE It is the only Cork household we found with a Timothy, Mary and Julia of the right ages
+1 NOTE His marriage is found: Jeremiah O'Keefe of Dromtariff married Julia O'Connell of Gooseberryhill at Newmarket on 29 May 1886. His father was Jeremiah O'Keefe; the witnesses were John Sullivan and Hannah Buckley
+1 NOTE He came from Dromtariff, a parish south of Kanturk, and married into Gooseberryhill, his wife's home place. The 1911 census has them married 26 years, which fits
 1 SOUR
 2 TITL Census of Ireland 1901 and 1911, O'Keeffe at Gooseberry Hill, Co. Cork (National Archives transcription, checked 26 Dec 2026)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -19178,6 +19180,9 @@
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Mary Josephine O'Keeffe (G6VY-KQS), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-KQS
+1 SOUR
+2 TITL Church marriage record: Jeremiah O Keefe of Dromtariff and Julia O Connell of Gooseberryhill, 29 May 1886, Newmarket; fathers Jeremiah O Keefe and Denis O Connell; witnesses John Sullivan and Hannah Buckley (RootsIreland transcript, read by
+2 NOTE https://www.rootsireland.ie/
 1 FAMS @F726@
 1 FAMC @F903@
 0 @I1563@ INDI
@@ -19212,31 +19217,42 @@
 1 SOUR
 2 TITL Civil birth: Julia Keeffe, 28 Nov 1896, Gooseberryhill (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-10883330
+1 SOUR
+2 TITL Church marriage record: Jeremiah O Keefe of Dromtariff and Julia O Connell of Gooseberryhill, 29 May 1886, Newmarket; fathers Jeremiah O Keefe and Denis O Connell; witnesses John Sullivan and Hannah Buckley (RootsIreland transcript, read by
+2 NOTE https://www.rootsireland.ie/
 1 FAMS @F726@
 1 FAMC @F904@
 0 @I1564@ INDI
 1 NAME Jeremiah /O'Keeffe/
 1 SEX M
 1 BIRT
-2 PLAC Clonfert, County Cork, Ireland
+2 PLAC Dromtariff, Co. Cork
 1 NOTE Named only in the FamilySearch shared tree. Its birth year for him, 1846, is impossible for the father of a man born in the 1850s, so we have dropped it
 1 NOTE A Timothy Keeffe, not a Jeremiah, held land at Gooseberry Hill in 1852
+1 NOTE Now confirmed by a record: named as the groom's father when his son Jeremiah, of Dromtariff, married Julia O'Connell at Newmarket on 29 May 1886
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Mary Josephine O'Keeffe (G6VY-KQS), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-KQS
 1 SOUR
 2 TITL Griffith's Valuation, 1854, searched at Irish Roots 26 Dec 2026
 2 NOTE https://app.irishroots.ie/griffiths
+1 SOUR
+2 TITL Church marriage record: Jeremiah O Keefe of Dromtariff and Julia O Connell of Gooseberryhill, 29 May 1886, Newmarket; fathers Jeremiah O Keefe and Denis O Connell; witnesses John Sullivan and Hannah Buckley (RootsIreland transcript, read by
+2 NOTE https://www.rootsireland.ie/
 1 FAMS @F903@
 0 @I1565@ INDI
 1 NAME Denis /O'Connell/
 1 SEX M
 1 BIRT
-2 PLAC Clonfert, County Cork, Ireland
+2 PLAC Gooseberryhill, Clonfert parish, Co. Cork
 1 NOTE Named only in the FamilySearch shared tree. Its birth year for him, 1848, is impossible for the father of a woman born in the 1850s, so we have dropped it
+1 NOTE Now confirmed by a record: named as the bride's father when his daughter Julia, of Gooseberryhill, married Jeremiah O'Keefe at Newmarket on 29 May 1886
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Mary Josephine O'Keeffe (G6VY-KQS), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-KQS
+1 SOUR
+2 TITL Church marriage record: Jeremiah O Keefe of Dromtariff and Julia O Connell of Gooseberryhill, 29 May 1886, Newmarket; fathers Jeremiah O Keefe and Denis O Connell; witnesses John Sullivan and Hannah Buckley (RootsIreland transcript, read by
+2 NOTE https://www.rootsireland.ie/
 1 FAMS @F904@
 0 @I1566@ INDI
 1 NAME Hervey /Kavanagh/
