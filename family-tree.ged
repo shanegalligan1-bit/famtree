@@ -272,6 +272,12 @@
 1 SOUR
 2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
 2 NOTE https://rootsireland.ie/
+1 SOUR
+2 TITL Birth of Margaret Smith, 9 Aug 1890, Carrickmore — Ballyhaise registrar's district, Cavan, entry 271; father John Smith, farmer; mother Catherine formerly Fay (register image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1890/02417/1900756.pdf
+1 SOUR
+2 TITL Census 1901, Carrickmore, Ballyhaise DED, Co. Cavan — Smith households (houses 5, 6, 7, 9, 10); house 7: John 50 farmer, Eliza 14, John 12, Margaret 10. Census 1911: Smith houses 3, 4 and 9 only — house 7's family gone
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&county=Cavan&townland=Carrickmore&surname=Smith&firstname=
 1 FAMS @F4@
 0 @I11@ INDI
 1 NAME Mary /Smith/
