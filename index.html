@@ -909,7 +909,13 @@ body.fan .fanwrap{display:grid} body.fan #canvas{display:none} body.fan .zoomctl
 .rings{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--rule);border-radius:999px;background:var(--panel);font-size:.85rem;color:var(--muted)}
 .rings button{font:inherit;font-size:1rem;background:none;border:0;color:var(--fg);width:30px;height:30px;cursor:pointer}
 .rings span{min-width:98px;text-align:center}
-body:not(.fan) .rings{display:none}
+body:not(.fan) .rings,body:not(.fan) #ring-all{display:none}
+.ringline{fill:none;stroke:var(--rule);stroke-width:1;opacity:.6}
+.bigctl{display:none;position:absolute;left:14px;bottom:22px;z-index:4;background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:6px 8px;box-shadow:var(--shadow);align-items:center;gap:6px;font-size:.85rem;color:var(--muted)} .bigctl #big-lvl{min-width:42px;text-align:center}
+body.fan.bigfan .bigctl{display:inline-flex}
+body.fan.bigfan .fanwrap{display:block;overflow:auto;padding:0!important;touch-action:pan-x pan-y;overscroll-behavior:contain}
+body.bigfan #fan{max-width:none;max-height:none;touch-action:pan-x pan-y;margin:0 auto} body.bigfan #fan:active{cursor:grabbing}
+body.bigfan .dyk{display:none} body.bigfan .wedge path{stroke-dasharray:none!important;stroke-width:.8;transition:none} body.bigfan .wedge.sel path,body.bigfan .wedge:hover path{stroke-width:2.5;filter:none} body.bigfan .wedge.hit path{stroke-width:5}
 .wedge{cursor:pointer}
 .wedge path{stroke:var(--paper);stroke-width:1.5;fill:var(--panel);transition:stroke-width .15s,filter .15s}
 /* fan wedges are coloured by evidence, the same as the legend and the classic tree: green = record read, amber dashed = family account or best guess, grey = living */
@@ -1087,7 +1093,7 @@ h2{font-size:1.5rem}
       <div class="toolbar">
         <input type="search" id="search" placeholder="Find a person…" aria-label="Find a person">
         <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
-        <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span>
+        <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span><button id="ring-all" class="btn sm" hidden>Show all</button>
         <span class="zoomctl"><button id="zin" aria-label="Zoom in">＋</button> <button id="zout" aria-label="Zoom out">－</button> <button id="zfit" title="Shrink to see everything">Overview</button><button id="zhome" title="Back to the default size">Reset</button> <span class="eyebrow" id="zlvl">100%</span></span>
         <button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="dc-open" class="btn ghost sm">Documents</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
         <span class="spacer"></span>
@@ -1097,6 +1103,7 @@ h2{font-size:1.5rem}
         <div class="canvas" id="canvas"><svg id="tree" xmlns="http://www.w3.org/2000/svg"></svg></div>
         <div class="fanwrap" id="fanwrap"><svg id="fan" xmlns="http://www.w3.org/2000/svg" viewBox="-560 -560 1120 1120" role="img" aria-label="Fan chart of ancestors"></svg></div>
         <div class="crumb" id="crumb" hidden></div>
+        <div class="bigctl"><button id="big-out" class="btn ghost sm" aria-label="Zoom out">−</button><span id="big-lvl">100%</span><button id="big-in" class="btn ghost sm" aria-label="Zoom in">+</button><button id="big-fit" class="btn ghost sm">Whole circle</button><button id="big-mid" class="btn ghost sm">Centre</button></div>
         <div class="tip" id="tip" aria-hidden="true"></div>
         <div class="dyk" id="dyk"></div>
         <div class="minimap" id="minimap" hidden><div id="mmap" aria-label="Where this part of the family came from" role="img"></div><div class="mmz"><button type="button" id="mm-in" aria-label="Zoom in">+</button><button type="button" id="mm-out" aria-label="Zoom out">−</button></div><button id="mm-open">Explore the places →</button></div>
@@ -2165,7 +2172,7 @@ function shortName(n){return n.replace(/\s*\((née|nee)[^)]*\)/i,'').replace(/\s
 function arcPath(r1,r2,a0,a1){const rad=d=>d*Math.PI/180;const large=(a1-a0)>180?1:0;const pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];const [x1,y1]=pt(r2,a0),[x2,y2]=pt(r2,a1),[x3,y3]=pt(r1,a1),[x4,y4]=pt(r1,a0);return `M${x1.toFixed(1)} ${y1.toFixed(1)}A${r2} ${r2} 0 ${large} 1 ${x2.toFixed(1)} ${y2.toFixed(1)}L${x3.toFixed(1)} ${y3.toFixed(1)}A${r1} ${r1} 0 ${large} 0 ${x4.toFixed(1)} ${y4.toFixed(1)}Z`}
 function fitText(t,max){return t.length>max?t.slice(0,Math.max(3,max-1))+'…':t}
 function yearsOf(p){const b=yearOf(p.b),d=yearOf(p.d);if(p.st==='liv')return '';if(!b&&!d)return '';return (b?(p.b.includes('c.')?'c.':'')+b:'?')+'–'+(d?d:(p.d?'?':''))}
-function buildFan(root){if(window.descMode)return buildDesc(root);fanRoot=root;fan.innerHTML='';const R=540,r0=window.innerWidth<700?110:84,margin=14;const mob=window.innerWidth<700;const n=Math.min(window.fanRings||6,6,Math.max(1,pedDepth(root)));window.fanMaxN=pedDepth(root);const WT=[0,1,1,1,1,1,1].slice(0,n+1);const tot=WT.reduce((a,b)=>a+b,0);const RW=WT.map(w=>w/tot*(R-r0-margin));const rIn=g=>r0+RW.slice(1,g).reduce((a,b)=>a+b,0);const rw0=(R-r0-margin)/n;
+function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(root)>6)return buildBig(root,Math.min(window.fanRings,pedDepth(root)));leaveBig();if(window.descMode)return buildDesc(root);fanRoot=root;fan.innerHTML='';const R=540,r0=window.innerWidth<700?110:84,margin=14;const mob=window.innerWidth<700;const n=Math.min(window.fanRings||6,6,Math.max(1,pedDepth(root)));window.fanMaxN=pedDepth(root);const WT=[0,1,1,1,1,1,1].slice(0,n+1);const tot=WT.reduce((a,b)=>a+b,0);const RW=WT.map(w=>w/tot*(R-r0-margin));const rIn=g=>r0+RW.slice(1,g).reduce((a,b)=>a+b,0);const rw0=(R-r0-margin)/n;
   const rad=d=>d*Math.PI/180;const FU=mob?13:11.5;const FS=[0,FU,FU,FU,FU,FU,FU];const GAP=mob?3.2:2.6; // degrees either side of the top seam, where the generation labels sit
   const g=el('g',{});fan.appendChild(g);
   function wedge(id,gen,a0,a1,side){const p=P[id];const r1=rIn(gen),r2=r1+RW[gen],rw=RW[gen];const w=el('g',{class:'wedge node '+p.st+' '+side+(id===myPerson?' me':''),'data-id':id,tabindex:0,role:'button','aria-label':p.n});
@@ -2203,23 +2210,71 @@ function buildFan(root){if(window.descMode)return buildDesc(root);fanRoot=root;f
   const c=el('g',{class:'fancore node '+rp.st+(fanRoot===myPerson?' me':''),'data-id':fanRoot});c.appendChild(el('circle',{cx:0,cy:0,r:r0-6}));
   const cf=mob?19:14;const nmParts=shortName(rp.n).split(' ');const ln=nmParts.pop();c.appendChild(el('text',{x:0,y:-cf*.4,'font-size':cf},nmParts.join(' ')));c.appendChild(el('text',{x:0,y:cf*.8,'font-size':cf},ln));const yr=yearsOf(rp)||(fanRoot===myPerson?'you':'');if(yr)c.appendChild(el('text',{x:0,y:cf*1.9,class:'yr','font-size':cf*.65},yr));
   c.addEventListener('click',()=>select(fanRoot,'tree'));fan.appendChild(c);
-  const crumb=document.getElementById('crumb');const home=myPerson||'shane';if(fanRoot!==home){crumb.hidden=false;crumb.innerHTML=`Centred on <b>${rp.n}</b><a id="crumb-back">${myPerson?'Back to you':'Back'}</a>`;crumb.querySelector('#crumb-back').addEventListener('click',()=>setFanRoot(home))}else crumb.hidden=true;
+  fanCrumb();
   if(window.updRings)updRings();
   try{mmRefresh()}catch(e){}}
+function fanCrumb(){const rp=P[fanRoot],crumb=document.getElementById('crumb');const home=myPerson||'shane';if(fanRoot!==home){crumb.hidden=false;crumb.innerHTML=`Centred on <b>${rp.n}</b><a id="crumb-back">${myPerson?'Back to you':'Back'}</a>`;crumb.querySelector('#crumb-back').addEventListener('click',()=>setFanRoot(home))}else crumb.hidden=true}
+
+// ---------- BIG CIRCLE: more than six generations, drawn full size inside a scrolling box ----------
+// Each branch gets only the angle its people need for a readable name, so empty branches take no room.
+const fwrap=document.getElementById('fanwrap');let big=null;
+function leaveBig(){if(!big)return;big=null;document.body.classList.remove('bigfan');fan.style.width=fan.style.height='';if(window.fanResetView)fanResetView()}
+function bigZoom(z,keep=true){if(!big)return;const o=big.z,cw=fwrap.clientWidth,ch=fwrap.clientHeight;const fit=Math.min(cw,ch)/big.size;z=Math.max(fit,Math.min(2,z));
+  const mx=keep?(fwrap.scrollLeft+cw/2)/(big.size*o):.5,my=keep?(fwrap.scrollTop+ch/2)/(big.size*o):.5;big.z=z;fan.style.width=fan.style.height=(big.size*z)+'px';fwrap.scrollLeft=mx*big.size*z-cw/2;fwrap.scrollTop=my*big.size*z-ch/2;
+  document.getElementById('big-lvl').textContent=Math.round(z*100)+'%'}
+function bigShow(id){if(!big)return false;const w=fan.querySelector(`.node[data-id="${id}"]`);if(!w)return false;if(big.z<.8)bigZoom(1);const a=w.getBoundingClientRect(),b=fwrap.getBoundingClientRect();fwrap.scrollBy({left:a.left+a.width/2-b.left-b.width/2,top:a.top+a.height/2-b.top-b.height/2,behavior:'smooth'});return true}
+function buildBig(root,n){
+  const same=big&&fanRoot===root&&big.n===n?{z:big.z,l:fwrap.scrollLeft,t:fwrap.scrollTop}:null;
+  fanRoot=root;window.fanMaxN=pedDepth(root);fan.innerHTML='';hideTip();
+  const kids=id=>{const ps=P[id].par;const fa=ps.find(q=>P[q].g==='m')||ps.find(q=>P[q].g!=='f'),mo=ps.find(q=>P[q].g==='f'&&q!==fa)||ps.find(q=>q!==fa);return [fa,mo].filter(Boolean)};
+  const cnt=[1];{let row=[root];for(let i=1;i<=n;i++){row=row.flatMap(kids);cnt[i]=row.length}}
+  // rings with few people hold names along the ring and can be thin; crowded rings hold names along the radius
+  const along=[];for(let i=1;i<=n;i++)along[i]=i<=3||(i>6&&cnt[i]<=6);
+  const r0=84,rs=[0,r0];for(let i=1;i<=n;i++)rs[i+1]=rs[i]+(i<=3?66:along[i]?44:136);
+  const G=2.8*Math.PI/180,mid=i=>(rs[i]+rs[i+1])/2;
+  let memo;const need=(id,gen)=>{const k=id+'|'+gen;if(memo.has(k))return memo.get(k);const own=(along[gen]?(gen===1?96:gen===2?142:158):17)/mid(gen);const v=gen<n?Math.max(own,kids(id).reduce((a,q)=>a+need(q,gen+1),0)):own;memo.set(k,v);return v};
+  const top=kids(root),room=2*Math.PI-2*G;let tot;
+  for(let t=0;t<120;t++){memo=new Map();tot=top.reduce((a,q)=>a+need(q,1),0);if(tot<=room)break;for(let i=3;i<=n+1;i++)rs[i]+=12*Math.min(1,(i-2)/5)} // widen until everyone fits
+  const R=rs[n+1]+26,g=el('g',{});for(let i=5;i<=n;i++)fan.appendChild(el('circle',{cx:0,cy:0,r:rs[i+1],class:'ringline'}));fan.appendChild(g);
+  const deg=a=>a*180/Math.PI;
+  function split(ids,gen,a0,a1){const w=ids.map(q=>need(q,gen)),sum=w.reduce((a,b)=>a+b,0),slack=Math.max(0,a1-a0-sum);let a=a0;const c=Math.cos((a0+a1)/2);const ord=ids.map((q,i)=>i);if(c<0||gen===1)ord.reverse();
+    ord.forEach(i=>{const b=a+w[i]+slack*(.5/ids.length+.5*w[i]/sum);draw(ids[i],gen,a,b);a=b})}
+  function draw(id,gen,a0,a1){const p=P[id],r1=rs[gen],r2=rs[gen+1],rc=mid(gen),ac=(a0+a1)/2,arc=(a1-a0)*rc;
+    const w=el('g',{class:'wedge node '+p.st+(id===myPerson?' me':''),'data-id':id,tabindex:0,role:'button','aria-label':p.n});w.appendChild(el('path',{d:arcPath(r1,r2,deg(a0),deg(a1))}));
+    const al=along[gen],len=al?2*(rc-12)*Math.sin(Math.min(Math.PI,a1-a0)/2)-10:r2-r1-12,tall=al?r2-r1:arc;const yr=yearsOf(p)||(p.st==='liv'?relLabel(id):'');const two=yr&&tall>=29;
+    let fs=gen<=4?13:11.5;const nm=shortName(p.n);nmCtx.font='500 100px '+(getComputedStyle(document.body).fontFamily||'sans-serif');const wd=nmCtx.measureText(nm).width/100;let txt=nm;if(wd*fs>len){fs=Math.max(9,len/wd);if(wd*fs>len)txt=fitText(nm,Math.floor(nm.length*len/(wd*fs)))}
+    let rot=al?deg(ac)+90:deg(ac);rot=((rot+180)%360+360)%360-180;if(rot>90||rot<-90)rot+=180;
+    const t=el('text',{'text-anchor':'middle','font-size':fs.toFixed(1),transform:`translate(${(rc*Math.cos(ac)).toFixed(1)} ${(rc*Math.sin(ac)).toFixed(1)}) rotate(${rot.toFixed(2)})`});
+    t.appendChild(el('tspan',{x:0,y:two?-1.5:fs*.35},txt));if(two)t.appendChild(el('tspan',{x:0,y:fs*.95+1,class:'yr','font-size':9.5},fitText(yr,Math.max(6,Math.floor(len/5)))));w.appendChild(t);
+    w.addEventListener('click',()=>{if(!big.drag)select(id,'tree')});w.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(id,'tree')}});w.addEventListener('pointerenter',()=>showTip(id,w));w.addEventListener('pointerleave',hideTip);
+    g.appendChild(w);const k=kids(id);if(k.length){if(gen<n)split(k,gen+1,a0,a1);else w.appendChild(el('circle',{cx:(r2-4)*Math.cos(ac),cy:(r2-4)*Math.sin(ac),r:3,fill:'var(--accent)'}))}}
+  split(top,1,-Math.PI/2+G,1.5*Math.PI-G);
+  const ringName=i=>['','Parents','Grandparents','Great-grand'][i]||(i-2)+'× great';
+  for(let i=1;i<=n;i++)fan.appendChild(el('text',{transform:`translate(0 ${(-mid(i)).toFixed(1)}) rotate(-90)`,class:'fanlab','text-anchor':'middle','font-size':i<=3?9.5:along[i]?8.5:12},ringName(i)));
+  const rp=P[root],c=el('g',{class:'fancore node '+rp.st+(root===myPerson?' me':''),'data-id':root});c.appendChild(el('circle',{cx:0,cy:0,r:r0-6}));const parts=shortName(rp.n).split(' '),ln=parts.pop();c.appendChild(el('text',{x:0,y:-5,'font-size':15},parts.join(' ')));c.appendChild(el('text',{x:0,y:13,'font-size':15},ln));const yr=yearsOf(rp);if(yr)c.appendChild(el('text',{x:0,y:30,class:'yr','font-size':10.5},yr));c.addEventListener('click',()=>{if(!big.drag)select(root,'tree')});fan.appendChild(c);
+  fan.setAttribute('viewBox',`${-R} ${-R} ${2*R} ${2*R}`);document.body.classList.add('bigfan');big={n,size:2*R,z:same?same.z:1,drag:false};
+  if(same){bigZoom(same.z);fwrap.scrollLeft=same.l;fwrap.scrollTop=same.t}else bigZoom(1,false);
+  fanCrumb();if(window.updRings)updRings();try{mmRefresh()}catch(e){}}
+{ // drag to move with a mouse; touch uses the browser's own scrolling
+  let d=null;fwrap.addEventListener('pointerdown',e=>{if(!big)return;big.drag=false;if(e.pointerType==='mouse'&&e.button===0&&e.target!==fwrap)d={x:e.clientX,y:e.clientY,l:fwrap.scrollLeft,t:fwrap.scrollTop}});
+  window.addEventListener('pointermove',e=>{if(!d||!big)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dx)+Math.abs(dy)>5){big.drag=true;hideTip()}if(big.drag){fwrap.scrollLeft=d.l-dx;fwrap.scrollTop=d.t-dy}});window.addEventListener('pointerup',()=>{d=null});
+  fwrap.addEventListener('wheel',e=>{if(!big||!e.ctrlKey)return;e.preventDefault();bigZoom(big.z*(e.deltaY>0?.88:1.14))},{passive:false});
+  document.getElementById('big-in').addEventListener('click',()=>bigZoom(big.z*1.35));document.getElementById('big-out').addEventListener('click',()=>bigZoom(big.z/1.35));document.getElementById('big-fit').addEventListener('click',()=>bigZoom(0));document.getElementById('big-mid').addEventListener('click',()=>bigZoom(1,false));
+}
 // pinch to zoom / drag to pan the fan (phones mostly; mouse wheel on desktop)
 try{const VB0={x:-560,y:-560,w:1120,h:1120};let vb={...VB0};const ptrs=new Map();let pinch=null,moved=false;
  function apply(){fan.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)}
  function zoomAt(cx,cy,f){const nw=Math.max(220,Math.min(1120,vb.w*f));const k=nw/vb.w;vb={x:cx-(cx-vb.x)*k,y:cy-(cy-vb.y)*k,w:nw,h:nw};clamp();apply()}
  function clamp(){const lim=560;vb.x=Math.max(-lim,Math.min(lim-vb.w,vb.x));vb.y=Math.max(-lim,Math.min(lim-vb.h,vb.y))}
  function toSvg(e){const r=fan.getBoundingClientRect();const sc=Math.min(r.width,r.height);const ox=(r.width-sc)/2,oy=(r.height-sc)/2;return [vb.x+(e.clientX-r.left-ox)/sc*vb.w,vb.y+(e.clientY-r.top-oy)/sc*vb.h]}
- fan.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),vb:{...vb}}}});
+ fan.addEventListener('pointerdown',e=>{if(big)return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),vb:{...vb}}}});
  fan.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const prev=ptrs.get(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
    if(ptrs.size===2&&pinch){const [a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);const f=pinch.d/d;const mid={clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2};const [cx,cy]=toSvg(mid);vb={...pinch.vb};zoomAt(cx,cy,f);moved=true}
    else if(ptrs.size===1&&vb.w<1119){const r=fan.getBoundingClientRect();const sc=Math.min(r.width,r.height);const dx=(e.clientX-prev.x)/sc*vb.w,dy=(e.clientY-prev.y)/sc*vb.h;if(Math.abs(dx)+Math.abs(dy)>0.5)moved=true;vb.x-=dx;vb.y-=dy;clamp();apply()}},{passive:true});
  const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null};fan.addEventListener('pointerup',up);fan.addEventListener('pointercancel',up);fan.addEventListener('pointerleave',up);
  fan.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
- let lastTap=0;fan.addEventListener('pointerup',e=>{const t=Date.now();if(t-lastTap<300){vb={...VB0};apply()}lastTap=t});
- fan.addEventListener('wheel',e=>{if(!e.ctrlKey&&Math.abs(e.deltaY)<2)return;e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(cx,cy,e.deltaY>0?1.12:0.89)},{passive:false});
+ let lastTap=0;fan.addEventListener('pointerup',e=>{if(big)return;const t=Date.now();if(t-lastTap<300){vb={...VB0};apply()}lastTap=t});
+ fan.addEventListener('wheel',e=>{if(big)return;if(!e.ctrlKey&&Math.abs(e.deltaY)<2)return;e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(cx,cy,e.deltaY>0?1.12:0.89)},{passive:false});
  window.fanResetView=()=>{vb={...VB0};apply()};}catch(e){console.error('pinch',e)}
 
 // Descendants sunburst: the chosen person in the middle, children in the first ring, grandchildren outside them …
@@ -2296,7 +2351,7 @@ document.getElementById('ged-file').addEventListener('change',async e=>{const f=
 function setFanRoot(id){if(window.fanResetView)fanResetView();buildPedigree(id);buildFan(id);document.querySelectorAll('.drawer').forEach(d=>d.classList.remove('open'))}
 function setLayout(m){window.descMode=m==='desc';fanMode=m==='fan'||m==='desc';document.body.classList.toggle('fan',fanMode);document.body.classList.toggle('desc',!!window.descMode);document.getElementById('lay-fan').setAttribute('aria-pressed',m==='fan');document.getElementById('lay-desc').setAttribute('aria-pressed',m==='desc');document.getElementById('lay-classic').setAttribute('aria-pressed',!fanMode);if(fanMode&&typeof buildFan==='function'&&fanRoot)buildFan(fanRoot);document.getElementById('legend-hint').textContent=fanMode?"Father's side left, mother's right; tap anyone":'Reads left to right; click anyone';try{localStorage.setItem('gt-layout',fanMode?'fan':'classic')}catch(e){}if(!fanMode&&Z.tree)Z.tree.home()}
 document.getElementById('lay-fan').addEventListener('click',()=>setLayout('fan'));document.getElementById('lay-desc').addEventListener('click',()=>setLayout('desc'));
-{const lab=document.getElementById('ring-n');function upd(){const n=Math.min(window.fanRings||6,window.fanMaxN||6);lab.textContent=window.innerWidth<700?(n+(window.fanMaxN>n?' of '+window.fanMaxN:'')+' gens'):(n+' generation'+(n===1?'':'s')+(window.fanMaxN>n?' of '+window.fanMaxN:''))}function setRings(d){const cur=Math.min(window.fanRings||6,window.fanMaxN||6);window.fanRings=Math.max(1,Math.min(6,cur+d));if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()}document.getElementById('ring-less').addEventListener('click',()=>setRings(-1));document.getElementById('ring-more').addEventListener('click',()=>setRings(1));window.updRings=upd}document.getElementById('lay-classic').addEventListener('click',()=>setLayout('classic'));
+{const lab=document.getElementById('ring-n');function upd(){const n=Math.min(window.fanRings||6,window.fanMaxN||6,window.descMode?6:99);const a=document.getElementById('ring-all');a.hidden=!!window.descMode||(window.fanMaxN||0)<=6;a.textContent=n>6?'Back to 6':'Show all '+window.fanMaxN;lab.textContent=window.innerWidth<700?(n+(window.fanMaxN>n?' of '+window.fanMaxN:'')+' gens'):(n+' generation'+(n===1?'':'s')+(window.fanMaxN>n?' of '+window.fanMaxN:''))}function setRings(d){const cap=window.descMode?6:Math.max(6,window.fanMaxN||6),cur=Math.min(window.fanRings||6,window.fanMaxN||6,cap);window.fanRings=Math.max(1,Math.min(cap,cur+d));if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()}document.getElementById('ring-all').addEventListener('click',()=>{window.fanRings=(window.fanRings||6)>6?6:99;if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()});document.getElementById('ring-less').addEventListener('click',()=>setRings(-1));document.getElementById('ring-more').addEventListener('click',()=>setRings(1));window.updRings=upd}document.getElementById('lay-classic').addEventListener('click',()=>setLayout('classic'));
 try{setLayout(fanMode?'fan':'classic')}catch(e){console.error('layout',e)}
 
 // ---------- DOCUMENTS ----------
@@ -2445,7 +2500,7 @@ makeZoom('family','fcanvas',fsvg,()=>FW,()=>FHt,{zin:'fzin',zout:'fzout',fit:'fz
 {const st=Z.family;const orig=st.fit;st.fit=()=>{orig();if(st.z<.6){st.setZ(.7);const c=document.getElementById('fcanvas');const j=(myPerson&&fpos[myPerson])||fpos.john;c.scrollLeft=(j.x+FB/2)*.7-c.clientWidth/2;c.scrollTop=Math.max(0,j.y*.7-c.clientHeight/2)}}}
 
 // ---------- SEARCH ----------
-document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#tree .node, #fan .node').forEach(n=>n.classList.toggle('hit',!!q&&P[n.dataset.id].n.toLowerCase().includes(q)));
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#tree .node, #fan .node').forEach(n=>n.classList.toggle('hit',!!q&&P[n.dataset.id].n.toLowerCase().includes(q)));if(big&&q.length>2){const h=fan.querySelector('.node.hit');if(h)bigShow(h.dataset.id)}
   if(q){const hit=Object.keys(P).find(id=>P[id].n.toLowerCase().includes(q));if(hit&&q.length>2){if(hit in pos){select(hit,'tree')}else{select(hit,'tree');}}}});
 
 // ---------- TABS ----------
