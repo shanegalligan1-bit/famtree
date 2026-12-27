@@ -937,6 +937,10 @@ body.bigfan .dyk{display:none} body.bigfan .wedge path{stroke-dasharray:none!imp
 .drawer .topact{display:block;width:100%;margin:12px 0 4px;text-align:center}
 .crumb{position:absolute;top:12px;left:12px;z-index:4;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:.88rem;box-shadow:var(--shadow)}
 .crumb b{font-family:var(--display);font-weight:400}
+.crumb.soft{color:var(--muted)}.crumb.soft b{color:var(--fg)}
+.morebox{display:contents}#more-btn{display:none}
+.taphint{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:4;pointer-events:none;background:var(--accent);color:#fff;border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.taphint{animation:taphint 1.6s ease-in-out 3}}@keyframes taphint{50%{transform:translateX(-50%) translateY(-5px)}}
 .crumb a{cursor:pointer;margin-left:8px}
 @media (max-width:700px){.fanwrap{height:calc(100vh - 230px);min-height:420px}.crumb{font-size:.8rem;padding:5px 10px}}
 /* tell us what you know */
@@ -1002,7 +1006,7 @@ body.bigfan .dyk{display:none} body.bigfan .wedge path{stroke-dasharray:none!imp
 .welcome select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:9px 14px;min-width:220px}
 body.hasme .welcome{display:none}
 body:not(.hasme) .fanwrap,body:not(.hasme) .canvas{height:calc(100vh - 240px)}
-@media (max-width:700px){body:not(.hasme) .fanwrap,body:not(.hasme) .canvas{height:calc(100svh - 330px)}.welcome{padding:12px 14px}.welcome-act{width:100%}.welcome select{flex:1;min-width:0}}
+@media (max-width:700px){body:not(.hasme) .fanwrap,body:not(.hasme) .canvas{height:calc(100svh - 300px)}.welcome{padding:12px 14px}.welcome-act{width:100%}.welcome select{flex:1;min-width:0}}
 /* no italics anywhere: clean product typography */
 .step,.fanlab,.gen,.mlab,.whoami label,.drawer .status,.q .who,.my .who,.sug .kind,.rel .path .st,th,#landing .kicker,#landing .enter label,.mbox .step,.pill,.me-tag,.node .me-tag,.crumb b,.drawer h3,.brand{font-style:normal!important;font-family:var(--body)!important}
 .q .who,.my .who,.sug .kind{font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
@@ -1036,7 +1040,11 @@ h2{font-size:1.5rem}
   .toolbar input[type=search]{flex-basis:100%;padding:9px 14px}
   .toolbar .spacer,.legend,.zoomctl,.dyk,.minimap{display:none!important}
   .fanwrap{padding-right:0}
-  .toolbar #br-open1{margin-left:auto!important;padding:6px 12px}
+  .toolbar #br-open1{margin-left:0!important;padding:6px 12px}
+  #more-btn{display:inline-block;margin-left:auto}.morebox{display:none}.toolbar.more .morebox{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}.toolbar.more .morebox button{margin-left:0!important;flex:1 1 44%}
+  .welcome span{display:none}.welcome b{font-size:1rem}.welcome{gap:10px}.welcome-act{gap:8px}.welcome select{flex:1 1 100%!important;width:100%}.welcome-act .btn{flex:1 1 100%}
+  body:not(.hasme) .whoami{display:none}
+  .taphint{top:74px;font-size:.85rem}
   .rings span{min-width:64px}
   .canvas{height:calc(100svh - 250px);min-height:380px}
   .fanwrap{height:calc(100svh - 250px);min-height:380px;touch-action:none}
@@ -1098,7 +1106,7 @@ h2{font-size:1.5rem}
         <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
         <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span><button id="ring-all" class="btn sm" hidden>Show all</button>
         <span class="zoomctl"><button id="zin" aria-label="Zoom in">＋</button> <button id="zout" aria-label="Zoom out">－</button> <button id="zfit" title="Shrink to see everything">Overview</button><button id="zhome" title="Back to the default size">Reset</button> <span class="eyebrow" id="zlvl">100%</span></span>
-        <button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="dc-open" class="btn ghost sm">Documents</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button>
+        <button id="more-btn" class="btn ghost sm" aria-expanded="false" aria-controls="morebox">More ▾</button><span class="morebox" id="morebox"><button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="dc-open" class="btn ghost sm">Documents</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button></span>
         <span class="spacer"></span>
         <div class="legend"><span><i class="sw rec"></i>From a record</span><span><i class="sw hyp"></i>Family account, lead or best guess</span><span><i class="sw liv"></i>Living</span><span id="legend-hint" hidden></span></div>
       </div>
@@ -1106,6 +1114,7 @@ h2{font-size:1.5rem}
         <div class="canvas" id="canvas"><svg id="tree" xmlns="http://www.w3.org/2000/svg"></svg></div>
         <div class="fanwrap" id="fanwrap"><svg id="fan" xmlns="http://www.w3.org/2000/svg" viewBox="-560 -560 1120 1120" role="img" aria-label="Fan chart of ancestors"></svg></div>
         <div class="crumb" id="crumb" hidden></div>
+        <div class="taphint" id="taphint" hidden>Tap anyone to see their story</div>
         <div class="bigctl"><button id="big-out" class="btn ghost sm" aria-label="Zoom out">−</button><span id="big-lvl">100%</span><button id="big-in" class="btn ghost sm" aria-label="Zoom in">+</button><button id="big-fit" class="btn ghost sm">Whole circle</button><button id="big-mid" class="btn ghost sm">Centre</button></div>
         <div class="tip" id="tip" aria-hidden="true"></div>
         <div class="dyk" id="dyk"></div>
@@ -5284,7 +5293,7 @@ const PLACES=[
 ];
 
 // ---------- SHARED HELPERS ----------
-const STATUS={rec:"Documented",hyp:"Hypothesis",liv:"Living"};
+const STATUS={rec:"Documented",hyp:"Not yet proved",liv:"Living"};
 const NS="http://www.w3.org/2000/svg";
 function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
 function first(n){return n.split(' ')[0]}
@@ -5401,7 +5410,7 @@ function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(ro
   fanCrumb();
   if(window.updRings)updRings();
   try{mmRefresh()}catch(e){}}
-function fanCrumb(){const rp=P[fanRoot],crumb=document.getElementById('crumb');const home=myPerson||'shane';if(fanRoot!==home){crumb.hidden=false;crumb.innerHTML=`Centred on <b>${rp.n}</b><a id="crumb-back">${myPerson?'Back to you':'Back'}</a>`;crumb.querySelector('#crumb-back').addEventListener('click',()=>setFanRoot(home))}else crumb.hidden=true}
+function fanCrumb(){const rp=P[fanRoot],crumb=document.getElementById('crumb');const home=myPerson||'shane';if(fanRoot!==home){crumb.hidden=false;crumb.innerHTML=`Centred on <b>${rp.n}</b><a id="crumb-back">${myPerson?'Back to you':'Back'}</a>`;crumb.classList.remove('soft');crumb.querySelector('#crumb-back').addEventListener('click',()=>setFanRoot(home))}else if(!myPerson){crumb.hidden=false;crumb.classList.add('soft');crumb.innerHTML=`Showing <b>${first(rp.n)}’s</b> ancestors. Pick your name to see yours.`}else crumb.hidden=true}
 
 // ---------- BIG CIRCLE: more than six generations, drawn full size inside a scrolling box ----------
 // Each branch gets only the angle its people need for a readable name, so empty branches take no room.
@@ -5561,6 +5570,11 @@ function docRank(s){return Object.keys(DOCT).indexOf(docType(s))}
  function close(){box.hidden=true;if(back)back.focus()}
  function open(e){back=e&&e.currentTarget||openB;by=index();const all=Object.keys(SRC).filter(k=>docType(SRC[k])!=='fs').length;document.getElementById('dc-sum').textContent=all+' records, articles and pages behind this tree, plus the shared-tree leads. Each one opens in a new tab.';q.value='';draw();box.hidden=false;q.focus()}
  openB.addEventListener('click',open);window.openDocs=open;q.addEventListener('input',draw);document.getElementById('dc-x').addEventListener('click',close);box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()})}
+
+// ---------- small helpers for first-time visitors: the More menu on phones and the tap hint ----------
+{const mb=document.getElementById('more-btn'),tb=mb.closest('.toolbar');mb.addEventListener('click',()=>{const on=tb.classList.toggle('more');mb.setAttribute('aria-expanded',on);mb.textContent=on?'Less ▴':'More ▾'});
+ const th=document.getElementById('taphint');let seen=false;try{seen=!!localStorage.getItem('gt-tap')}catch(e){}
+ if(!seen){th.hidden=false;const done=()=>{th.hidden=true;try{localStorage.setItem('gt-tap','1')}catch(e){}};['fanwrap','canvas'].forEach(i=>{const el=document.getElementById(i);if(el)el.addEventListener('click',done,{once:true})})}}
 
 // ---------- LONGEST LINE: one person per generation, as far back as the tree goes ----------
 {const box=document.getElementById('lline'),who=document.getElementById('ll-who'),list=document.getElementById('ll-list'),hint=document.getElementById('ll-hint'),openB=document.getElementById('ll-open');
@@ -5778,7 +5792,7 @@ function relLabel(id){if(!myPerson||id===myPerson)return id===myPerson?'you':'';
   for(const sp of P[myPerson].sp){const x=blood(sp,id);if(x)return 'your '+x.t+'-in-law'}}catch(e){}return ''}
 const whoami=document.getElementById('whoami');
 if(!whoami.options.length)fillPicker(whoami);
-function setMe(id,save){myPerson=id||null;if(save!==false){try{if(myPerson)localStorage.setItem('gt-me',myPerson);else localStorage.removeItem('gt-me')}catch(e){}}
+function setMe(id,save){myPerson=id||null;setTimeout(()=>{try{fanCrumb()}catch(e){}},0);if(save!==false){try{if(myPerson)localStorage.setItem('gt-me',myPerson);else localStorage.removeItem('gt-me')}catch(e){}}
   whoami.value=myPerson||'';{const w0=document.getElementById('whoami0');if(w0)w0.value=myPerson||'';const w1=document.getElementById('whoami1');if(w1)w1.value=myPerson||''}document.body.classList.toggle('hasme',!!myPerson);
   const greet=document.getElementById('greet');
   if(myPerson){const me=P[myPerson];greet.hidden=false;greet.innerHTML=`<b>Hello, ${first(me.n)}.</b> The chart starts with you. Not you? Change the name above.`}
