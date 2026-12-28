@@ -15428,10 +15428,13 @@
 1 NAME Margaret /Fagan/
 1 SEX F
 1 BIRT
-2 DATE ABT 1825
+2 DATE ABT 1822
 2 PLAC Stonetown, near Castlepollard, Co. Westmeath
-1 NOTE Named as the mother at the Castlepollard baptisms of Catherine (1848), Patt (1852) and James McCormack (1863)
-1 NOTE Widowed in June 1869, when her husband died at Stonetown
+1 DEAT
+2 DATE 30 APR 1897
+1 NOTE Wife of Patt McCormack of Stonetown. Named as the mother at the Castlepollard baptisms of Catherine (1848), Patt (1852) and James McCormack (1863)
+1 NOTE Widowed in June 1869, when her husband died at Stonetown. She kept the farm for another 28 years
+1 NOTE Died at Stonetown on 30 April 1897, a farmer's widow aged 75. Her son J. McCormick, of Stonetown, was with her and reported it. That is James, whose son Michael had been born in the house two months before
 1 NOTE Her surname explains why the American cousins were researching Fagans in Castlepollard parish
 1 SOUR
 2 TITL FamilySearch index to the Castlepollard register, searched 28 Dec 2026: James McCormack, baptised 17 January 1862, parents Patt McCormack and Margaret Fagan. Index only; the register image has not been read. The day and month match the fami
@@ -15451,6 +15454,9 @@
 1 SOUR
 2 TITL Castlepollard RC register, baptism, 27 December 1848: Catharine McCormack, parents Pat and Margt. Fagan; sponsors Thomas McCormack and Catherine McCormack (NLI microfilm 04165/02, page 64; image read)
 2 NOTE https://registers.nli.ie/pages/vtls000635093_064
+1 SOUR
+2 TITL Civil death: Margaret McCormick, 30 Apr 1897, Stonetown; widow, 75, farmer; senile decay; informant J. McCormick, son, Stonetown. The entry above is Bridget McCormick, spinster, 52, farmer, died Stonetown 28 May 1897; informant James Daly (
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cide-4195574
 1 FAMS @F759@
 0 @I1344@ INDI
 1 NAME James /McCormack/
@@ -15549,10 +15555,13 @@
 1 DEAT
 2 DATE 4 JUN 1869
 1 NOTE Died at Stonetown on 4 June 1869 aged 9, a farmer's child, of consumption. Patrick McCormick of Stonetown reported it, and Patt McCormack the farmer died there of the same illness sixteen days later
-1 NOTE Probably Patt and Margaret's daughter. The entry does not name her parents, so she is in amber
+1 NOTE Probably Patt and Margaret's daughter, but the entry does not name her parents. A second Bridget McCormick, a spinster of 52, died at Stonetown on 28 May 1897, four weeks after Margaret. Two living daughters would not share a name, so one o
 1 SOUR
 2 TITL Civil death: Patrick McCormick, 20 Jun 1869, Stonetown; married, 52, farmer; phthisis 2 years; informant Patrick McCormick, Stonetown. The entry above it is Bridget McCormick, 9, farmer's child, died at Stonetown 4 Jun 1869 (Castlepollard d
 2 NOTE https://www.irishgenealogy.ie/view?record_id=cide-8603424
+1 SOUR
+2 TITL Civil death: Margaret McCormick, 30 Apr 1897, Stonetown; widow, 75, farmer; senile decay; informant J. McCormick, son, Stonetown. The entry above is Bridget McCormick, spinster, 52, farmer, died Stonetown 28 May 1897; informant James Daly (
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cide-4195574
 1 FAMC @F759@
 0 @I1349@ INDI
 1 NAME Patrick /McCormick/
