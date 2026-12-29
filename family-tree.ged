@@ -363,6 +363,12 @@
 2 NOTE https://www.familysearch.org/en/search/record/results?q.givenName=Thomas&q.surname=McCormick&q.birthLikePlace=Westmeath%2C%20Ireland&q.birthLikeDate.from=1858&q.birthLikeDate.to=1864&count=100
 1 SOUR
 2 TITL Brendan McCormack, WhatsApp, 29 December 2026, from Claire McCormack's lists: Patrick J. McCormack, born at Stonestown on 17 July 1891, son of James and Rose, died in Chicago on 8 March 1970, with descendants in Chicago, Minnesota, Arkansas
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 84), read from the image: 15 May 1857, marked 'twins' in the margin: James, parents James McCormack and Mary Murtagh, sponsors John McCormack and Bridget Reynolds; and Mary McCorm
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/84/mode/1up
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 77), read from the image: 7 May 1854, John McCormack, parents James and Mary Murtagh, sponsors Thomas McCormack and Catherine McCormack. No townland is given
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/77/mode/1up
 1 FAMS @F5@
 0 @I21@ INDI
 1 NAME Thomas /McCormick/
@@ -720,12 +726,19 @@
 1 NOTE She and James McCormack had four children baptised at Castlepollard: Catherine in 1852, John in 1854, and Mary and James in May 1857
 1 NOTE Very probably the Mary McCormack who stood godmother, with James, to Patt McCormack's son James on 17 January 1863
 1 NOTE Shown in amber because the index gives no townland, so the link to the Stonestown family rests on the names and the godparents
+1 NOTE Three of the four baptisms have now been read on the register film. James and Mary, in May 1857, were twins. Every godparent but one was a McCormack: John, Thomas, Catherine, James and Bridget. The register gives no townlands, so the pages 
 1 SOUR
 2 TITL FamilySearch index to the Castlepollard register, searched 29 Dec 2026: children of James McCormack and Mary Murtagh: Catherine, 18 July 1852; John, 7 May 1854; Mary, 5 May 1857; James, 15 May 1857. An earlier couple of the same names had B
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=McCormack&q.fatherGivenName=James&q.motherSurname=Murtagh&q.birthLikePlace=Westmeath%2C%20Ireland&count=100
 1 SOUR
 2 TITL Castlepollard RC register, baptism, 17 January 1863: James McCormack, parents Patt and Margt. Fagan; sponsors James and Mary McCormack (NLI microfilm 04165/02, page 100; image read). The FamilySearch index gives the year as 1862 in error
 2 NOTE https://registers.nli.ie/pages/vtls000635093_100
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 84), read from the image: 15 May 1857, marked 'twins' in the margin: James, parents James McCormack and Mary Murtagh, sponsors John McCormack and Bridget Reynolds; and Mary McCorm
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/84/mode/1up
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 77), read from the image: 7 May 1854, John McCormack, parents James and Mary Murtagh, sponsors Thomas McCormack and Catherine McCormack. No townland is given
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/77/mode/1up
 1 FAMS @F5@
 0 @I43@ INDI
 1 NAME Catherine /McCormack/
@@ -744,8 +757,11 @@
 1 BIRT
 2 DATE 7 MAY 1854
 2 PLAC Castlepollard parish, Co. Westmeath
-1 NOTE Baptised at Castlepollard, child of James McCormack and Mary Murtagh (index; the register page has not been read)
+1 NOTE Baptised at Castlepollard on 7 May 1854, son of James McCormack and Mary Murtagh; sponsors Thomas McCormack and Catherine McCormack. The register page has been read
 1 NOTE Probably the John McCormick who witnessed his brother Thomas's wedding at Mountnugent in 1896
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 77), read from the image: 7 May 1854, John McCormack, parents James and Mary Murtagh, sponsors Thomas McCormack and Catherine McCormack. No townland is given
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/77/mode/1up
 1 SOUR
 2 TITL FamilySearch index to the Castlepollard register, searched 29 Dec 2026: children of James McCormack and Mary Murtagh: Catherine, 18 July 1852; John, 7 May 1854; Mary, 5 May 1857; James, 15 May 1857. An earlier couple of the same names had B
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=McCormack&q.fatherGivenName=James&q.motherSurname=Murtagh&q.birthLikePlace=Westmeath%2C%20Ireland&count=100
@@ -754,9 +770,12 @@
 1 NAME Mary /McCormack/
 1 SEX F
 1 BIRT
-2 DATE 5 MAY 1857
+2 DATE 15 MAY 1857
 2 PLAC Castlepollard parish, Co. Westmeath
-1 NOTE Baptised at Castlepollard, child of James McCormack and Mary Murtagh (index; the register page has not been read)
+1 NOTE Baptised at Castlepollard on 15 May 1857, a twin with her brother James. Parents James McCormack and Mary Murtagh; sponsors James and Bridget McCormack. The index dates her 5 May, but on the page she is entered with her twin on the 15th
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 84), read from the image: 15 May 1857, marked 'twins' in the margin: James, parents James McCormack and Mary Murtagh, sponsors John McCormack and Bridget Reynolds; and Mary McCorm
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/84/mode/1up
 1 SOUR
 2 TITL FamilySearch index to the Castlepollard register, searched 29 Dec 2026: children of James McCormack and Mary Murtagh: Catherine, 18 July 1852; John, 7 May 1854; Mary, 5 May 1857; James, 15 May 1857. An earlier couple of the same names had B
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=McCormack&q.fatherGivenName=James&q.motherSurname=Murtagh&q.birthLikePlace=Westmeath%2C%20Ireland&count=100
@@ -767,7 +786,10 @@
 1 BIRT
 2 DATE 15 MAY 1857
 2 PLAC Castlepollard parish, Co. Westmeath
-1 NOTE Baptised at Castlepollard, child of James McCormack and Mary Murtagh (index; the register page has not been read)
+1 NOTE Baptised at Castlepollard on 15 May 1857, a twin with his sister Mary; the register marks them 'twins'. Parents James McCormack and Mary Murtagh; sponsors John McCormack and Bridget Reynolds. The register page has been read
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 84), read from the image: 15 May 1857, marked 'twins' in the margin: James, parents James McCormack and Mary Murtagh, sponsors John McCormack and Bridget Reynolds; and Mary McCorm
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/84/mode/1up
 1 SOUR
 2 TITL FamilySearch index to the Castlepollard register, searched 29 Dec 2026: children of James McCormack and Mary Murtagh: Catherine, 18 July 1852; John, 7 May 1854; Mary, 5 May 1857; James, 15 May 1857. An earlier couple of the same names had B
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=McCormack&q.fatherGivenName=James&q.motherSurname=Murtagh&q.birthLikePlace=Westmeath%2C%20Ireland&count=100
