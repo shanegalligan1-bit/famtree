@@ -369,7 +369,7 @@
 2 DATE ABT 1861
 2 PLAC Stonetown, near Castlepollard, Co. Westmeath
 1 DEAT
-2 DATE 1926
+2 DATE 6 NOV 1934
 1 NOTE Farmer at Stonetown. He married Anne Plunkett at Mountnugent chapel on 11 November 1896; the entry names his father as James McCormick, farmer, deceased, and the witnesses were John McCormick and Julia Lee
 1 NOTE In the 1926 census he was 65, still farming at Stonestown, 29 years married, with his wife Annie, 61, and two children at home: James A., 27, and Rose Anne, 24
 1 NOTE He lived a few doors from James and Rose McCormick, his cousins
@@ -390,6 +390,9 @@
 1 SOUR
 2 TITL Castlepollard baptism register (NLI film 04165/02, page 93), 9 December 1860: Thomas McCormack, parents Patt [McCormack] and Rose Lynch; sponsors Michael Coghlan and Eliza Farrell (image read). The register was read from January 1860 to Jun
 2 NOTE https://registers.nli.ie/registers/vtls000635093#page/93/mode/1up
+1 SOUR
+2 TITL Civil death, Castlepollard district: Thomas McCormack, died 6 November 1934 at Stonetown, married, aged 70, farmer; informant James McCormack, son, present at death, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04834/4303191.pdf
 1 FAMC @F6@
 1 FAMS @F11@
 0 @I22@ INDI
@@ -399,16 +402,20 @@
 2 DATE ABT 1865
 2 PLAC Mountnugent parish, Co. Cavan; then Stonetown
 1 DEAT
-2 DATE 1926
+2 DATE 1934
 1 NOTE Daughter of George Plunkett, farmer, who was living when she married Thomas McCormick at Mountnugent on 11 November 1896
 1 NOTE Her father was George, not Thomas, so she was not a sister of Catherine or Rose Plunkett. She came from the same parish and may have been their cousin; that is not shown
 1 NOTE Aged 61 at Stonestown in the 1926 census
+1 NOTE Still living when her husband died in November 1934; his death entry describes him as married
 1 SOUR
 2 TITL Civil marriage, Ballyjamesduff district: 11 November 1896, Mountnugent chapel. Thomas McCormick, farmer, of Stonetown, son of James McCormick, farmer, deceased; Anne Plunkett, daughter of George Plunkett, farmer, living. Witnesses John McCo
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10509/5827926.pdf
 1 SOUR
 2 TITL Census of Ireland 1926, Stonestown, Co. Westmeath (index): James McCormick, 64, farmer, married 36 years, nine children born; Rose, 63, wife; Michael 28, Joseph 26, James 22, Teresa 18. A second household: Thomas McCormack, 65, farmer, marr
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormick&county=Westmeath&townland=Stonestown
+1 SOUR
+2 TITL Civil death, Castlepollard district: Thomas McCormack, died 6 November 1934 at Stonetown, married, aged 70, farmer; informant James McCormack, son, present at death, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04834/4303191.pdf
 1 FAMS @F11@
 0 @I23@ INDI
 1 NAME Catherine /Fanning/
@@ -553,6 +560,7 @@
 1 NOTE Brendan is not sure how this family was related to his own, only that they may have been cousins on the McCormack side. The records make his grandfather James a neighbour and possible brother of Patt
 1 NOTE A James McCormick was registered in the same district in 1897 and is probably him; his sister Rose Anne was born on 9 January 1899. Neither entry has been opened
 1 NOTE Aged 3 in the 1901 census at Stonestown
+1 NOTE He was present when his father Thomas died at Stonetown on 6 November 1934, and reported the death
 1 SOUR
 2 TITL Census of Ireland 1926, Stonestown, Co. Westmeath (index): James McCormick, 64, farmer, married 36 years, nine children born; Rose, 63, wife; Michael 28, Joseph 26, James 22, Teresa 18. A second household: Thomas McCormack, 65, farmer, marr
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormick&county=Westmeath&townland=Stonestown
@@ -564,6 +572,9 @@
 1 SOUR
 2 TITL Census of Ireland 1901, Stonestown, Co. Westmeath (index). House 8: Thomas McCormack, 40, farmer; Anne, 36, wife; James A., 3; Rosanna, 2. House 9, next door: Anne McCormack, 60, head of family, farmer, living alone
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Civil death, Castlepollard district: Thomas McCormack, died 6 November 1934 at Stonetown, married, aged 70, farmer; informant James McCormack, son, present at death, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04834/4303191.pdf
 1 FAMC @F11@
 1 FAMS @F12@
 0 @I33@ INDI
