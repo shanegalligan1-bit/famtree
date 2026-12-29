@@ -72,9 +72,13 @@
 1 DEAT
 2 DATE 1926
 1 NOTE Michael Gilsenan's brother. In the 1926 census he was 55, unmarried, and working as a farm labourer in Michael's house at Coole
+1 NOTE Already living with Michael's family at Coole in 1911, aged 41, a labourer
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
+1 SOUR
+2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F1@
 0 @I5@ INDI
 1 NAME Elizabeth /Gilsenan/
@@ -84,12 +88,16 @@
 2 PLAC Coole, Co. Westmeath
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 16 at home in Coole in the 1926 census
 1 NOTE Born 15 May 1909; the birth is in the civil index for Granard district with the mother's surname Donnelly
+1 NOTE Aged 2 at home in Coole in the 1911 census
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
 1 SOUR
 2 TITL Civil birth index, Granard district, children of a Gilsenan father and Donnelly mother: Margaret 8 Apr 1907, Elizabeth 15 May 1909, Patrick 26 Jan 1911, Bridget 11 Jul 1912, Michael 9 Mar 1914, Annie 18 Jan 1917 (index read; register images
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Gilsenan&firstname=&yearStart=1906&yearEnd=1919&location=Granard&event-birth=1&mothers-surname=Donnelly&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F2@
 0 @I6@ INDI
 1 NAME Patrick /Gilsenan/
@@ -99,12 +107,16 @@
 2 PLAC Coole, Co. Westmeath
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 15 at home in Coole in the 1926 census and working on his father's farm
 1 NOTE Born 26 Jan 1911; the birth is in the civil index for Granard district with the mother's surname Donnelly
+1 NOTE A baby of a few weeks in the 1911 census at Coole
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
 1 SOUR
 2 TITL Civil birth index, Granard district, children of a Gilsenan father and Donnelly mother: Margaret 8 Apr 1907, Elizabeth 15 May 1909, Patrick 26 Jan 1911, Bridget 11 Jul 1912, Michael 9 Mar 1914, Annie 18 Jan 1917 (index read; register images
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Gilsenan&firstname=&yearStart=1906&yearEnd=1919&location=Granard&event-birth=1&mothers-surname=Donnelly&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F2@
 0 @I7@ INDI
 1 NAME Michael /Gilsenan/
@@ -165,24 +177,32 @@
 2 PLAC Coole, Co. Westmeath
 1 NOTE Eldest child of Michael Gilsenan and Mary Donnelly, born 8 April 1907 (civil birth index, Granard district)
 1 NOTE She was not in the house at Coole in the 1926 census, when she would have been 19; she had left home, married or died by then
+1 NOTE Aged 3 at home in Coole in the 1911 census
 1 SOUR
 2 TITL Civil birth index, Granard district, children of a Gilsenan father and Donnelly mother: Margaret 8 Apr 1907, Elizabeth 15 May 1909, Patrick 26 Jan 1911, Bridget 11 Jul 1912, Michael 9 Mar 1914, Annie 18 Jan 1917 (index read; register images
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Gilsenan&firstname=&yearStart=1906&yearEnd=1919&location=Granard&event-birth=1&mothers-surname=Donnelly&per_page=100
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
+1 SOUR
+2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F2@
 0 @I12@ INDI
 1 NAME Bernard /Kane/
 1 SEX M
 1 BIRT
-2 DATE ABT 1880
-2 PLAC Cuttragh, then Cloves, Co. Cavan
+2 DATE ABT 1877
+2 PLAC Main Street, Cavan; earlier Cuttragh, later Cloves
 1 NOTE A merchant, son of Pat Kane, farmer. He was living at Cuttragh when he married Maggie Galligan at Lavey Upper on 14 January 1907
-1 NOTE Birth year is an estimate; the marriage entry says only 'full age'
+1 NOTE Birth year is from his age in the 1911 census
+1 NOTE In the 1911 census he was a publican and grocer on Main Street in Cavan town, aged 34, with Margaret and two of their sons
 1 SOUR
 2 TITL Civil marriage, Stradone district: 14 January 1907, Lavey Upper chapel. Bernard Kane, merchant, of Cuttragh, son of Pat Kane, farmer; Maggie Galligan, farmer's daughter, of Cuttragh, daughter of James Galligan, farmer. Witnesses Pat Cain of
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1907/10083/5667430.pdf
+1 SOUR
+2 TITL Census of Ireland 1911, Main Street, Cavan Urban, house 72 (index): Bernard Kane, 34, publican and grocer; Margaret, 26, wife, married 4 years, three children born, three living; Michael 2; Bernard 1
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMS @F4@
 0 @I13@ INDI
 1 NAME Patrick /Kane/
@@ -191,31 +211,41 @@
 2 DATE 23 MAR 1908
 2 PLAC Co. Cavan
 1 NOTE Born 23 Mar 1908 and registered in Cavan district with the mother's surname Galligan. Very probably a son of Bernard Kane and Margaret Galligan, who married in 1907; shown in amber until the register entry is read
+1 NOTE His parents returned three children born and three living in 1911, which fits him as the eldest, but he was not in the house that night. A Patrick Kane, 3, was staying with an uncle at Gallon Glebe and may be him
 1 SOUR
 2 TITL Civil birth index, Cavan district, Kane children with mother's surname Galligan: Patrick 23 Mar 1908, Michael 17 Mar 1909, Bernard 25 Feb 1910, John 8 Feb 1912, James 25 Aug 1913, Charles 28 Apr 1915, Thomas 10 Dec 1916 (index read; registe
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Kane&firstname=&yearStart=1907&yearEnd=1925&location=Cavan&event-birth=1&mothers-surname=Galligan&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Main Street, Cavan Urban, house 72 (index): Bernard Kane, 34, publican and grocer; Margaret, 26, wife, married 4 years, three children born, three living; Michael 2; Bernard 1
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F4@
 0 @I14@ INDI
 1 NAME Michael /Kane/
 1 SEX M
 1 BIRT
 2 DATE 17 MAR 1909
-2 PLAC Co. Cavan
-1 NOTE Born 17 Mar 1909 and registered in Cavan district with the mother's surname Galligan. Very probably a son of Bernard Kane and Margaret Galligan, who married in 1907; shown in amber until the register entry is read
+2 PLAC Main Street, Cavan
+1 NOTE Son of Bernard Kane and Margaret Galligan. Aged 2 with his parents on Main Street, Cavan, in the 1911 census; his birth is in the civil index for Cavan district with the mother's surname Galligan
 1 SOUR
 2 TITL Civil birth index, Cavan district, Kane children with mother's surname Galligan: Patrick 23 Mar 1908, Michael 17 Mar 1909, Bernard 25 Feb 1910, John 8 Feb 1912, James 25 Aug 1913, Charles 28 Apr 1915, Thomas 10 Dec 1916 (index read; registe
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Kane&firstname=&yearStart=1907&yearEnd=1925&location=Cavan&event-birth=1&mothers-surname=Galligan&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Main Street, Cavan Urban, house 72 (index): Bernard Kane, 34, publican and grocer; Margaret, 26, wife, married 4 years, three children born, three living; Michael 2; Bernard 1
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F4@
 0 @I15@ INDI
 1 NAME Bernard /Kane/
 1 SEX M
 1 BIRT
 2 DATE 25 FEB 1910
-2 PLAC Co. Cavan
-1 NOTE Born 25 Feb 1910 and registered in Cavan district with the mother's surname Galligan. Very probably a son of Bernard Kane and Margaret Galligan, who married in 1907; shown in amber until the register entry is read
+2 PLAC Main Street, Cavan
+1 NOTE Son of Bernard Kane and Margaret Galligan. Aged 1 with his parents on Main Street, Cavan, in the 1911 census; his birth is in the civil index for Cavan district with the mother's surname Galligan
 1 SOUR
 2 TITL Civil birth index, Cavan district, Kane children with mother's surname Galligan: Patrick 23 Mar 1908, Michael 17 Mar 1909, Bernard 25 Feb 1910, John 8 Feb 1912, James 25 Aug 1913, Charles 28 Apr 1915, Thomas 10 Dec 1916 (index read; registe
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Kane&firstname=&yearStart=1907&yearEnd=1925&location=Cavan&event-birth=1&mothers-surname=Galligan&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Main Street, Cavan Urban, house 72 (index): Bernard Kane, 34, publican and grocer; Margaret, 26, wife, married 4 years, three children born, three living; Michael 2; Bernard 1
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F4@
 0 @I16@ INDI
 1 NAME John /Kane/
@@ -498,6 +528,7 @@
 1 NOTE Married Bernard Kane of Cloves (before 1918); informant at both her parents' deaths
 1 NOTE Married Bernard Kane, a merchant then living at Cuttragh, at Lavey Upper chapel on 14 January 1907. The entry names her father as James Galligan, farmer; the witnesses were Pat Cain of Derryglen and Susan Brady of Gortnakille
 1 NOTE Seven Kane boys with a Galligan mother were registered in Cavan district between 1908 and 1916, a year or so apart, and are very probably hers: Patrick, Michael, Bernard, John, James, Charles and Thomas
+1 NOTE In 1911 she was living over the family's pub and grocery on Main Street, Cavan, aged 26, four years married, with three children born and all living. Michael, 2, and Bernard, 1, were at home; the eldest, Patrick, was elsewhere that night
 1 SOUR
 2 TITL Census of Ireland 1901 — Cuttragh and Corfeehone (Cavan); Carrickmore, Ballyhaise; Ballynacree (Meath); Hammondstown or Tonaghmore, Hiltown DED (Westmeath)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -513,6 +544,9 @@
 1 SOUR
 2 TITL Civil birth index, Cavan district, Kane children with mother's surname Galligan: Patrick 23 Mar 1908, Michael 17 Mar 1909, Bernard 25 Feb 1910, John 8 Feb 1912, James 25 Aug 1913, Charles 28 Apr 1915, Thomas 10 Dec 1916 (index read; registe
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Kane&firstname=&yearStart=1907&yearEnd=1925&location=Cavan&event-birth=1&mothers-surname=Galligan&per_page=100
+1 SOUR
+2 TITL Census of Ireland 1911, Main Street, Cavan Urban, house 72 (index): Bernard Kane, 34, publican and grocer; Margaret, 26, wife, married 4 years, three children born, three living; Michael 2; Bernard 1
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMS @F4@
 1 FAMC @F10@
 0 @I29@ INDI
@@ -17579,6 +17613,7 @@
 1 NOTE Census 1911: Michael, 43, farmer, at Coole (house 21) with wife Mary 38 (married 5 years, 3 children), brother John 41, children Margaret 3, Elizabeth 2, Patrick
 1 NOTE Registered Bridget's birth himself in September 1912, by his mark
 1 NOTE In the 1926 census he was 59, farming at Coole, 20 years married, with five children at home and his unmarried brother John, 55, working on the farm
+1 NOTE In the 1911 census at Coole he was 43, five years married, with three children so far: Margaret, Elizabeth and the baby Patrick. His brother John, a labourer, already lived with them
 1 SOUR
 2 TITL Mayne (Coole) Catholic baptisms: Michael, of Patrick Gilsenan and Margaret Moran, Coole, 31 Mar 1867 (NLI microfilm 04167/11, image 39; sisters and brother on images 35, 45 and 51)
 2 NOTE https://registers.nli.ie/pages/vtls000635123_039
@@ -17594,6 +17629,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
+1 SOUR
+2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 FAMC @F1@
 1 FAMS @F2@
 0 @I1438@ INDI
