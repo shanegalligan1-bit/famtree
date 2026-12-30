@@ -416,6 +416,9 @@
 1 SOUR
 2 TITL Castlepollard baptism register (NLI microfilm 04165/02), pages 85 to 96 read from the images on 29 December 2026, covering October 1857 to 2 March 1862: no child of James McCormack and Mary Murtagh after the twins of May 1857, and no Thomas
 2 NOTE https://registers.nli.ie/registers/vtls000635093#page/95/mode/1up
+1 SOUR
+2 TITL 1926 census, Stonestown, Co. Westmeath: Thomas McCormack household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Stonestown&a_id=2321952
 1 FAMC @F5@
 1 FAMS @F10@
 0 @I22@ INDI
@@ -430,6 +433,7 @@
 1 NOTE Her father was George, not Thomas, so she was not a sister of Catherine or Rose Plunkett. She came from the same parish and may have been their cousin; that is not shown
 1 NOTE Aged 61 at Stonestown in the 1926 census
 1 NOTE Still living when her husband died in November 1934; his death entry describes him as married
+1 NOTE The 1926 census form gives her age as 61 and her birthplace as Co. Cavan (image read; the townland is hard to make out)
 1 SOUR
 2 TITL Civil marriage, Ballyjamesduff district: 11 November 1896, Mountnugent chapel. Thomas McCormick, farmer, of Stonetown, son of James McCormick, farmer, deceased; Anne Plunkett, daughter of George Plunkett, farmer, living. Witnesses John McCo
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10509/5827926.pdf
@@ -439,6 +443,9 @@
 1 SOUR
 2 TITL Civil death, Castlepollard district: Thomas McCormack, died 6 November 1934 at Stonetown, married, aged 70, farmer; informant James McCormack, son, present at death, Stonetown (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04834/4303191.pdf
+1 SOUR
+2 TITL 1926 census, Stonestown, Co. Westmeath: Thomas McCormack household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Stonestown&a_id=2321952
 1 FAMS @F10@
 0 @I23@ INDI
 1 NAME Catherine /Fanning/
@@ -1559,6 +1566,7 @@
 1 NOTE Baptised at Castletara in 1888, named for his father
 1 NOTE He is the John, 12, in the 1901 census at Carrickmore
 1 NOTE Probably the John Smith, farmer, aged 40, at Carrickmore in the 1926 census, with his wife Mary Anne and four young children: Catherine Anne, Patrick, James and Peter Joseph. The age is two years out, and there were other John Smiths in the
+1 NOTE The 1926 form has been read: John Smith, 40, born at Carrickmore, a farmer on his own account and seven years married, with his wife Mary Anne, 37, also born at Carrickmore. He signed the form. The age is still two years off his 1888 baptis
 1 SOUR
 2 TITL Castletara Roman Catholic baptism register, transcribed by Cavan Genealogy (RootsIreland): the children of John Smith and Catherine Fay of Carrickmore, 1880-1893
 2 NOTE https://rootsireland.ie/
@@ -1568,6 +1576,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Carrickmore, Co. Cavan (index): John Smith, 40, farmer; Mary Anne, 37, wife, married 7 years; Catherine Anne 5, Patrick 4, James 2, Peter Joseph, infant
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Smith&county=Cavan&townland=Carrickmore
+1 SOUR
+2 TITL 1926 census, Carrickmore, Co. Cavan: John Smith household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Smith&county=Cavan&townland=Carrickmore&a_id=2583364
 1 FAMC @F17@
 0 @I78@ INDI
 1 NAME Margaret /Smith/
@@ -15600,6 +15611,12 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Stonestown, Co. Westmeath (index): James McCormick, 64, farmer, married 36 years, nine children born; Rose, 63, wife; Michael 28, Joseph 26, James 22, Teresa 18. A second household: Thomas McCormack, 65, farmer, marr
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormick&county=Westmeath&townland=Stonestown
+1 SOUR
+2 TITL 1926 census, Stonestown, Co. Westmeath: James McCormack household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormick&county=Westmeath&townland=Stonestown&a_id=2321941
+1 SOUR
+2 TITL Civil death, Castletown district (Mullingar), 17 Feb 1948: Rose McCormack, widow, 80 (image read; ruled out)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1948/04569/4207258.pdf
 1 FAMC @F757@
 1 FAMS @F771@
 0 @I1345@ INDI
@@ -16653,6 +16670,9 @@
 1 SOUR
 2 TITL Illinois, Cook County Deaths (index): Patrick McCormick, died 8 March 1970 in Chicago, born 17 July 1891 in Ireland, buried 12 March 1970 at Evergreen Park; parents James McCormick and Rose Plunkett; spouse Lucille Bruneau
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2MF-8MPX
+1 SOUR
+2 TITL 1926 census, Stonestown, Co. Westmeath: James McCormack household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormick&county=Westmeath&townland=Stonestown&a_id=2321941
 1 FAMC @F770@
 1 FAMS @F771@
 0 @I1401@ INDI
@@ -16689,6 +16709,9 @@
 1 SOUR
 2 TITL New York naturalisation index: two entries for a Michael McCormick born 1897 in Co. Westmeath, naturalised in Manhattan in 1933 and 1938 (certificate 313552). Index only; no image online
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QP76-R8ZL
+1 SOUR
+2 TITL 1926 census, Stonestown, Co. Westmeath: James McCormack household, Form A (image read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormick&county=Westmeath&townland=Stonestown&a_id=2321941
 1 FAMC @F771@
 1 FAMS @F1429@
 0 @I1402@ INDI
