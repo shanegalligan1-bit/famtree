@@ -419,6 +419,12 @@
 1 SOUR
 2 TITL 1926 census, Stonestown, Co. Westmeath: Thomas McCormack household, Form A (image read)
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Stonestown&a_id=2321952
+1 SOUR
+2 TITL Civil birth, Castlepollard district, 5 Nov 1897: James Aloysius McCormick, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1897/02104/1801339.pdf
+1 SOUR
+2 TITL Civil birth, Castlepollard district, 9 Jan 1899: Rose Anne McCormick, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1899/02049/1784372.pdf
 1 FAMC @F5@
 1 FAMS @F10@
 0 @I22@ INDI
@@ -587,7 +593,7 @@
 1 NAME James Aloysius /McCormack/
 1 SEX M
 1 BIRT
-2 DATE ABT 1897
+2 DATE 5 NOV 1897
 2 PLAC Stonestown, near Castlepollard, Co. Westmeath
 1 DEAT
 2 DATE 1960
@@ -611,6 +617,9 @@
 1 SOUR
 2 TITL Civil death, Castlepollard district: Thomas McCormack, died 6 November 1934 at Stonetown, married, aged 70, farmer; informant James McCormack, son, present at death, Stonetown (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04834/4303191.pdf
+1 SOUR
+2 TITL Civil birth, Castlepollard district, 5 Nov 1897: James Aloysius McCormick, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1897/02104/1801339.pdf
 1 FAMC @F10@
 1 FAMS @F11@
 0 @I33@ INDI
@@ -685,6 +694,7 @@
 1 NOTE Entered as Rosanna, aged 2, in the 1901 census and as Rose Anne, 24, working on her father's farm in 1926
 1 NOTE A Rose McCormick with a Plunkett mother was registered in the district on 9 January 1899 and is very probably her; the entry has not been opened
 1 NOTE Married Edward Corrigan, a farmer of Ballycomoyle, at Castlepollard church on 12 February 1929. The entry names her father as Thomas McCormick, farmer
+1 NOTE Her birth entry has now been read: Rose Anne, born at Stonetown on 9 January 1899, daughter of Thomas McCormick, farmer, and Anne, formerly Plunkett; registered by her father, by his mark. She was 27 at the 1926 census, not the 24 entered o
 1 SOUR
 2 TITL Census of Ireland 1901, Stonestown, Co. Westmeath (index). House 8: Thomas McCormack, 40, farmer; Anne, 36, wife; James A., 3; Rosanna, 2. House 9, next door: Anne McCormack, 60, head of family, farmer, living alone
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -697,6 +707,9 @@
 1 SOUR
 2 TITL Civil marriage, Castlepollard district: 12 February 1929, Castlepollard church. Edward Corrigan, farmer, of Ballycomoyle, son of Peter Corrigan, farmer; Rose Anne McCormick of Stonetown, daughter of Thomas McCormick, farmer. Witnesses Edwar
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1929/09056/5276332.pdf
+1 SOUR
+2 TITL Civil birth, Castlepollard district, 9 Jan 1899: Rose Anne McCormick, Stonetown (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1899/02049/1784372.pdf
 1 FAMC @F10@
 1 FAMS @F1428@
 0 @I40@ INDI
