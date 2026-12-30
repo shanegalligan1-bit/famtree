@@ -145,6 +145,7 @@
 2 DATE 1983
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 12 at home in Coole in the 1926 census. The census index gives his birthplace as Cork, but that is a slip: his birth was registered in Granard district on 9 March 1914
 1 NOTE Buried in the Gilsenan plot at Whitehall graveyard, Coole (plot 73, section B), with his parents, brother Patrick and sister Margaret. The survey gives his death as December 1983
+1 NOTE At home at Lower Coole in April 1956, when he registered his mother's death
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
@@ -154,6 +155,9 @@
 1 SOUR
 2 TITL Irish Graveyards survey, Whitehall graveyard, Coole, Co. Westmeath, plot 73, section B: Gilsenan of Coole. Mary, April 1956; Michael, December 1956; Patrick, May 1978; Margaret, February 1980; Michael, December 1983 (index read; headstone p
 2 NOTE https://www.irishgraveyards.ie/search?area_id=30&yardid=272&lastname=Gilsenan&firstname=&address=&month=&year=
+1 SOUR
+2 TITL Civil death, Coole district: Mary Gilsenan, 22 April 1956, Lower Coole; married, 82, wife of a farmer; cerebral thrombosis; informant Michael Gilsenan, son, present at death (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1956/04413/4150385.pdf
 1 FAMC @F2@
 0 @I8@ INDI
 1 NAME Annie /Gilsenan/
@@ -208,6 +212,7 @@
 1 NOTE She was not in the house at Coole in the 1926 census, when she would have been 19; she had left home, married or died by then
 1 NOTE Aged 3 at home in Coole in the 1911 census
 1 NOTE Buried in the Gilsenan plot at Whitehall graveyard, Coole (plot 73, section B), with her parents and brothers Patrick and Michael. The survey gives her death as February 1980. Buried under her maiden name, so she probably never married
+1 NOTE Still at home at Coole in December 1956, when she registered her father's death as Margaret Gilsenan
 1 SOUR
 2 TITL Civil birth index, Granard district, children of a Gilsenan father and Donnelly mother: Margaret 8 Apr 1907, Elizabeth 15 May 1909, Patrick 26 Jan 1911, Bridget 11 Jul 1912, Michael 9 Mar 1914, Annie 18 Jan 1917 (index read; register images
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Gilsenan&firstname=&yearStart=1906&yearEnd=1919&location=Granard&event-birth=1&mothers-surname=Donnelly&per_page=100
@@ -220,6 +225,9 @@
 1 SOUR
 2 TITL Irish Graveyards survey, Whitehall graveyard, Coole, Co. Westmeath, plot 73, section B: Gilsenan of Coole. Mary, April 1956; Michael, December 1956; Patrick, May 1978; Margaret, February 1980; Michael, December 1983 (index read; headstone p
 2 NOTE https://www.irishgraveyards.ie/search?area_id=30&yardid=272&lastname=Gilsenan&firstname=&address=&month=&year=
+1 SOUR
+2 TITL Civil death, Coole district: Michael Gilsenan, 5 December 1956, Coole; widower, 89, farmer; cardiac failure and senility; informant Margaret Gilsenan, daughter, present at death; registered 1 May 1957 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1957/04396/4143593.pdf
 1 FAMC @F2@
 0 @I12@ INDI
 1 NAME Bernard /Kane/
@@ -18529,7 +18537,7 @@
 2 DATE 1867
 2 PLAC Coole, Co. Westmeath
 1 DEAT
-2 DATE 1956
+2 DATE 5 DEC 1956
 1 NOTE Baptised on 31 March 1867, son of Patrick Gilsenan and Margaret Moran of Coole (register image read)
 1 NOTE Married Mary Donnelly of Mullagh at Mayne chapel, 27 July 1905; witnesses Richard Moran and Ellen Ward; priest J. Gilsenan P.P.
 1 NOTE Census 1911: Michael, 43, farmer, at Coole (house 21) with wife Mary 38 (married 5 years, 3 children), brother John 41, children Margaret 3, Elizabeth 2, Patrick
@@ -18560,6 +18568,9 @@
 1 SOUR
 2 TITL Irish Graveyards survey, Whitehall graveyard, Coole, Co. Westmeath, plot 73, section B: Gilsenan of Coole. Mary, April 1956; Michael, December 1956; Patrick, May 1978; Margaret, February 1980; Michael, December 1983 (index read; headstone p
 2 NOTE https://www.irishgraveyards.ie/search?area_id=30&yardid=272&lastname=Gilsenan&firstname=&address=&month=&year=
+1 SOUR
+2 TITL Civil death, Coole district: Michael Gilsenan, 5 December 1956, Coole; widower, 89, farmer; cardiac failure and senility; informant Margaret Gilsenan, daughter, present at death; registered 1 May 1957 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1957/04396/4143593.pdf
 1 FAMC @F1@
 1 FAMS @F2@
 0 @I1475@ INDI
@@ -18569,7 +18580,7 @@
 2 DATE 1 OCT 1873
 2 PLAC Mullagh; then Coole, Co. Westmeath
 1 DEAT
-2 DATE 1956
+2 DATE 22 APR 1956
 1 NOTE Born 1 October 1873 at Mullagh; father Patrick Donnelly, farmer; mother Eliza formerly Early — registered by her father on 8 October
 1 NOTE Daughter of Patrick Donnelly, farmer, of Mullagh; aged 27 at home in 1901
 1 NOTE Married Michael Gilsenan in 1905; mother of Margaret (1907), Elizabeth (1909), Patrick (1911), Bridget (1912), Michael (1914) and Annie (1917) — all registered in Granard district with mother Donnelly
@@ -18600,6 +18611,9 @@
 1 SOUR
 2 TITL Irish Graveyards survey, Whitehall graveyard, Coole, Co. Westmeath, plot 73, section B: Gilsenan of Coole. Mary, April 1956; Michael, December 1956; Patrick, May 1978; Margaret, February 1980; Michael, December 1983 (index read; headstone p
 2 NOTE https://www.irishgraveyards.ie/search?area_id=30&yardid=272&lastname=Gilsenan&firstname=&address=&month=&year=
+1 SOUR
+2 TITL Civil death, Coole district: Mary Gilsenan, 22 April 1956, Lower Coole; married, 82, wife of a farmer; cerebral thrombosis; informant Michael Gilsenan, son, present at death (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1956/04413/4150385.pdf
 1 FAMS @F2@
 1 FAMC @F21@
 0 @I1476@ INDI
