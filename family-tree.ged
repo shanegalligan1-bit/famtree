@@ -18063,6 +18063,9 @@
 1 SOUR
 2 TITL Civil death record (image read): Patrick Gilsenan, 13 April 1904, Coole — widower, 73, farmer; informant Michael Gilsenan, his mark, son of deceased
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-4702537
+1 SOUR
+2 TITL Civil death, Coole registrar's district (Granard): Margaret Gilsenan, died 12 July 1879 at Coole, married, aged 33, wife of a farmer; died in childbirth, puerperal convulsions; informant Bessey Harrison, by her mark, present at death, Coole
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1879/06505/4873265.pdf
 1 FAMS @F1@
 1 FAMC @F786@
 0 @I1458@ INDI
@@ -18071,6 +18074,8 @@
 1 BIRT
 2 DATE ABT 1840
 2 PLAC Coole, Co. Westmeath
+1 DEAT
+2 DATE 12 JUL 1879
 1 NOTE Birth year is an estimate from her children's ages, not from a record
 1 NOTE Wife of Patrick Gilsenan of Coole — named as mother, formerly Moran, on the 1874 birth of a daughter at Coole
 1 NOTE Married Patrick Gilsenan on 11 January 1863 (register image read)
@@ -18089,6 +18094,9 @@
 1 SOUR
 2 TITL Civil marriage, Michael Gilsenan and Mary Donnelly, Mayne chapel, 27 Jul 1905 (Granard district, Coole registrar, entry 51)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-2087096
+1 SOUR
+2 TITL Civil death, Coole registrar's district (Granard): Margaret Gilsenan, died 12 July 1879 at Coole, married, aged 33, wife of a farmer; died in childbirth, puerperal convulsions; informant Bessey Harrison, by her mark, present at death, Coole
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1879/06505/4873265.pdf
 1 FAMS @F1@
 0 @I1459@ INDI
 1 NAME Patrick /Donnelly/
