@@ -5,7 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 29 DEC 2026
+1 DATE 30 DEC 2026
 0 @I1@ INDI
 1 NAME Mary /Galligan/
 1 SEX F
@@ -1001,6 +1001,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan (index): James Galligan, 40, farmer, married 10 years, four children living; Mary, wife; John Joseph 9, Rose, James 6, Thomas 3; and James Galligan, father, widower, not working (his age is indexe
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Galligan&county=Cavan&townland=Cuttragh
+1 SOUR
+2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan, household Form A read from the image: James Galligan, head, 40, farmer on his own account, married 10 years, 4 children born and 4 living; Mary, wife, 40 years 10 months, born Carrickmore; John J
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Galligan&county=Cavan&townland=Cuttragh&a_id=2337208
 1 FAMC @F12@
 1 FAMS @F14@
 0 @I55@ INDI
@@ -1147,6 +1150,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan (index): James Galligan, 40, farmer, married 10 years, four children living; Mary, wife; John Joseph 9, Rose, James 6, Thomas 3; and James Galligan, father, widower, not working (his age is indexe
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Galligan&county=Cavan&townland=Cuttragh
+1 SOUR
+2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan, household Form A read from the image: James Galligan, head, 40, farmer on his own account, married 10 years, 4 children born and 4 living; Mary, wife, 40 years 10 months, born Carrickmore; John J
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Galligan&county=Cavan&townland=Cuttragh&a_id=2337208
 1 FAMC @F14@
 1 FAMS @F775@
 0 @I59@ INDI
@@ -1217,6 +1223,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan (index): James Galligan, 40, farmer, married 10 years, four children living; Mary, wife; John Joseph 9, Rose, James 6, Thomas 3; and James Galligan, father, widower, not working (his age is indexe
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Galligan&county=Cavan&townland=Cuttragh
+1 SOUR
+2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan, household Form A read from the image: James Galligan, head, 40, farmer on his own account, married 10 years, 4 children born and 4 living; Mary, wife, 40 years 10 months, born Carrickmore; John J
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Galligan&county=Cavan&townland=Cuttragh&a_id=2337208
 1 FAMC @F15@
 1 FAMS @F775@
 0 @I61@ INDI
@@ -15221,6 +15230,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Corbally, Co. Westmeath (index): Christopher McCormack, 66, farmer, married 31 years; Katherine, 62, wife; Bridget, 60, sister, single; sons John J. 29, Thomas 28, Bernard 25, James 23, Christopher 23 and Patrick 20
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormack&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Census of Ireland 1926, Corbally, Co. Westmeath, household Form A read from the image: Christopher McCormack, head, 66 years 3 months, farmer of 22 statute acres on his own account, married 31 years, 8 children born; Katherine, wife, 62 yea
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Corbally&a_id=2321762
 1 FAMC @F754@
 1 FAMS @F760@
 0 @I1330@ INDI
@@ -15256,6 +15268,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Corbally, Co. Westmeath (index): Christopher McCormack, 66, farmer, married 31 years; Katherine, 62, wife; Bridget, 60, sister, single; sons John J. 29, Thomas 28, Bernard 25, James 23, Christopher 23 and Patrick 20
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormack&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Census of Ireland 1926, Corbally, Co. Westmeath, household Form A read from the image: Christopher McCormack, head, 66 years 3 months, farmer of 22 statute acres on his own account, married 31 years, 8 children born; Katherine, wife, 62 yea
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Corbally&a_id=2321762
 1 FAMC @F755@
 1 FAMS @F760@
 0 @I1331@ INDI
@@ -15536,6 +15551,7 @@
 1 NOTE Still at home in Corbally in the 1926 census, aged 28 and unmarried, one of six brothers in the house
 1 NOTE Married Anne Creggy at Castletown church on 26 February 1930. His brother John J. was a witness
 1 NOTE Brendan has confirmed the marriage details found for this family
+1 NOTE In April 1926 he was a mason, six months out of work, living at home in Corbally. His last employer was a Michael Hennessy. His brothers were all on the farm; he was the one with a trade
 1 SOUR
 2 TITL Civil birth: Thomas McCormack, 20 Feb 1898, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-11371425
@@ -15550,6 +15566,9 @@
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1930/09036/5269504.pdf
 1 SOUR
 2 TITL Brendan McCormack, WhatsApp reply, 29 December 2026: Mick was Connie's brother and other siblings live in the Castlepollard area; a Lynch family lives in Ballycomoyle, the townland beside Stonestown; the marriage details found for his fathe
+1 SOUR
+2 TITL Census of Ireland 1926, Corbally, Co. Westmeath, household Form A read from the image: Christopher McCormack, head, 66 years 3 months, farmer of 22 statute acres on his own account, married 31 years, 8 children born; Katherine, wife, 62 yea
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Corbally&a_id=2321762
 1 FAMC @F760@
 1 FAMS @F1426@
 0 @I1341@ INDI
@@ -17153,12 +17172,16 @@
 1 NOTE A second James was born to the same parents in April 1920, which in Irish families almost always means the first had died
 1 NOTE The 1926 census now points the other way: his parents returned four children born and four living, and the eldest at home was John Joseph, aged 9. This 1916 birth is therefore very probably John's, registered under the wrong first name, and
 1 NOTE The 1916 birth entry has been read again. The name written is James, with nothing added in the column for a later change of name. So either the registrar wrote the father's name in error, or the census return of four children born was wrong
+1 NOTE Very probably the same child as John Joseph. The 1926 census form has John Joseph aged 9 years 5 months, matching this birth, and counts only four children born to the couple, all living: John Joseph, Rose, James (aged 6) and Thomas
 1 SOUR
 2 TITL Civil birth, James Galligan, 19 Dec 1916, Cuttragh (Stradone district)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-1645387
 1 SOUR
 2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan (index): James Galligan, 40, farmer, married 10 years, four children living; Mary, wife; John Joseph 9, Rose, James 6, Thomas 3; and James Galligan, father, widower, not working (his age is indexe
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Galligan&county=Cavan&townland=Cuttragh
+1 SOUR
+2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan, household Form A read from the image: James Galligan, head, 40, farmer on his own account, married 10 years, 4 children born and 4 living; Mary, wife, 40 years 10 months, born Carrickmore; John J
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Galligan&county=Cavan&townland=Cuttragh&a_id=2337208
 1 FAMC @F775@
 0 @I1424@ INDI
 1 NAME Rose /Galligan/
@@ -17209,6 +17232,8 @@
 1 NOTE No civil birth found under Galligan/Smith for 1917 in Cavan district — possibly registered late or under a variant
 1 NOTE The 1926 census lists him as John Joseph, aged 9, the eldest child at Cuttragh. His parents had been married ten years and returned four children born and four living. Aged 9 in April 1926 fits a birth in December 1916, so the birth registe
 1 NOTE A John Galligan born on 24 July 1916 with a mother named Smyth has been checked and ruled out: he was the son of John Galligan and Mary Anne Smyth of Ardkill, near Ballinagh
+1 NOTE The 1926 census form gives his age exactly: 9 years and 5 months on 18 April 1926, so he was born about November 1916. His headstone, 86 in April 2003, agrees
+1 NOTE That is the same month as the birth registered at Cuttragh on 19 December 1916 under the name James. The form shows four children born and four living, and lists a separate James aged 6. So the baby registered as James in 1916 was very prob
 1 SOUR
 2 TITL St Dympna's graveyard, Lavey — headstone transcriptions, Ireland Genealogy Projects Archives (Galligan of Cuttragh, photo 83; Galligan grandparents James and Rose née Rudden, photo 84)
 2 NOTE https://www.igp-web.com/IGPArchives/ire/cavan/photos/tombstones/1st-dympna/st-dympna1.html
@@ -17218,6 +17243,9 @@
 1 SOUR
 2 TITL Civil birth, Bellananagh district: John Galligan, born 24 July 1916 at Ardkill, son of John Galligan, farmer, and Mary Anne Smyth (image read). A different family from Cuttragh
 2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1916/01335/1550880.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Cuttragh, Co. Cavan, household Form A read from the image: James Galligan, head, 40, farmer on his own account, married 10 years, 4 children born and 4 living; Mary, wife, 40 years 10 months, born Carrickmore; John J
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Galligan&county=Cavan&townland=Cuttragh&a_id=2337208
 1 FAMC @F775@
 0 @I1427@ INDI
 1 NAME Tom /Galligan/
@@ -17998,6 +18026,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Corbally, Co. Westmeath (index): Christopher McCormack, 66, farmer, married 31 years; Katherine, 62, wife; Bridget, 60, sister, single; sons John J. 29, Thomas 28, Bernard 25, James 23, Christopher 23 and Patrick 20
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormack&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Census of Ireland 1926, Corbally, Co. Westmeath, household Form A read from the image: Christopher McCormack, head, 66 years 3 months, farmer of 22 statute acres on his own account, married 31 years, 8 children born; Katherine, wife, 62 yea
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=McCormack&county=Westmeath&townland=Corbally&a_id=2321762
 1 FAMC @F760@
 1 FAMS @F788@
 0 @I1457@ INDI
@@ -18918,6 +18949,9 @@
 1 SOUR
 2 TITL Civil death, Newmarket district (Kanturk): John P. Shine, died 23 May 1957 at Inchintotane, widower, farmer, age entered as 86, of senility (certified); informant William Shine, son, of Inchintotane, present at death; registered 14 June 195
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1957/04394/4142898.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Inchatotane, Co. Cork, household Form A read from the image: John P. Shine, head, age written 57 (the second figure could be read as 1), born at Taurbeg, Co. Cork, farmer on his own account, married 13 years, 8 child
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Shine&county=Cork&townland=Inchatotane&a_id=2862270
 1 FAMC @F734@
 1 FAMS @F805@
 0 @I1532@ INDI
@@ -19204,6 +19238,9 @@
 1 SOUR
 2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
+1 SOUR
+2 TITL Census of Ireland 1926, Inchatotane, Co. Cork, household Form A read from the image: John P. Shine, head, age written 57 (the second figure could be read as 1), born at Taurbeg, Co. Cork, farmer on his own account, married 13 years, 8 child
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Shine&county=Cork&townland=Inchatotane&a_id=2862270
 1 FAMS @F805@
 1 FAMC @F812@
 0 @I1541@ INDI
