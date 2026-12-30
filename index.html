@@ -6494,8 +6494,7 @@ cform.addEventListener('submit',async e=>{e.preventDefault();const st=document.g
     const v=id=>document.getElementById(id).value.trim();
     const lines=[{person:'New person',correct:'Correction / detail',doc:'Document',note:'Story / note'}[t]+(person?' — about '+P[person].n:''),name?('Name: '+name+(t==='person'?' ('+v('crel')+' of '+(person?P[person].n:'?')+')':'')):'',v('cborn')?'Born: '+v('cborn'):'',v('cdied')?'Died: '+v('cdied'):'',v('cplace')?'Place: '+v('cplace'):'',details,by?'— '+by:''].filter(Boolean);
     const txt=lines.join('\n');let copied=false;try{await navigator.clipboard.writeText(txt);copied=true}catch(e){}
-    if(!commentsTried){commentsTried=true;try{commentsNS=await window.claude?.use?.('comments')}catch(e){commentsNS=null}}
-    if(commentsNS&&commentsNS.openComposer){try{await commentsNS.openComposer({element:cform});st.textContent=copied?'Your details are copied — paste them into the comment box and post.':'Paste your details into the comment box and post.';return}catch(e){}}
+    sendOut(st,txt,'');return;
     const old=cform.querySelector('.fallback');if(old)old.remove();const box=document.createElement('div');box.className='fallback';const ta=document.createElement('textarea');ta.rows=5;ta.value=txt;ta.style.cssText='width:100%;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)';const hint=document.createElement('div');hint.className='why';hint.textContent=(copied?'Copied. ':'')+'Commenting isn\'t available for your login here, so send this text to the family admin by message or email.';box.append(hint,ta);cform.appendChild(box);st.textContent='';return}
   if(!DBN)return;
   btn.disabled=true;st.textContent='Sending…';
@@ -6584,16 +6583,16 @@ document.getElementById('qcount').textContent=String(MYST.filter(m=>!m.solved).l
   const lines=['Start your branch — '+b.name,b.link?relTxt+' '+P[b.link].n:'Connection: not sure',b.f?'Father: '+b.f+[b.fw,b.fy].filter(Boolean).map(x=>' ('+x+')').join(''):'',b.m?'Mother: '+b.m+[b.mw,b.my].filter(Boolean).map(x=>' ('+x+')').join(''):'',b.g1?"Father's father: "+b.g1:'',b.g2?"Father's mother: "+b.g2:'',b.g3?"Mother's father: "+b.g3:'',b.g4?"Mother's mother: "+b.g4:'',b.bur?'Buried: '+b.bur:'',b.by?'Contact: '+b.by:''].filter(Boolean);const txt=lines.join('\n');
   let sent='';
   if(canWrite&&DBN){try{await DBN.collection('contributions').add({type:'branch',details:txt,branch:b,byName:b.name,byId:myId,at:b.at,status:'new'});sent='db'}catch(e){}}
-  if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}if(!commentsTried){commentsTried=true;try{commentsNS=await window.claude?.use?.('comments')}catch(e){commentsNS=null}}
-    if(commentsNS&&commentsNS.openComposer){try{await commentsNS.openComposer({element:document.querySelector('.mbox')});sent='comment'}catch(e){}}}
+  if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}}
   if(sent==='db')st.textContent='You\'re on the tree. The records search is queued — your boxes turn green as each person is confirmed.';
   else if(sent==='comment')st.innerHTML='You\'re on the tree. <b>One more step:</b> your answers are copied — paste them into the comment box that just opened and post, so the records search can start.';
-  else st.innerHTML='You\'re on the tree in this browser. Your answers are copied to the clipboard — send them to the family admin so the records search can start.';
-  setTimeout(()=>{modal.hidden=true;setMe(me);if(document.body.classList.contains('landed')&&window.enterTree)enterTree();goTab('tree')},sent==='comment'?6000:2500);
+  else{sendOut(st,txt,'You are on the tree in this browser.');setMe(me)}
+  if(sent)setTimeout(()=>{modal.hidden=true;setMe(me);if(document.body.classList.contains('landed')&&window.enterTree)enterTree();goTab('tree')},sent==='comment'?6000:2500);
  });
 }
 
 
+function sendOut(st,txt,lead){st.innerHTML='';const b=document.createElement('div');b.style.cssText='margin-top:10px;padding:12px;border:2px solid #c9871f;border-radius:10px;text-align:left';const h=document.createElement('div');h.style.cssText='margin-bottom:10px;line-height:1.4';const s1=document.createElement('b');s1.textContent='One more step: this is not sent yet. ';h.append(s1,document.createTextNode((lead?lead+' ':'')+'This page cannot save notes from visitors, so please send them to Shane on WhatsApp. Tap the green button, then pick Shane or the family group.'));const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(txt.slice(0,3500));a.target='_blank';a.rel='noopener';a.textContent='Send on WhatsApp';a.style.cssText='display:inline-block;background:#1f9d55;color:#fff;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;margin-right:8px';const ta=document.createElement('textarea');ta.readOnly=true;ta.rows=4;ta.value=txt;ta.style.cssText='display:block;width:100%;box-sizing:border-box;margin-top:10px;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)';const c=document.createElement('button');c.type='button';c.textContent='Copy the text instead';c.style.cssText='padding:9px 12px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:inherit;cursor:pointer';c.onclick=async()=>{try{await navigator.clipboard.writeText(txt);c.textContent='Copied'}catch(e){ta.focus();ta.select()}};b.append(h,a,c,ta);st.appendChild(b);try{b.scrollIntoView({block:'nearest'})}catch(e){}}
 // ---------- TELL US WHAT YOU KNOW (speech / free text → structured people) ----------
 {const modal=document.getElementById('tell'),ta=document.getElementById('tell-text'),out=document.getElementById('tell-out'),st=document.getElementById('tell-status');let parsed=null;
  ['tell-open1','tell-open2'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',e=>{e.preventDefault();modal.hidden=false;out.hidden=true;st.textContent='';setTimeout(()=>ta.focus(),50)})});
@@ -6637,9 +6636,10 @@ Rules: a 'parent' link means a is a parent of b. Never invent people not mention
     buildPedigree(myPerson||'shane');if(typeof buildFan==='function')buildFan(fanRoot||myPerson||'shane');drawFamilyNodes()}
   const txt='Tell us what you know — '+(by||'unnamed')+'\n'+text+(parsed?'\n\nUnderstood as: '+JSON.stringify(parsed):'');
   let sent='';if(canWrite&&DBN){try{await DBN.collection('contributions').add({type:'notes',details:text,parsed:parsed||null,byName:by||null,byId:myId,at:new Date().toISOString(),status:'new'});sent='db'}catch(e){}}
-  if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}if(!commentsTried){commentsTried=true;try{commentsNS=await window.claude?.use?.('comments')}catch(e){commentsNS=null}}if(commentsNS&&commentsNS.openComposer){try{await commentsNS.openComposer({element:document.querySelector('#tell .mbox')});sent='comment'}catch(e){}}}
-  const n=made.length;st.innerHTML=(n?`${n} ${n===1?'person':'people'} added to the tree in amber. `:'')+(sent==='db'?'Sent to the family — the records search is queued.':sent==='comment'?'<b>One more step:</b> your notes are copied — paste them into the comment box that just opened and post.':'Your notes are copied to the clipboard — send them to the family admin so the records search can start.');
-  setTimeout(()=>{modal.hidden=true;goTab('tree')},sent==='comment'?6000:2500)});
+  if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}}
+  const n=made.length;st.innerHTML=(n?`${n} ${n===1?'person':'people'} added to the tree in amber. `:'')+(sent==='db'?'Sent to the family — the records search is queued.':sent==='comment'?'<b>One more step:</b> your notes are copied — paste them into the comment box that just opened and post.':'');
+  if(!sent)sendOut(st,txt,n?`${n} ${n===1?'person':'people'} added in amber on your own screen only.`:'');
+  if(sent)setTimeout(()=>{modal.hidden=true;goTab('tree')},sent==='comment'?6000:2500)});
 }
 
 </script>
