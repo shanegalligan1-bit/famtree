@@ -955,12 +955,19 @@
 2 PLAC Wisconsin; Milwaukee
 1 NOTE Married Arthur T. Donnelly at Menominee, Michigan, on 5 June 1920
 1 NOTE Aged 34 and born in Wisconsin in the 1930 census of Milwaukee; widowed in 1935 with three young children
+1 NOTE Still at Milwaukee with all three of them in the 1940 census
 1 SOUR
 2 TITL FamilySearch index, searched 28 Dec 2026: Wisconsin death index, Thomas Donnelly, died Milwaukee 29 June 1901 (Find a Grave: Calvary Cemetery, born 1832, died July 1901); Frank Donnelly m. Anna C. Fox, Milwaukee, 19 Dec 1890, parents Thos. 
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.fatherGivenName=Thomas&q.motherSurname=Dempsey
 1 SOUR
 2 TITL US census 1930, Milwaukee (record opened): Arthur T. Donnely, 38, head; Martha, 34, wife, born Wisconsin; three children aged five and under; a servant, Ann Wallace, 17
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X99R-GD9
+1 SOUR
+2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
+1 SOUR
+2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
 1 FAMS @F1443@
 0 @I50@ INDI
 1 NAME Lucille /Bruneau/
@@ -17909,7 +17916,13 @@
 1 NOTE An only child, raised by his widowed mother
 1 NOTE By 1930 he was back in Milwaukee with his wife Martha and three small children, and the household kept a servant
 1 NOTE He died in April 1935, aged 43, and is buried in Calvary Cemetery, Milwaukee, the same cemetery as his grandfather Thomas
-1 NOTE His three children were born between 1925 and 1930. They are not shown here because they may be living
+1 NOTE His three children, Patricia, Rodney and Lois, were born between 1925 and 1930 and are on the tree now, without dates, because nothing has been found of them after 1940
+1 SOUR
+2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
+1 SOUR
+2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
 1 SOUR
 2 TITL FamilySearch index, searched 28 Dec 2026: Wisconsin death index, Thomas Donnelly, died Milwaukee 29 June 1901 (Find a Grave: Calvary Cemetery, born 1832, died July 1901); Frank Donnelly m. Anna C. Fox, Milwaukee, 19 Dec 1890, parents Thos. 
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.fatherGivenName=Thomas&q.motherSurname=Dempsey
@@ -40868,6 +40881,49 @@
 2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
 1 FAMC @F1505@
+0 @I2887@ INDI
+1 NAME Patricia /Donnelly/
+1 SEX F
+1 BIRT
+2 PLAC Milwaukee, Wisconsin
+1 NOTE Named in the 1930 census of Milwaukee as a child of Arthur T. Donnelly and Martha, and again in 1940 with their widowed mother
+1 NOTE No dates are shown here: nothing has been found of this family after 1940, and whether they are living is not known
+1 SOUR
+2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
+1 SOUR
+2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
+1 FAMC @F1443@
+0 @I2888@ INDI
+1 NAME Rodney /Donnelly/
+1 SEX M
+1 BIRT
+2 PLAC Milwaukee, Wisconsin
+1 NOTE Named in the 1930 census of Milwaukee as a child of Arthur T. Donnelly and Martha, and again in 1940 with their widowed mother
+1 NOTE No dates are shown here: nothing has been found of this family after 1940, and whether they are living is not known
+1 NOTE A Rodney Thomas Donnelly, born 4 June 1926, a corporal in Korea, died at La Mesa, California, in 2007 and is buried at Fort Rosecrans. The middle name is his father’s and the age is close, but nothing ties him to Milwaukee, so he is only a possibility
+1 SOUR
+2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
+1 SOUR
+2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
+1 FAMC @F1443@
+0 @I2889@ INDI
+1 NAME Lois /Donnelly/
+1 SEX F
+1 BIRT
+2 PLAC Milwaukee, Wisconsin
+1 NOTE Named in the 1930 census of Milwaukee as a child of Arthur T. Donnelly and Martha, and again in 1940 with their widowed mother
+1 NOTE No dates are shown here: nothing has been found of this family after 1940, and whether they are living is not known
+1 SOUR
+2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
+1 SOUR
+2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
+1 FAMC @F1443@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -46525,6 +46581,9 @@
 0 @F1443@ FAM
 1 HUSB @I1440@
 1 WIFE @I49@
+1 CHIL @I2887@
+1 CHIL @I2888@
+1 CHIL @I2889@
 0 @F1444@ FAM
 1 HUSB @I1475@
 1 WIFE @I1476@
