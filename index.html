@@ -1201,6 +1201,17 @@ body.cous .drawer.dl{right:auto;left:12px}
 .welcome-act{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .welcome select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:9px 14px;min-width:220px}
 body.hasme .welcome{display:none}
+.hello{display:flex;gap:10px 16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--accent);border-radius:14px;padding:12px 18px;margin:12px 0}
+.hello[hidden]{display:none}.hello p{margin:0;flex:1 1 240px}.hello div{display:flex;gap:8px;flex-wrap:wrap}
+.shareb{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.shareb svg{width:16px;height:16px;flex:none}
+#invite label{display:block;font-weight:600;margin:14px 0 6px}#invite select,#invite textarea{width:100%;box-sizing:border-box;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+#invite .ib{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.br-more{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}.br-more div{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#upcount[hidden]{display:none!important}#inv-title{padding-right:34px}
+@media(min-width:701px) and (max-width:1500px){.whoami select{max-width:170px;min-width:0}}
+nav.tabs button .n.new{background:var(--accent);color:var(--accent-fg)}
+.upday li.isnew b:first-child::before{content:"New";display:inline-block;margin-right:7px;padding:0 7px;border-radius:999px;background:var(--accent);color:var(--accent-fg);font-size:.72rem;line-height:1.5}
+#upsince{font-weight:600}
 body:not(.hasme) .fanwrap,body:not(.hasme) .canvas{height:calc(100vh - 240px)}
 @media (max-width:700px){body:not(.hasme) .fanwrap,body:not(.hasme) .canvas{height:calc(100svh - 300px)}.welcome{padding:12px 14px}.welcome-act{width:100%}.welcome select{flex:1;min-width:0}}
 /* no italics anywhere: clean product typography */
@@ -1238,7 +1249,8 @@ h2{font-size:1.5rem}
   .fanwrap{padding-right:0}
   .toolbar #br-open1{margin-left:0!important;padding:6px 12px}
   #more-btn{display:inline-block;margin-left:auto}.morebox{display:none}.toolbar.more .morebox{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}.toolbar.more .morebox button{margin-left:0!important;flex:1 1 44%}
-  .welcome span{display:none}.welcome b{font-size:1rem}.welcome{gap:10px}.welcome-act{gap:8px}.welcome select{flex:1 1 100%!important;width:100%}.welcome-act .btn{flex:1 1 100%}
+  .welcome span{display:none}.welcome b{font-size:1rem}.welcome{gap:10px}.welcome-act{gap:8px}.welcome select{flex:1 1 0!important;width:0;padding:9px 12px}.welcome-act .btn{flex:1 1 0;padding:9px 8px;white-space:nowrap}
+  .shareb{padding:9px 11px;margin-left:auto}.shareb span{display:none}.shareb+.whoami{margin-left:0}.shareb+.whoami select{max-width:38vw}
   body:not(.hasme) .whoami{display:none}
   .taphint{top:74px;font-size:.85rem}
   .rings span{min-width:64px}
@@ -1292,14 +1304,16 @@ h2{font-size:1.5rem}
     <button role="tab" aria-selected="false" data-view="questions"><span class="l">Help us solve</span><span class="s">Solve</span><span class="n" id="qcount"></span></button>
     <button role="tab" aria-selected="false" data-view="people"><span class="l">Everyone</span><span class="s">Everyone</span></button>
     <button role="tab" aria-selected="false" data-view="famous"><span class="l">Famous</span><span class="s">Famous</span></button>
-    <button role="tab" aria-selected="false" data-view="updates"><span class="l">What's new</span><span class="s">New</span></button>
+    <button role="tab" aria-selected="false" data-view="updates"><span class="l">What's new</span><span class="s">New</span><span class="n new" id="upcount" hidden></span></button>
   </nav>
+  <button type="button" class="btn ghost sm shareb" id="inv-open" aria-label="Send the tree to a relative"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg><span>Share</span></button>
   <div class="whoami"><label for="whoami">I am</label><select id="whoami"></select></div>
   <p class="greet" id="greet" hidden></p>
 </header>
 
 <section class="view" id="view-tree">
-  <div class="welcome" id="welcome"><div><b>Pick your name and the tree starts with you.</b><span>Every person here rests on a record someone has read, on what the family remembers, or on a lead still to be proved — the colour says which.</span></div><div class="welcome-act"><select id="whoami1" aria-label="Who are you?"></select><button class="btn ghost sm" id="br-open3">Not listed? Start your branch</button></div></div>
+  <div class="welcome" id="welcome"><div><b>Find yourself in the tree.</b><span>Pick your name and the chart starts with you. Not on it yet? Answer three questions and your branch begins.</span></div><div class="welcome-act"><select id="whoami1" aria-label="I'm on the list: pick your name"></select><button class="btn" id="br-open3">I'm not on it yet</button></div></div>
+  <div class="hello" id="hello" hidden></div>
   <div class="layout">
     <div>
       <div class="toolbar">
@@ -1425,6 +1439,7 @@ h2{font-size:1.5rem}
 <section class="view" id="view-updates" hidden>
   <h2>What's new</h2>
   <p class="uplead">The main additions to the tree, newest first. Tap a name to open that person.</p>
+  <p id="upsince" hidden></p>
   <div class="upstats" id="upstats"></div>
   <div id="uplist"></div>
 </section>
@@ -1486,6 +1501,17 @@ h2{font-size:1.5rem}
   <div class="llhead"><div><h2 id="ll-title">Longest line</h2><p id="ll-sum"></p></div><button class="llx" id="ll-x" aria-label="Close">✕</button></div>
   <label class="llpick">Start from <select id="ll-who"></select></label><div id="ll-hint"></div>
   <ol id="ll-list" tabindex="0" aria-label="The line, one generation at a time"></ol></div></div>
+<div class="modal" id="invite" hidden role="dialog" aria-modal="true" aria-labelledby="inv-title">
+  <div class="mbox">
+    <button class="close" id="inv-x" aria-label="Close">✕</button>
+    <h2 id="inv-title">Send the tree to a relative</h2>
+    <p class="why">The link opens with their name already picked, so they land on their own side of the family.</p>
+    <label for="inv-who">Who is it for?</label><select id="inv-who"></select>
+    <label for="inv-text">Your message</label><textarea id="inv-text" rows="5"></textarea>
+    <div class="ib"><button type="button" class="btn" id="inv-send">Send</button><button type="button" class="btn ghost" id="inv-copy">Copy message</button></div>
+    <p class="why" id="inv-st" role="status"></p>
+  </div>
+</div>
 <div class="modal" id="branch" hidden role="dialog" aria-modal="true" aria-labelledby="br-title">
   <div class="mbox">
     <button class="close" id="br-x" aria-label="Close">✕</button>
@@ -6855,7 +6881,7 @@ function isFamily(id){if(HOME.includes(id))return true;if(!P[id])return false;if
   for(const h of HOME){if(!P[h])continue;const A=ancestors(h);
     for(const x of [id,...(P[id].sp||[])]){if(ancestors(x)[h]!==undefined)return true;const n=nearestShared(h,x,A);if(n&&n.up<=3)return true}}
   return false}
-function fillPicker(w){if(!w)return;w.innerHTML='';const o=document.createElement('option');o.value='';o.textContent='just visiting';w.appendChild(o);(()=>{const L=Object.entries(P).filter(([,p])=>p.st==='liv');const F=L.filter(([i])=>{try{return isFamily(i)}catch(e){return true}});return F.length?F:L})().sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const op=document.createElement('option');op.value=id;op.textContent=p.n+(id.startsWith('u_')?' (you added)':'');w.appendChild(op)})}
+function fillPicker(w){if(!w)return;w.innerHTML='';const o=document.createElement('option');o.value='';o.textContent=w.id==='whoami1'?'I\'m on the list':'just visiting';w.appendChild(o);(()=>{const L=Object.entries(P).filter(([,p])=>p.st==='liv');const F=L.filter(([i])=>{try{return isFamily(i)}catch(e){return true}});return F.length?F:L})().sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const op=document.createElement('option');op.value=id;op.textContent=p.n+(id.startsWith('u_')?' (you added)':'');w.appendChild(op)})}
 try{fillPicker(document.getElementById('whoami'));fillPicker(document.getElementById('whoami0'));fillPicker(document.getElementById('whoami1'))}catch(e){console.error(e)}
 for(const id in P){P[id].sp.forEach(s=>{if(P[s]&&!P[s].sp.includes(id))P[s].sp.push(id)});}
 
@@ -7576,6 +7602,7 @@ function select(id,view){if(typeof hideTip==='function')hideTip();const p=P[id];
   if(window.JOURNEY_IDS&&JOURNEY_IDS.has(id)){const jb=document.createElement('button');jb.className='btn sm';jb.textContent='Journey back in time';jb.addEventListener('click',()=>openJourney(id));acts.appendChild(jb)}
   const r=document.createElement('button');r.className='btn ghost sm';r.textContent='How am I related?';r.addEventListener('click',()=>{goTab('related');document.getElementById('relB').value=id;if(myPerson)document.getElementById('relA').value=myPerson;relate()});acts.appendChild(r);
   if(p.st==='liv'){const m=document.createElement('button');m.className='btn sm';m.textContent=myPerson===id?'That\'s me ✓':'That\'s me';m.addEventListener('click',()=>{setMe(id);if(canWrite&&DBN&&myId)claim(id);select(id,view)});acts.appendChild(m)}
+  if(window.canInvite&&canInvite(id)&&id!==myPerson){const iv=document.createElement('button');iv.className='btn ghost sm';iv.textContent='Send the tree to '+first(p.n);iv.addEventListener('click',()=>openInvite(id));acts.appendChild(iv)}
   drawer.appendChild(acts);
   const inTree=id in pos, inFam=id in fpos;
   if(view==='family'&&inTree){const l=document.createElement('a');l.style.cssText='display:block;margin-top:10px;font-size:.85rem;cursor:pointer';l.textContent='See '+first(p.n)+' among the ancestors →';l.addEventListener('click',()=>goTo(id,'tree'));drawer.appendChild(l)}
@@ -8834,6 +8861,7 @@ document.getElementById('qcount').textContent=String(MYST.filter(m=>!m.solved).l
  const copy={1:['Question 1 of 3','Who are you?',"Your name, and the person already on the tree you're closest to. If you're not sure, say so — we'll work it out."],2:['Question 2 of 3','Who are your parents?',"Your mother's maiden name is the single most useful thing you can give us — it's how most of this tree was found. Rough places and years are fine."],3:['Question 3 of 3','Anything about your grandparents?',"Every name you know saves a search. Leave blanks if you like. When you press the button, this goes to Shane."]};
  function show(n){step=n;document.querySelector('#br-form .nav').style.display='';document.querySelectorAll('#br-form .bs').forEach(b=>b.hidden=+b.dataset.step!==n);const c=copy[n];document.getElementById('br-step').textContent=c[0];document.getElementById('br-title').textContent=c[1];document.getElementById('br-why').textContent=c[2];document.getElementById('br-back').style.visibility=n===1?'hidden':'visible';document.getElementById('br-next').textContent=n===3?'Add me to the tree':'Next';document.querySelectorAll('#br-dots i').forEach((d,i)=>d.classList.toggle('on',i<n));const first=document.querySelector(`#br-form .bs[data-step="${n}"] input`);if(first)first.focus()}
  function open(){modal.hidden=false;show(1);document.getElementById('br-status').textContent=''}
+ window.openBranch=(rel,to)=>{open();if(to&&link.querySelector(`option[value="${to}"]`)){link.value=to;document.getElementById('br-rel').value=rel}};
  ['br-open0','br-open1','br-open2','br-open3'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',e=>{e.preventDefault();open()})});
  document.getElementById('br-x').addEventListener('click',()=>modal.hidden=true);modal.addEventListener('click',e=>{if(e.target===modal)modal.hidden=true});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)modal.hidden=true});
  document.getElementById('br-back').addEventListener('click',()=>show(Math.max(1,step-1)));
@@ -8853,11 +8881,46 @@ document.getElementById('qcount').textContent=String(MYST.filter(m=>!m.solved).l
   if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}}
   if(sent==='db')st.textContent='You\'re on the tree. The records search is queued — your boxes turn green as each person is confirmed.';
   else if(sent==='comment')st.innerHTML='You\'re on the tree. <b>One more step:</b> your answers are copied — paste them into the comment box that just opened and post, so the records search can start.';
-  else{document.querySelectorAll('#br-form .bs').forEach(x=>x.hidden=true);document.querySelector('#br-form .nav').style.display='none';const lab=(a,c)=>{document.getElementById('br-step').textContent=a;document.getElementById('br-title').textContent=c;document.getElementById('br-why').textContent=''};lab('Nearly done','Sending it to Shane');sendOut(st,txt,'Close this to see your branch, which shows on this device for now.',b.name).then(ok=>lab(ok?'Done':'Nearly done',ok?'You are on the tree':'Send it to Shane'));setMe(me)}
+  else{document.querySelectorAll('#br-form .bs').forEach(x=>x.hidden=true);document.querySelector('#br-form .nav').style.display='none';const lab=(a,c)=>{document.getElementById('br-step').textContent=a;document.getElementById('br-title').textContent=c;document.getElementById('br-why').textContent=''};lab('Nearly done','Sending it to Shane');sendOut(st,txt,'Close this to see your branch, which shows on this device for now.',b.name).then(ok=>{lab(ok?'Done':'Nearly done',ok?'You are on the tree':'Send it to Shane');const more=()=>{if(st.querySelector('.br-more'))return;const w=document.createElement('div');w.className='br-more';const t=document.createElement('b');t.textContent='Do you have a brother or sister?';const q=document.createElement('p');q.textContent='Send them a link and they can add what they know too.';const d=document.createElement('div'),i=document.createElement('button'),g=document.createElement('button');i.type=g.type='button';i.className='btn';i.textContent='Invite a brother or sister';i.onclick=()=>{modal.hidden=true;openInvite('',b)};g.className='btn ghost';g.textContent='See my tree';g.onclick=()=>{modal.hidden=true;if(window.enterTree)enterTree();goTab('tree')};d.append(i,g);w.append(t,q,d);st.appendChild(w)};if(ok)more();else{const a=st.querySelector('a');if(a)a.addEventListener('click',more)}});setMe(me)}
   if(sent)setTimeout(()=>{modal.hidden=true;setMe(me);if(document.body.classList.contains('landed')&&window.enterTree)enterTree();goTab('tree')},sent==='comment'?6000:2500);
  });
 }
 
+// ---------- SEND IT TO A RELATIVE ----------
+// #for-<id> opens the tree as that person; #join (or #join-<rel>-<id>) opens the three questions. The part after # never leaves the browser.
+{const $=i=>document.getElementById(i),box=$('invite'),who=$('inv-who'),ta=$('inv-text'),st=$('inv-st');let sib=null;
+ const base=()=>/^http/.test(location.protocol)&&!/claude/.test(location.hostname)?location.origin+location.pathname.replace(/index\.html$/,''):document.querySelector('meta[property="og:url"]').content;
+ const dash=id=>id.replace(/_/g,'-');
+ window.canInvite=id=>{const p=P[id];if(!p||p.st!=='liv'||id.startsWith('u_')||!isFamily(id))return false;const y=yearOf(p.b);return !y||y<=new Date().getFullYear()-13};
+ {const o=new Option('Someone not on the tree yet','');who.append(o);Object.keys(P).filter(canInvite).sort((a,b)=>P[a].n.localeCompare(P[b].n)).forEach(id=>who.append(new Option(P[id].n,id)))}
+ function write(){const id=who.value;st.textContent='';if(id)ta.value=`Hi ${first(P[id].n)}, this is our family tree. The link opens on your side of it: ${base()}#for-${dash(id)}`;
+  else{const near=sib&&sib.link&&!sib.link.startsWith('u_')&&/^(child|grandchild|niece)$/.test(sib.rel)?`-${sib.rel}-${dash(sib.link)}`:'';ta.value=(sib?'Hi, I have just added us to the family tree. Three questions and you are on it too: ':'Hi, this is our family tree. Three questions and your branch starts on it: ')+base()+'#join'+near}}
+ window.openInvite=(id,branch)=>{sib=branch||null;who.value=id||'';write();box.hidden=false;who.focus()};
+ const shut=()=>{box.hidden=true};
+ who.addEventListener('change',write);$('inv-open').addEventListener('click',()=>openInvite(''));$('inv-x').addEventListener('click',shut);box.addEventListener('click',e=>{if(e.target===box)shut()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)shut()});
+ $('inv-send').hidden=!navigator.share;if(!navigator.share)$('inv-copy').classList.remove('ghost');
+ $('inv-send').addEventListener('click',async()=>{try{await navigator.share({text:ta.value});shut()}catch(e){if(e.name!=='AbortError')st.textContent='That did not open. Use Copy message instead.'}});
+ $('inv-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(ta.value);st.textContent='Copied. Paste it into a message.'}catch(e){ta.focus();ta.select();st.textContent='Press copy on your keyboard, then paste it into a message.'}});
+ function arrive(){const h=location.hash,f=/^#for-([A-Za-z0-9-]+)$/.exec(h),j=/^#join(?:-(child|grandchild|niece)-([A-Za-z0-9-]+))?$/.exec(h);if(!f&&!j)return;
+  document.body.classList.remove('landed');document.body.classList.add('entered');history.replaceState(null,'',location.pathname+location.search);
+  if(j){openBranch(j[1],j[2]&&j[2].replace(/-/g,'_'));return}
+  const id=f[1].replace(/-/g,'_');if(!canInvite(id))return;
+  let had=null;try{had=localStorage.getItem('gt-me')}catch(e){}
+  setMe(id,!had||had===id);goTab('tree'); // someone else's saved name on this device is left as it was
+  const w=$('hello');w.textContent='';const p=document.createElement('p'),b=document.createElement('b'),d=document.createElement('div');b.textContent=`Hello, ${first(P[id].n)}. `;p.append(b,'The chart starts with you.');
+  const n=document.createElement('button'),c=document.createElement('button');n.className=c.className='btn ghost sm';n.textContent=`Not ${first(P[id].n)}?`;n.onclick=()=>{w.hidden=true;setMe(had&&had!==id&&P[had]?had:null)};c.textContent='Close';c.onclick=()=>{w.hidden=true};d.append(n,c);w.append(p,d);w.hidden=false}
+ arrive();addEventListener('hashchange',arrive)}
+// ---------- NEW SINCE YOUR LAST VISIT ----------
+// Remembers, in this browser only, which What's new entries were already here. A first visit marks nothing.
+{const key=([t,x])=>{let v=5381;const k=t+x.slice(0,60);for(let i=0;i<k.length;i++)v=(Math.imul(v,33)^k.charCodeAt(i))>>>0;return v.toString(36)};
+ const all=UPDATES.flatMap(d=>d[1].map(key)),lis=[...document.querySelectorAll('#uplist li')];let old=null;try{old=JSON.parse(localStorage.getItem('gt-seen')||'null')}catch(e){}
+ const save=()=>{try{localStorage.setItem('gt-seen',JSON.stringify({at:new Date().toISOString(),k:all}))}catch(e){}};
+ if(!old||!Array.isArray(old.k))save();
+ else{const had=new Set(old.k),fresh=all.map((k,i)=>had.has(k)?-1:i).filter(i=>i>=0);
+  if(!fresh.length)save();
+  else{const c=document.getElementById('upcount');c.textContent=fresh.length>99?'99+':fresh.length;c.hidden=false;fresh.forEach(i=>lis[i]&&lis[i].classList.add('isnew'));
+   const s=document.getElementById('upsince');s.textContent=`${fresh.length} ${fresh.length===1?'addition':'additions'} since you last looked, on ${new Date(old.at).toLocaleDateString('en-GB',{day:'numeric',month:'long'})}.`;s.hidden=false;
+   document.querySelector('nav.tabs button[data-view="updates"]').addEventListener('click',()=>{save();c.hidden=true})}}}
 
 const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSdjohEuVrWcBxkW-A8iKUrX_Yn2q5kF0eh6B-V9WRSKMAdLqg/viewform';
 function formLink(txt,by){return FORM_URL+'?usp=pp_url&entry.1683641775='+encodeURIComponent((by||'').slice(0,80))+'&entry.458462296='+encodeURIComponent((txt||'').slice(0,3800))}
