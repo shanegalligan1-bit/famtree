@@ -6617,6 +6617,9 @@ document.getElementById('dc-open2').addEventListener('click',e=>openDocs(e));
  document.getElementById('enter').addEventListener('click',enter);
  document.getElementById('brand').addEventListener('click',e=>{e.preventDefault();goTab('tree');window.scrollTo(0,0)});
  window.enterTree=enter;
+ // deep link to one person: #p-<id>, with hyphens where the id has underscores
+ function deep(){const m=/^#p-([A-Za-z0-9-]+)$/.exec(location.hash);if(!m)return;const id=m[1].replace(/-/g,'_');if(!P[id])return;body.classList.remove('landed');body.classList.add('entered');setTimeout(()=>{try{goTo(id)}catch(e){}},600)}
+ deep();window.addEventListener('hashchange',deep);
  // backdrop: the family's own landscape, from Wikipedia
  wikiInfo('Fore_Abbey').then(w=>{if(!w||!w.img)return;let big=w.img.replace(/\/(\d+)px-/,'/1800px-');const bg=document.getElementById('landing-bg');const im=new Image();im.onload=()=>{bg.style.backgroundImage=`url("${big}")`};im.onerror=()=>{bg.style.backgroundImage=`url("${w.img}")`};im.src=big;
    const file=decodeURIComponent((w.img.match(/\/\d+px-([^/?]+)/)||[])[1]||'').replace(/^(\d+px-)/,'');const cr=document.getElementById('landing-credit');cr.innerHTML=`Fore Abbey, Co. Westmeath — photo <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file)}" target="_blank" rel="noopener">Wikimedia Commons</a>`});
