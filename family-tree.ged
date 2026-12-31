@@ -38474,7 +38474,10 @@
 1 DEAT
 2 DATE 13 MAY 1975
 1 NOTE Married Vera Johnson. Buried at Genoa
+1 NOTE He and Vera had four children: Judith, Joseph, Robert and Mary. The two daughters were found in 2026 from Robert’s death notice
 1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
 1 SOUR
 2 TITL Illinois, Births: Frank Joseph Merriman, 30 December 1904, Boone County; parents Richard Merriman and Mary McKeown (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:H9P1-WQZM
@@ -38628,11 +38631,15 @@
 2 PLAC DeKalb, Illinois
 1 DEAT
 2 DATE 3 AUG 2020
-1 NOTE Dates and parents from his death notice of August 2020. Buried at DeKalb
+1 NOTE His death notice of August 2020 names his parents, his wife Linda Harris, whom he married at DeKalb on 3 November 1990, and his four children. He died at his home in Genoa
+1 NOTE He also had five stepchildren, who are not on this tree
 1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
 1 SOUR
 2 TITL Death notice of Robert T. Merriman, August 2020, son of Frank and Vera Merriman; and Find a Grave index, Fairview Cemetery, DeKalb
 1 FAMC @F1482@
+1 FAMS @F1502@
 0 @I2763@ INDI
 1 NAME Henry Thomas /Holsker/
 1 SEX M
@@ -38703,6 +38710,7 @@
 1 DEAT
 2 DATE 20 FEB 1970
 1 NOTE Married John Edward Dewane
+1 NOTE Her son Raymond’s death notice of 2021 names her and her husband
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
 2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
@@ -38716,6 +38724,8 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT): John Laurence Dewane, born 2 March 1921, died 11 January 1990; parents John E. Dewane and Agnes Holsker (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQM-DHLP
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
 1 FAMC @F1483@
 1 FAMS @F1485@
 0 @I2767@ INDI
@@ -38870,12 +38880,16 @@
 2 PLAC Belvidere, Illinois
 1 DEAT
 2 DATE 28 MAY 2021
-1 NOTE Parents from his death notice of 2021
+1 NOTE His death notice of May 2021 names his parents, his wife Audrey Pundt and their five children
+1 NOTE He and Audrey had nine grandchildren. They are not on this tree, because the notice does not say which of the five is the parent of each
 1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
 1 SOUR
 2 TITL Find a Grave index: Raymond Edward Dewane, 23 June 1934 to 28 May 2021, Belvidere, Illinois
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:68JM-LY67
 1 FAMC @F1485@
+1 FAMS @F1503@
 0 @I2776@ INDI
 1 NAME Emmet J. /Dewane/
 1 SEX M
@@ -39466,6 +39480,146 @@
 2 TITL Find a Grave index: Mary Ann McDowell Ransdell, 13 November 1824 to 28 May 1918, Bainbridge Cemetery, Huntley
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLZ-MD5R
 1 FAMS @F1501@
+0 @I2818@ INDI
+1 NAME Judith Ann /Merriman/
+1 SEX F
+1 BIRT
+2 DATE 23 JUL 1939
+2 PLAC Kirkland, DeKalb County, Illinois
+1 DEAT
+2 DATE 28 DEC 2011
+1 NOTE One of the two daughters of Frank and Vera who had not been found before. Her brother Robert’s death notice names her
+1 NOTE Buried at Kirkland
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 SOUR
+2 TITL Find a Grave index: Judith Ann Merriman Kunkel, 23 July 1939 to 28 December 2011, Maple Cemetery, Kirkland, DeKalb County, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV21-TLLM
+1 FAMC @F1482@
+0 @I2819@ INDI
+1 NAME Mary /Merriman/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE The other daughter of Frank and Vera. She was living in August 2020, when her brother Robert’s death notice named her as his surviving sister
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMC @F1482@
+0 @I2820@ INDI
+1 NAME Linda /Harris/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE She married Robert Merriman at DeKalb on 3 November 1990
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMS @F1502@
+0 @I2821@ INDI
+1 NAME Linda /Merriman/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMC @F1502@
+0 @I2822@ INDI
+1 NAME Debbie /Merriman/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMC @F1502@
+0 @I2823@ INDI
+1 NAME Steve /Merriman/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMC @F1502@
+0 @I2824@ INDI
+1 NAME Kimberly /Merriman/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
+1 FAMC @F1502@
+0 @I2825@ INDI
+1 NAME Audrey /Pundt/
+1 SEX F
+1 BIRT
+2 PLAC Belvidere, Illinois
+1 NOTE Living — details held by the family
+1 NOTE She married Raymond DeWane at St James’s, Belvidere, on 16 July 1955
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMS @F1503@
+0 @I2826@ INDI
+1 NAME Steve /DeWane/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMC @F1503@
+0 @I2827@ INDI
+1 NAME Lori /DeWane/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMC @F1503@
+0 @I2828@ INDI
+1 NAME Mark /DeWane/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMC @F1503@
+0 @I2829@ INDI
+1 NAME Julie /DeWane/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMC @F1503@
+0 @I2830@ INDI
+1 NAME John /DeWane/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
+1 SOUR
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+1 FAMC @F1503@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -45340,6 +45494,8 @@
 1 WIFE @I2754@
 1 CHIL @I2761@
 1 CHIL @I2762@
+1 CHIL @I2818@
+1 CHIL @I2819@
 0 @F1483@ FAM
 1 HUSB @I2763@
 1 WIFE @I2641@
@@ -45425,4 +45581,19 @@
 0 @F1501@ FAM
 1 HUSB @I2816@
 1 WIFE @I2817@
+0 @F1502@ FAM
+1 HUSB @I2762@
+1 WIFE @I2820@
+1 CHIL @I2821@
+1 CHIL @I2822@
+1 CHIL @I2823@
+1 CHIL @I2824@
+0 @F1503@ FAM
+1 HUSB @I2775@
+1 WIFE @I2825@
+1 CHIL @I2826@
+1 CHIL @I2827@
+1 CHIL @I2828@
+1 CHIL @I2829@
+1 CHIL @I2830@
 0 TRLR
