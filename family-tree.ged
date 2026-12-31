@@ -103,6 +103,8 @@
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 16 at home in Coole in the 1926 census
 1 NOTE Born 15 May 1909; the birth is in the civil index for Granard district with the mother's surname Donnelly
 1 NOTE Aged 2 at home in Coole in the 1911 census
+1 NOTE She did not die at home: no death was registered in Ireland for an Elizabeth Gilsenan of her age anywhere up to 1970, and none at all in her own Granard or Delvin districts. So she married or emigrated
+1 NOTE Twelve Elizabeth Gilsenan marriages were registered in Ireland between 1927 and 1958, and not one of them in her own district: five at Dublin, two at Trim, two at Oldcastle, and one each at Balrothery, Carrickmacross and Limerick. Which, if any, is hers can only be settled from the register pages, which name the father
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
@@ -112,6 +114,9 @@
 1 SOUR
 2 TITL Census of Ireland 1911, Coole, Co. Westmeath, house 21 (index): Michael Gilsenan, 43, farmer; Mary, 38, wife, married 5 years, three children born, three living; John, 41, brother, labourer; Margaret 3; Elizabeth 2; Patrick, infant
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Irish civil registration index on irishgenealogy.ie, searched 31 Dec 2026: every Gilsenan marriage 1927-1958 and every Gilsenan death 1918-1970, with the age at death, across all districts
+2 NOTE https://www.irishgenealogy.ie/en/
 1 FAMC @F2@
 0 @I6@ INDI
 1 NAME Patrick /Gilsenan/
@@ -170,12 +175,17 @@
 2 PLAC Coole, Co. Westmeath
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 9 at home in Coole in the 1926 census
 1 NOTE Born 18 Jan 1917; the birth is in the civil index for Granard district with the mother's surname Donnelly
+1 NOTE She too is absent from the Irish death index: of the fifteen Ann, Anne and Annie Gilsenan deaths registered between 1918 and 1970, not one is of a woman born about 1917, and the only one in her own district is an Annie of 79 at Delvin in 1952. So she left Coole and very probably married
+1 NOTE Her brothers Patrick and Michael and her sister Margaret all died unmarried at Coole and lie in the one plot at Whitehall, so anyone living on this side of the house descends from her or from Elizabeth
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
 1 SOUR
 2 TITL Civil birth index, Granard district, children of a Gilsenan father and Donnelly mother: Margaret 8 Apr 1907, Elizabeth 15 May 1909, Patrick 26 Jan 1911, Bridget 11 Jul 1912, Michael 9 Mar 1914, Annie 18 Jan 1917 (index read; register images
 2 NOTE https://www.irishgenealogy.ie/search/?type=civil&lastname=Gilsenan&firstname=&yearStart=1906&yearEnd=1919&location=Granard&event-birth=1&mothers-surname=Donnelly&per_page=100
+1 SOUR
+2 TITL Irish civil registration index on irishgenealogy.ie, searched 31 Dec 2026: every Gilsenan marriage 1927-1958 and every Gilsenan death 1918-1970, with the age at death, across all districts
+2 NOTE https://www.irishgenealogy.ie/en/
 1 FAMC @F2@
 0 @I9@ INDI
 1 NAME John Joseph /Brady/
