@@ -1,6 +1,6 @@
 # famtree
 
-A living, record-based family tree — https://famtree.com
+A living, record-based family tree — https://shanegalligan1-bit.github.io/famtree/
 
 - `index.html` — the family tree (self-contained). Opens on the radial ancestor chart; the Classic button switches to the box tree.
 - `world/index.html` — the world layer: map of all families, cross-family relationship finder, GEDCOM overlap check.

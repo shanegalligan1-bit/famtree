@@ -7298,7 +7298,7 @@ function toGedcom(){const ids=Object.keys(P);const idx={};ids.forEach((id,i)=>id
   ids.forEach(id=>{const p=P[id];if(p.par.length){const fa=p.par.find(q=>P[q]&&P[q].g==='m')||p.par[0],mo=p.par.find(q=>q!==fa);fam(fa,mo).c.push(id)}});
   ids.forEach(id=>{(P[id].sp||[]).forEach(sp=>{if(id<sp){const a=P[id].g==='f'?sp:id,b=a===id?sp:id;fam(a,b)}})});
   const dt=s=>{if(!s)return '';const m=s.match(/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+(\d{4})/);if(m)return `${m[1]} ${m[2].toUpperCase()} ${m[3]}`;const y=yearOf(s);if(!y)return '';return (/c\.|est|about|abt/i.test(s)?'ABT ':'')+y};
-  let out=['0 HEAD','1 SOUR famtree','2 NAME famtree.com','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 DATE '+new Date().toUTCString().slice(5,16).toUpperCase()];
+  let out=['0 HEAD','1 SOUR famtree','2 NAME Our family tree','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 DATE '+new Date().toUTCString().slice(5,16).toUpperCase()];
   ids.forEach(id=>{const p=P[id];const nm=shortName(p.n).split(' ');const sur=nm.length>1?nm.pop():'';out.push(`0 ${idx[id]} INDI`,`1 NAME ${nm.join(' ')} /${sur}/`);if(p.g)out.push('1 SEX '+p.g.toUpperCase());
     if(p.b||p.pl){out.push('1 BIRT');if(dt(p.b))out.push('2 DATE '+dt(p.b));if(p.pl)out.push('2 PLAC '+p.pl.split('→')[0].trim())}
     if(p.d){out.push('1 DEAT');if(dt(p.d))out.push('2 DATE '+dt(p.d))}
