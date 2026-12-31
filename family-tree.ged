@@ -1175,6 +1175,9 @@
 1 SOUR
 2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 10 August 1796, James, son of Matt Kiernan and Mary Macormick; sponsors James Makormick and Ann N[etherton?]
 2 NOTE https://registers.nli.ie/pages/vtls000635089_008
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 12 September 1807, John, son of Patrick Dermody and Catharine McCormick; sponsors John McCormick and Bridget Smyth
+2 NOTE https://registers.nli.ie/pages/vtls000635090_030
 1 FAMS @F16@
 0 @I67@ INDI
 1 NAME Mary /McCormick/
@@ -1226,11 +1229,19 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1778
-2 PLAC Collinstown and Fore parish, Co. Westmeath
+2 PLAC Corbally, Fore, then Castlepollard parish, Co. Westmeath
 1 NOTE Married Patt Dermody on 16 September 1799, with Bryan Cormick and James Dermody present
+1 NOTE Like her sister Mary, she settled in Castlepollard parish. Her children were baptised there: Bartle on 20 March 1802 and John on 12 September 1807, both read from the pages, and the index adds Anne in January 1812 and Patrick in May 1814
+1 NOTE John McCormick was godfather to her son John in 1807, with Bridget Smyth as godmother. This is the entry that ties John to her and so to Bryan
 1 SOUR
 2 TITL Collinstown and Fore Catholic parish, marriage register 1784-1837 (National Library of Ireland, microfilm 04168/09; page read): 16 September 1799, 'Patt Dermody & Cath. Cormick, present Bryan Cormick & James Dermody'
 2 NOTE https://registers.nli.ie/pages/vtls000635115_024
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 20 March 1802, Bartle, son of Pat Dermody and Cath. Macormick; sponsors Ferrall Gaffney and Margt. Donohoe
+2 NOTE https://registers.nli.ie/pages/vtls000635089_046
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 12 September 1807, John, son of Patrick Dermody and Catharine McCormick; sponsors John McCormick and Bridget Smyth
+2 NOTE https://registers.nli.ie/pages/vtls000635090_030
 1 FAMC @F16@
 1 FAMS @F1435@
 0 @I70@ INDI
@@ -1238,11 +1249,18 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1775
-2 PLAC Collinstown and Fore parish, Co. Westmeath
+2 PLAC Castlepollard parish, Co. Westmeath
 1 NOTE Married Catherine Cormick on 16 September 1799
+1 NOTE Father of Bartle (1802), John (1807), Anne (1812) and Patrick (1814), all baptised at Castlepollard
 1 SOUR
 2 TITL Collinstown and Fore Catholic parish, marriage register 1784-1837 (National Library of Ireland, microfilm 04168/09; page read): 16 September 1799, 'Patt Dermody & Cath. Cormick, present Bryan Cormick & James Dermody'
 2 NOTE https://registers.nli.ie/pages/vtls000635115_024
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 20 March 1802, Bartle, son of Pat Dermody and Cath. Macormick; sponsors Ferrall Gaffney and Margt. Donohoe
+2 NOTE https://registers.nli.ie/pages/vtls000635089_046
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 12 September 1807, John, son of Patrick Dermody and Catharine McCormick; sponsors John McCormick and Bridget Smyth
+2 NOTE https://registers.nli.ie/pages/vtls000635090_030
 1 FAMS @F1435@
 0 @I71@ INDI
 1 NAME Madge /McCormick/
@@ -16874,6 +16892,9 @@
 1 SOUR
 2 TITL Collinstown and Fore Catholic parish, marriage register 1784-1837 (National Library of Ireland, microfilm 04168/09; page read): 23 February 1802, 'Michael Murtach & Madge Cormick, present Bryan & James Cormick'
 2 NOTE https://registers.nli.ie/pages/vtls000635115_025
+1 SOUR
+2 TITL Castlepollard Catholic parish, baptism register (National Library of Ireland; page read): 12 September 1807, John, son of Patrick Dermody and Catharine McCormick; sponsors John McCormick and Bridget Smyth
+2 NOTE https://registers.nli.ie/pages/vtls000635090_030
 1 FAMC @F16@
 1 FAMS @F761@
 0 @I1413@ INDI
