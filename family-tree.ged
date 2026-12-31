@@ -19540,17 +19540,19 @@
 1 NAME Martin /Gargan/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE From Shane, November 2026
+1 NOTE Son of Finian Gargan and Phyllis O'Rourke of Tullyarran, near Moynalty
+1 FAMC @F1459@
 1 FAMS @F808@
 0 @I1534@ INDI
 1 NAME Bernadette /Gargan/
 1 SEX F
+1 FAMC @F1462@
 1 BIRT
-2 DATE ABT 1958
+2 DATE 22 FEB 1958
 2 PLAC Rocks Road, Kingscourt, Co. Cavan; then Newcastle, Moynalty, Co. Meath
 1 DEAT
 2 DATE 10 NOV 2013
-1 NOTE Birth year worked back from her age at death (55), not from a record
+1 NOTE Born on 22 February 1958, by her Find a Grave memorial. That agrees with her age at death, 55
 1 NOTE A native of Rocks Road, Kingscourt, Co. Cavan
 1 NOTE Worked at Gypsum Industries, Kingscourt, from 1976 to 1988, then raised her family and helped run the family business
 1 NOTE Died peacefully at home at Newcastle, Moynalty, on Sunday 10 November 2013, aged 55; funeral Mass at St Mary's Church, Newcastle; buried in Moynalty Cemetery
@@ -36337,6 +36339,210 @@
 2 TITL Illinois, County Marriages: Delia Merriman, born in Ireland about 1869, daughter of Richard Merriman and Bridget McCormick, married Arthur Twitchen at Hampshire, Kane County, 12 January 1898 (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:KFLP-6WT
 1 FAMC @F1458@
+0 @I2643@ INDI
+1 NAME Finian /Gargan/
+1 SEX M
+1 BIRT
+2 DATE 1927
+1 DEAT
+2 DATE 17 OCT 2010
+1 RESI
+2 PLAC Tullyarran, Newcastle, Moynalty, Co. Meath
+1 NOTE Of Tullyarran, the townland beside Newcastle near Moynalty
+1 NOTE Died at Our Lady's Hospital, Navan, on 17 October 2010, aged 83. He was brought first to the home of his son Martin at Newcastle, then to St Mary's Church, and buried in Moynalty Cemetery
+1 NOTE His headstone, which he shares with his wife Phyllis, spells the townland Tullyarren
+1 SOUR
+2 TITL rip.ie death notice, Finian Gargan, Tullyarren, Newcastle, Moynalty, October 2010: reposing at the residence of his son Martin; burial Moynalty Cemetery
+2 NOTE https://rip.ie/death-notice/finian-gargan-meath-kells-112976
+1 SOUR
+2 TITL Headstone at Moynalty: Phyllis Gargan, Tullyarren, died 19 March 1993 aged 62, and her husband Finian, died 17 October 2010 aged 83 (Find a Grave memorial 287004789, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287004789
+1 FAMS @F1459@
+1 FAMC @F1460@
+0 @I2644@ INDI
+1 NAME Phyllis /O'Rourke/
+1 SEX F
+1 BIRT
+2 DATE ABT 1931
+1 DEAT
+2 DATE 19 MAR 1993
+1 RESI
+2 PLAC Tullyarran, Newcastle, Moynalty, Co. Meath
+1 NOTE Wife of Finian Gargan of Tullyarran
+1 NOTE Died on 19 March 1993, aged 62, and is buried in Moynalty. Her birth year is worked back from that age
+1 SOUR
+2 TITL Headstone at Moynalty: Phyllis Gargan, Tullyarren, died 19 March 1993 aged 62, and her husband Finian, died 17 October 2010 aged 83 (Find a Grave memorial 287004789, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287004789
+1 SOUR
+2 TITL Find a Grave: Phyllis O'Rourke Gargan, 1931 to 1993, buried at Moynalty (memorial 287004848)
+2 NOTE https://www.findagrave.com/memorial/287004848
+1 FAMS @F1459@
+0 @I2645@ INDI
+1 NAME Jamie /Gargan/
+1 SEX M
+1 NOTE Living — details held by the family
+1 NOTE Brother of Martin Gargan. From Shane, December 2026
+1 FAMC @F1459@
+0 @I2646@ INDI
+1 NAME James /Gargan/
+1 SEX M
+1 BIRT
+2 DATE 1871
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 DEAT
+2 DATE 27 JUN 1964
+1 NOTE Not yet proved
+1 NOTE Probably Finian's father. In the 1926 census his was the only Gargan household in the whole Newcastle district. His youngest child then was a year old, Finian was born the next year, and Finian lived in the next townland
+1 NOTE Not yet proved, because no record found so far names Finian's parents
+1 NOTE A farmer at Tullyattin. The 1926 census form says he was 55, was born at Agheragh, and had been married a little over seven years, with children Alice, Mary, Rose and Thomas
+1 NOTE In 1911 he was at home in Agheragh with his widowed mother Alice
+1 NOTE Died on 27 June 1964 and is buried in Moynalty with his wife, their son Thomas and their daughter Mollie
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 SOUR
+2 TITL Headstone at Moynalty: James Gargan, Tullyatten, died 27 June 1964, his wife Mary Ann, died 5 September 1974, their son Thomas and their daughter Mary (Mollie) (Find a Grave memorial 287066665, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287066665
+1 SOUR
+2 TITL Census of Ireland 1911, Agheragh, Trohanny, Co. Meath, house 2: Alice Gargan, 78, widow, born in Co. Cavan, eight children born and five living, with her son James, 42 (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
+1 FAMS @F1460@
+1 FAMC @F1461@
+0 @I2647@ INDI
+1 NAME Mary Ann /Carolan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1896
+1 DEAT
+2 DATE 5 SEP 1974
+1 RESI
+2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Wife of James Gargan of Tullyattin, and probably Finian's mother
+1 NOTE The 1926 census form gives her age as 30 and her birthplace as Newcastle, the next townland
+1 NOTE Died on 5 September 1974 and is buried in Moynalty with her husband
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 SOUR
+2 TITL Headstone at Moynalty: James Gargan, Tullyatten, died 27 June 1964, his wife Mary Ann, died 5 September 1974, their son Thomas and their daughter Mary (Mollie) (Find a Grave memorial 287066665, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287066665
+1 FAMS @F1460@
+0 @I2648@ INDI
+1 NAME Mary (Mollie) /Gargan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1922
+1 DEAT
+2 DATE 16 APR 2014
+1 RESI
+2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
+1 NOTE Daughter of James and Mary Ann Gargan of Tullyattin. She was 4 in the 1926 census
+1 NOTE Died on 16 April 2014, aged 92, and is buried with her parents in Moynalty
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 SOUR
+2 TITL Headstone at Moynalty: James Gargan, Tullyatten, died 27 June 1964, his wife Mary Ann, died 5 September 1974, their son Thomas and their daughter Mary (Mollie) (Find a Grave memorial 287066665, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287066665
+1 FAMC @F1460@
+0 @I2649@ INDI
+1 NAME Thomas /Gargan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1925
+1 DEAT
+2 DATE 1 SEP 2001
+1 RESI
+2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
+1 NOTE Son of James and Mary Ann Gargan of Tullyattin. He was 1 in the 1926 census
+1 NOTE Died on 1 September 2001, aged 76, and is buried with his parents in Moynalty
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 SOUR
+2 TITL Headstone at Moynalty: James Gargan, Tullyatten, died 27 June 1964, his wife Mary Ann, died 5 September 1974, their son Thomas and their daughter Mary (Mollie) (Find a Grave memorial 287066665, photograph read)
+2 NOTE https://www.findagrave.com/memorial/287066665
+1 FAMC @F1460@
+0 @I2650@ INDI
+1 NAME Thomas /Gargan/
+1 SEX M
+1 DEAT
+2 DATE BEF 1911
+1 RESI
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Named as the father when James Gargan was baptised in the parish of Moybologue and Kilmainham on 5 April 1871
+1 NOTE Five children are indexed to Thomas Gargan and Alice Lynch: Peter in 1865, Thomas in 1868, James in 1871, John in 1874 and Alice in 1879
+1 NOTE His widow Alice was living at Agheragh with their son James in 1911. Several Gargan families lived in that townland
+1 SOUR
+2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
+1 SOUR
+2 TITL Census of Ireland 1911, Agheragh, Trohanny, Co. Meath, house 2: Alice Gargan, 78, widow, born in Co. Cavan, eight children born and five living, with her son James, 42 (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 FAMS @F1461@
+0 @I2651@ INDI
+1 NAME Alice /Lynch/
+1 SEX F
+1 BIRT
+2 DATE ABT 1833
+1 DEAT
+2 DATE AFT APR 1911
+1 NOTE Not yet proved
+1 NOTE Named as the mother when James Gargan was baptised on 5 April 1871
+1 NOTE A widow of 78 at Agheragh in the 1911 census, with her son James. The return says she was born in Co. Cavan and had eight children, five of them living
+1 SOUR
+2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
+1 SOUR
+2 TITL Census of Ireland 1911, Agheragh, Trohanny, Co. Meath, house 2: Alice Gargan, 78, widow, born in Co. Cavan, eight children born and five living, with her son James, 42 (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 FAMS @F1461@
+0 @I2652@ INDI
+1 NAME Michael /Droney/
+1 SEX M
+1 RESI
+2 PLAC Rocks Road, Kingscourt, Co. Cavan
+1 NOTE Not yet proved
+1 NOTE Very probably Berna's father. In Kingscourt parish the anniversary Mass for Berna is said together with Michael, Josephine and Michael John Droney, in November bulletins from 2016 to 2023, so he had died by November 2016
+1 NOTE Not marked as proved because the bulletins list the names without saying how they were related
+1 NOTE No other Droney family has been found around Kingscourt. The surname belongs mainly to Co. Clare, so he may have moved from there
+1 SOUR
+2 TITL Kingscourt parish bulletin, 20 November 2016: anniversary Mass for Michael, Josephine and Michael John Droney and Berna Gargan. The same names are read together in November bulletins from 2020 to 2023
+2 NOTE https://kingscourtparish.ie/phooriss/2016/11/Kingscourt-Parish-Bulletin-20th-November-2016.pdf
+1 SOUR
+2 TITL rip.ie death notice, Bernadette (Berna) Gargan (née Droney), Newcastle, Moynalty, Co. Meath — died 10 Nov 2013 at her residence; funeral Mass St Mary's Church, Newcastle; burial Moynalty Cemetery
+2 NOTE https://rip.ie/death-notice/bernadette-berna-gargan-meath-moynalty-198765
+1 FAMS @F1462@
+0 @I2653@ INDI
+1 NAME Josephine /Droney/
+1 SEX F
+1 RESI
+2 PLAC Rocks Road, Kingscourt, Co. Cavan
+1 NOTE Not yet proved
+1 NOTE Very probably Berna's mother. She is remembered with Michael and Michael John Droney at Berna's anniversary Mass in Kingscourt
+1 SOUR
+2 TITL Kingscourt parish bulletin, 20 November 2016: anniversary Mass for Michael, Josephine and Michael John Droney and Berna Gargan. The same names are read together in November bulletins from 2020 to 2023
+2 NOTE https://kingscourtparish.ie/phooriss/2016/11/Kingscourt-Parish-Bulletin-20th-November-2016.pdf
+1 FAMS @F1462@
+0 @I2654@ INDI
+1 NAME Michael John /Droney/
+1 SEX M
+1 RESI
+2 PLAC Rocks Road, Kingscourt, Co. Cavan
+1 NOTE Not yet proved
+1 NOTE Remembered with Michael and Josephine Droney at Berna's anniversary Mass in Kingscourt. Probably their son. He is not among the brothers and sisters living when Berna died in 2013
+1 SOUR
+2 TITL Kingscourt parish bulletin, 20 November 2016: anniversary Mass for Michael, Josephine and Michael John Droney and Berna Gargan. The same names are read together in November bulletins from 2020 to 2023
+2 NOTE https://kingscourtparish.ie/phooriss/2016/11/Kingscourt-Parish-Bulletin-20th-November-2016.pdf
+1 SOUR
+2 TITL rip.ie death notice, Bernadette (Berna) Gargan (née Droney), Newcastle, Moynalty, Co. Meath — died 10 Nov 2013 at her residence; funeral Mass St Mary's Church, Newcastle; burial Moynalty Cemetery
+2 NOTE https://rip.ie/death-notice/bernadette-berna-gargan-meath-moynalty-198765
+1 FAMC @F1462@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -42033,4 +42239,24 @@
 1 CHIL @I2640@
 1 CHIL @I2641@
 1 CHIL @I2642@
+0 @F1459@ FAM
+1 HUSB @I2643@
+1 WIFE @I2644@
+1 CHIL @I1533@
+1 CHIL @I2645@
+0 @F1460@ FAM
+1 HUSB @I2646@
+1 WIFE @I2647@
+1 CHIL @I2648@
+1 CHIL @I2649@
+1 CHIL @I2643@
+0 @F1461@ FAM
+1 HUSB @I2650@
+1 WIFE @I2651@
+1 CHIL @I2646@
+0 @F1462@ FAM
+1 HUSB @I2652@
+1 WIFE @I2653@
+1 CHIL @I1534@
+1 CHIL @I2654@
 0 TRLR
