@@ -40796,9 +40796,10 @@
 2 DATE ABT 1895
 2 PLAC Newmarket, Co. Cork
 1 NOTE At home in 1901, written Doren and aged 6
-1 NOTE Her marriage was registered at Kanturk between July and September 1920, to a Quinlan
+1 NOTE She married Jerome Joseph Quinlan, a banker of Newmarket, in the Catholic church there on 7 September 1920. The register gives her home as O’Brien Street, Newmarket, and her father as W. K. Verling, doctor; his father, John Quinlan, a manufacturer, was already dead. Rev. Timothy O’Donoghue PP married them, and the witnesses were Thomas Murphy and Nora Verling
+1 NOTE Her father registered the marriage himself: he was the registrar for the Kanturk district, and W. K. Verling signs the foot of the page
+1 NOTE Nora Verling, the witness, was very probably another of the nineteen children. She is not otherwise on the tree
 1 NOTE Living in Sydney, Australia, in 1955, by her brother Jackie’s obituary
-1 NOTE From indexes; the original page images have not been read
 1 SOUR
 2 TITL 1901 census, Garraunawarrig Upper, Newmarket: Walter K Verling, 51, physician and surgeon, his wife Mary, 47, born in England, and Isabella 20, Morgan 16, St John 9, Doren 6, Thomas 4 and Eva K 2 (transcript read)
 2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Verling&county=Cork
@@ -40806,9 +40807,13 @@
 2 TITL Ireland, Civil Registration Indexes: marriage of Doreen Patricia Verling registered at Kanturk, July to September 1920
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYFV-4NP
 1 SOUR
+2 TITL Civil marriage register, Kanturk district, 7 Sep 1920: Jerome Joseph Quinlan and Doreen Patricia Verling (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1209998
+1 SOUR
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
 1 FAMC @F826@
+1 FAMS @F1533@
 0 @I2855@ INDI
 1 NAME Thomas /Verling/
 1 SEX M
@@ -43602,6 +43607,21 @@
 2 TITL Census of Ireland 1911, Derrycrave, Knockarrow DED, Co. Westmeath, house 3 (index): Maria Fagan, 59, head; James, 34, Bernard, 25, Bridget and Katie, her children
 2 NOTE https://api-census.nationalarchives.ie/census/query?county=Westmeath&townland=Derrycrave
 1 FAMS @F1532@
+0 @I3062@ INDI
+1 NAME Jerome Joseph /Quinlan/
+1 SEX M
+1 BIRT
+2 PLAC Newmarket, Co. Cork
+1 NOTE A banker at Newmarket, and a bachelor of full age, when he married Doreen Patricia Verling in the church there on 7 September 1920
+1 NOTE His father was John Quinlan, a manufacturer, who was already dead by the marriage
+1 NOTE He and Doreen were in Sydney by 1955, when her brother Jackie’s obituary calls her Doreen Quinlan of Sydney
+1 SOUR
+2 TITL Civil marriage register, Kanturk district, 7 Sep 1920: Jerome Joseph Quinlan and Doreen Patricia Verling (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1209998
+1 SOUR
+2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
+2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
+1 FAMS @F1533@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -49803,4 +49823,7 @@
 0 @F1532@ FAM
 1 HUSB @I3061@
 1 CHIL @I2831@
+0 @F1533@ FAM
+1 HUSB @I3062@
+1 WIFE @I2854@
 0 TRLR
