@@ -1063,6 +1063,38 @@ body.bigfan .dyk{display:none} body.bigfan .wedge path{stroke-dasharray:none!imp
 .cbx .meet{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 6px}.cbx .meet ol{list-style:none;margin:0;padding:0;font-size:.86rem}.cbx .meet li{margin:0 0 5px;font-size:.86rem}.cbx .meet li::before{content:"↓ ";color:var(--muted)}.cbx .meet b{display:block;font-size:.8rem;color:var(--muted);margin-bottom:4px}
 .cbkey{display:none;gap:16px;flex-wrap:wrap;justify-content:center;font-size:.85rem;color:var(--muted);margin:6px 0}.cbkey.on{display:flex}.cbkey i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:3px solid #2bb39a}.cbkey i.o{border:2px dotted var(--accent);border-radius:50%}
 .node.cbl>path{stroke:#2bb39a!important;stroke-width:3!important;stroke-dasharray:none!important}
+.cz{display:none}body.cous .cz{display:block;position:relative;border:1px solid var(--rule);border-radius:18px;background:radial-gradient(circle at 50% 45%,rgba(139,156,255,.10),transparent 45%),var(--paper);padding:16px 16px 22px;min-height:520px}
+body.cous .fanwrap,body.cous .rings,body.cous #ring-all,body.cous .bigctl,body.cous .taphint,body.cous .crumb,body.cous .dyk,body.cous #wm-chip,body.cous .legend{display:none!important}
+.cztop{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:6px}.cztop label{font-weight:600}.cztop select{font:inherit;max-width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--rule);border-radius:999px;padding:8px 14px}.cztop p{margin:0;flex:1 1 320px;color:var(--muted);font-size:.93rem}.cztop p b{color:var(--fg);font-weight:600}
+.czkey{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--muted);margin:0 0 14px}.czkey span{display:inline-flex;align-items:center;gap:7px}.czkey svg{width:16px;height:16px}
+.czmap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 172px minmax(0,1fr);align-items:center}.czmap>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.czmap>svg path{fill:none;stroke:var(--line);stroke-width:1.6}.czmap>svg path.c{stroke:var(--accent);stroke-width:1.6;opacity:.75}.czmap>svg path.w{stroke:#2bb39a;stroke-width:2.6}.czmap>svg path.w.soft{stroke:var(--hyp)}.czcol{flex:none;display:flex;flex-direction:column;gap:6px;align-items:stretch}.czcol .czbeam{display:none}.czcol .czglobe{justify-content:center;margin:0!important}.czcol .czpill{margin:0!important}
+.czdot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--rec-bg);border:2px solid var(--rec);margin-top:5px;position:relative;z-index:1}.czdot.hyp{background:var(--hyp-bg);border-color:var(--hyp);border-style:dashed}.czdot.liv{background:var(--liv-bg);border-color:var(--liv)}.czdot.cou{width:10px;height:10px;margin-top:6px}.czdot.may{border:2px dotted var(--accent);background:var(--paper)}
+.czside{position:relative;z-index:1;min-width:0}.czside h4{margin:0 0 6px;font-size:.84rem;font-weight:600;color:var(--muted)}.czside.l h4{text-align:right}
+.czrow{margin:7px 0}.czln{display:flex;gap:9px;align-items:flex-start}.czside.l .czln{flex-direction:row-reverse;text-align:right}
+.czlab{min-width:0;font-size:.92rem;line-height:1.32}.czlab small{display:block;color:var(--muted);font-size:.8rem}.czlab button{font:inherit;font-weight:600;color:var(--fg);background:none;border:0;padding:0;cursor:pointer;text-align:inherit}.czlab button:hover,.czlab button.sel{color:var(--accent);text-decoration:underline}.czrow.thru>.czln .czlab button{font-weight:400;color:var(--muted)}
+.czpill{flex:none;max-width:176px;font:600 .82rem/1.2 var(--body);background:color-mix(in srgb,var(--accent) 16%,var(--paper));color:var(--fg);border:1.5px solid var(--accent);border-radius:999px;padding:6px 11px;cursor:pointer;text-align:center}.czpill small{display:block;font-weight:400;font-size:.76rem;color:var(--muted)}.czpill[aria-expanded=true]{background:var(--accent);color:var(--accent-fg)}.czpill[aria-expanded=true] small{color:inherit}
+.czbeam{flex:1 1 20px;min-width:14px;border-top:3px dotted #2bb39a;margin-top:14px}.czglobe{flex:none;display:inline-flex;gap:6px;align-items:center;font:600 .8rem var(--body);background:#2bb39a;color:#06231e;border:0;border-radius:999px;padding:6px 11px;cursor:pointer}.czglobe.soft{background:var(--hyp)}.czglobe svg{width:15px;height:15px}.czbeam.soft{border-color:var(--hyp)}
+.czkids{padding:4px 0 6px}.czside:not(.l) .czkids{padding-left:26px}.czside.l .czkids{padding-right:26px}.czkids .czln{margin:7px 0}.czkids .czlab{font-size:.89rem}.czplus{font:600 .78rem var(--body);background:none;border:1px solid var(--accent);color:var(--fg);border-radius:999px;padding:3px 9px;cursor:pointer;flex:none}.czkids .may{color:var(--muted);font-style:italic}
+.czmid{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 0;text-align:center}.czme{width:128px;height:128px;border-radius:50%;border:3px solid var(--accent);background:var(--bg);color:var(--fg);font:600 1rem/1.25 var(--body);cursor:pointer;padding:8px}.czmid small{color:var(--muted);font-size:.82rem}.czmid .czkids{padding:0!important;text-align:left;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:6px 12px!important;width:100%;box-sizing:border-box}.czmid .czkids .czkids{border:0;padding:0 0 0 12px!important}
+.czlist{max-width:1000px;margin:6px auto 4px}.czlist h3{margin:14px 0 2px;font-size:1.5rem}.czlist .czcount{margin:0 0 6px;color:var(--accent);font-weight:600}.czlist .czlead{margin:0 0 16px;color:var(--muted);max-width:70ch;font-size:.95rem}
+.czcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:12px}
+.czcard{border:1px solid var(--rule);border-radius:14px;padding:12px 14px;background:var(--panel);display:flex;flex-direction:column;gap:3px}
+.czcard .czch button{font:600 1.06rem var(--display);color:var(--fg);background:none;border:0;padding:0;cursor:pointer;text-align:left}.czcard .czch button:hover{color:var(--accent);text-decoration:underline}
+.czcard .czrel{font-size:.92rem}.czcard .czpl,.czcard .czanc{font-size:.85rem;color:var(--muted)}
+.czshow{align-self:flex-start;margin-top:8px;font:600 .82rem var(--body);background:none;border:1px solid var(--accent);color:var(--fg);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:34px}
+.czpath{margin-top:10px;border-top:1px solid var(--rule);padding-top:10px}.czpcols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.czpath b{display:block;font-size:.78rem;color:var(--muted);margin-bottom:4px;font-weight:600}
+.czpath ol{list-style:none;margin:0;padding:0}.czpath li{font-size:.85rem;margin:0 0 5px}.czpath li::before{content:"\2193 ";color:var(--muted)}.czpath li:first-child::before{content:""}.czpath li button{font:inherit;font-weight:600;color:var(--fg);background:none;border:0;padding:0;cursor:pointer;text-align:left}.czpath li button:hover{color:var(--accent)}.czpath li small{display:block;color:var(--muted);font-size:.78rem}
+.czpath>p{margin:10px 0 0;font-size:.86rem;color:var(--muted)}
+.czgaps{margin:18px 0 4px;font-size:.92rem}.czgaps summary{cursor:pointer;color:var(--accent)}.czgaps .czcards{margin-top:12px}
+.czgaps ul{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:2px dotted var(--rule)}.czgaps li{margin:0 0 10px}.czgaps li button{font:600 .95rem var(--body);color:var(--fg);background:none;border:0;padding:0;cursor:pointer}.czgaps small{display:block;color:var(--muted);font-size:.85rem}
+.czmore{max-width:1180px;margin:22px auto 0;border-top:1px solid var(--rule);padding-top:12px}.czmore summary{cursor:pointer;font-size:.95rem}.czmore summary b{font-weight:600}.czmore summary span{color:var(--muted)}
+.czwt{flex:1 1 320px;margin:0;font-size:.9rem;color:var(--muted)}.czwt svg{width:16px;height:16px;vertical-align:-3px;margin-right:6px}
+.czt2{margin-top:14px}
+@media (max-width:620px){.czpcols{grid-template-columns:1fr}.czcards{grid-template-columns:1fr}}
+.cznone{max-width:520px;margin:60px auto;text-align:center;color:var(--muted)}
+body.cous .drawer.dl{right:auto;left:12px}
+@media (max-width:899px){.czpill{max-width:none}.czmap{grid-template-columns:minmax(0,1fr)}.czmid{order:-1}.czside.l h4{text-align:left}.czside{margin-top:12px}.czside.l .czln{flex-direction:row;text-align:left}.czside.l .czkids{padding-right:0;padding-left:20px}.czside:not(.l) .czkids{padding-left:20px}.czrow>.czln{flex-wrap:wrap}.czrow>.czln .czlab{flex:1 1 60%}.czrow>.czln .czpill,.czrow>.czln .czglobe{margin-left:21px}.czbeam{display:none}.czcol{flex:0 1 auto;flex-direction:row;flex-wrap:wrap;margin-left:21px}.czpill,.czplus,.czglobe{min-height:36px}.czlab button{padding:3px 0}.czmid .czkids{width:auto;min-width:240px}}
+@media (max-width:700px){body.cous .cz{padding:12px 10px 18px}.toolbar .seg button{padding:7px 8px;font-size:15px!important}}
 .wedge.gap path{fill:none;stroke:var(--rule);stroke-dasharray:3 4;stroke-width:1.2}
 .wedge.gap text{fill:var(--muted);font-style:italic}
 .wedge.gap:hover path{stroke:var(--accent);stroke-width:1.6}
@@ -1242,7 +1274,7 @@ h2{font-size:1.5rem}
     <div>
       <div class="toolbar">
         <input type="search" id="search" placeholder="Find a person…" aria-label="Find a person">
-        <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
+        <div class="seg" role="group" aria-label="Layout"><button id="lay-fan" aria-pressed="true">Ancestors</button><button id="lay-desc" aria-pressed="false">Descendants</button><button id="lay-cous" aria-pressed="false">Distant relatives</button><button id="lay-classic" aria-pressed="false">Classic</button></div>
         <span class="rings" id="rings"><button id="ring-less" aria-label="Fewer generations">−</button><span id="ring-n">5 generations</span><button id="ring-more" aria-label="More generations">+</button></span><button id="ring-all" class="btn sm" hidden>Show all</button>
         <span class="zoomctl"><button id="zin" aria-label="Zoom in">＋</button> <button id="zout" aria-label="Zoom out">－</button> <button id="zfit" title="Shrink to see everything">Overview</button><button id="zhome" title="Back to the default size">Reset</button> <span class="eyebrow" id="zlvl">100%</span></span>
         <button type="button" id="jn-open" class="btn sm">Journey back in time</button><button id="more-btn" class="btn ghost sm" aria-expanded="false" aria-controls="morebox">More ▾</button><span class="morebox" id="morebox"><button id="ll-open" class="btn ghost sm" style="margin-left:6px">Longest line</button><button id="dc-open" class="btn ghost sm">Documents</button><button id="br-open1" class="btn sm" style="margin-left:6px">Start your branch</button><button id="tell-open1" class="btn ghost sm">Tell us what you know</button></span>
@@ -1252,6 +1284,7 @@ h2{font-size:1.5rem}
       <div class="cbkey" id="cb-key"><span><i></i><b style="font-weight:600"></b></span><span>Everyone else on this chart is a cousin branch. Tap a name to see how they are related.</span><span>A brown block is not proved yet.</span></div><div class="stage">
         <div class="canvas" id="canvas"><svg id="tree" xmlns="http://www.w3.org/2000/svg"></svg></div>
         <div class="fanwrap" id="fanwrap"><svg id="fan" xmlns="http://www.w3.org/2000/svg" viewBox="-560 -560 1120 1120" role="img" aria-label="Fan chart of ancestors"></svg></div>
+        <div class="cz" id="cz"></div>
         <div class="crumb" id="crumb" hidden></div>
         <div class="taphint" id="taphint" hidden>Tap anyone to see their story</div>
         <div class="bigctl"><button id="big-out" class="btn ghost sm" aria-label="Zoom out">−</button><span id="big-lvl">100%</span><button id="big-in" class="btn ghost sm" aria-label="Zoom in">+</button><button id="big-fit" class="btn ghost sm">Whole circle</button><button id="big-mid" class="btn ghost sm">Centre</button></div>
@@ -6742,7 +6775,9 @@ const HOME=['shane','kelley'];let FAMSET=null;
 function nearestShared(root,id,A){A=A||ancestors(root);const B=ancestors(id);let best=null;
   for(const c in A)if(c in B||c===id){const d=A[c]+(c===id?0:B[c]);if(!best||d<best.d||(d===best.d&&A[c]<A[best.c]))best={c,d,up:A[c]}}
   if(!best&&id in A)best={c:id,d:A[id],up:A[id]};return best}
-function isFamily(id){if(HOME.includes(id))return true;if(!P[id])return false;
+// a living person we found in a published record, rather than one the family told us about
+function foundInRecord(id){const p=P[id];return !!(p&&p.st==='liv'&&(p.facts||[]).some(f=>/death notice|obituar|shown by name/i.test(f)))}
+function isFamily(id){if(HOME.includes(id))return true;if(!P[id])return false;if(foundInRecord(id))return false;
   if(!FAMSET){FAMSET=new Set();const kids={};for(const k in P)(P[k].par||[]).forEach(q=>(kids[q]=kids[q]||[]).push(k));
     const q=[];HOME.forEach(h=>{if(P[h]){FAMSET.add(h);q.push([h,0])}});
     while(q.length){const [x,d]=q.shift();if(d>=6)continue;[...(P[x].par||[]),...(P[x].sp||[]),...(kids[x]||[])].forEach(y=>{if(P[y]&&!FAMSET.has(y)){FAMSET.add(y);q.push([y,d+1])}})}}
@@ -7170,6 +7205,129 @@ function setLayout(m){window.descMode=m==='desc';fanMode=m==='fan'||m==='desc';d
 document.getElementById('lay-fan').addEventListener('click',()=>setLayout('fan'));document.getElementById('lay-desc').addEventListener('click',()=>setLayout('desc'));
 {const lab=document.getElementById('ring-n');function upd(){const n=Math.min(window.fanRings||6,window.fanMaxN||6,window.descMode?6:99);const a=document.getElementById('ring-all');a.hidden=!!window.descMode||(window.fanMaxN||0)<=6;a.textContent=n>6?'Back to 6':'Show all '+window.fanMaxN;lab.textContent=window.innerWidth<700?(n+(window.fanMaxN>n?' of '+window.fanMaxN:'')+' gens'):(n+' generation'+(n===1?'':'s')+(window.fanMaxN>n?' of '+window.fanMaxN:''))}function setRings(d){const cap=window.descMode?6:Math.max(6,window.fanMaxN||6),cur=Math.min(window.fanRings||6,window.fanMaxN||6,cap);window.fanRings=Math.max(1,Math.min(cap,cur+d));if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()}document.getElementById('ring-all').addEventListener('click',()=>{window.fanRings=(window.fanRings||6)>6?6:99;if(window.fanResetView)fanResetView();buildFan(fanRoot);upd()});document.getElementById('ring-less').addEventListener('click',()=>setRings(-1));document.getElementById('ring-more').addEventListener('click',()=>setRings(1));window.updRings=upd}document.getElementById('lay-classic').addEventListener('click',()=>setLayout('classic'));
 try{setLayout(fanMode?'fan':'classic')}catch(e){console.error('layout',e)}
+
+// ---------- COUSINS VIEW: one person in the middle, the ancestors they share with cousins on each side, and where a line carries on into the world tree ----------
+const G0='<svg class="wm" viewBox="-9 -9 18 18" aria-hidden="true">'+GLOBE+'</svg>';let cousMode=false,czKids={},czOpen=new Set(),czFor=null,czRelMemo={};const CZMAX=8;
+function czEl(t,c,x,p){const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;if(p)p.appendChild(e);return e}
+function czData(root){czKids={};for(const id in P)P[id].par.forEach(q=>(czKids[q]=czKids[q]||[]).push(id));
+  const A=ancestors(root),line=new Set([root,...Object.keys(A)]),seen=new Set();
+  const under=k=>{const s=new Set(),q=[[k,1]];let deep=1;while(q.length){const [x,d]=q.shift();if(s.has(x)||line.has(x))continue;s.add(x);deep=Math.max(deep,d);(czKids[x]||[]).forEach(y=>q.push([y,d+1]))}return {s,deep}};
+  const join=ps=>{const id=ps.map(q=>JOINAS[q]||q).find(q=>JOINS[q]);return id||null};
+  const node=(x,d)=>{const ps=(P[x].par||[]).filter(q=>P[q]);if(!ps.length||d>40)return null;const key=ps.slice().sort().join('+');if(seen.has(key))return null;seen.add(key);
+    const fa=ps.find(q=>P[q].g==='m')||ps[0],mo=ps.find(q=>q!==fa)||null,o={key,ps:[fa,mo].filter(Boolean),d,join:join(ps)};
+    const sib=d>CZMAX?[]:[...new Set(ps.flatMap(q=>czKids[q]||[]))].filter(k=>!line.has(k));const all=new Set();let deep=0;sib.forEach(k=>{const u=under(k);u.s.forEach(z=>all.add(z));deep=Math.max(deep,u.deep)});
+    o.sib=sib;o.all=all;o.deg=Math.min(d,deep)-1;o.rem=Math.abs(d-deep);o.fa=node(fa,d+1);o.mo=mo?node(mo,d+1):null;return o.sib.length||o.join||o.fa||o.mo||d===1?o:null};
+  return {A,line,top:node(root,1)}}
+function czOrd(n){return ['','first','second','third','fourth','fifth','sixth','seventh','eighth'][n]||n+'th'}
+function czKind(o){return o.d===1?(o.all.size>o.sib.length?'brothers, sisters and their families':'brothers and sisters'):o.deg<1?(o.d===2?'uncles and aunts':'great-uncles and aunts'):o.deg===1&&o.d===2?'first cousins and their parents':'down to '+czOrd(o.deg)+' cousins'+(o.rem?(o.rem===1?' once':o.rem===2?' twice':' '+o.rem+' times')+' removed':'')}
+function czGen(d){return d===1?'parents':d===2?'grandparents':d===3?'great-grandparents':(d-2)+'\u00d7 great-grandparents'}
+function czRel(id){const k=fanRoot+'|'+id;if(!(k in czRelMemo)){const r=blood(fanRoot,id);czRelMemo[k]=r?r.t.replace(/ (once|twice|\d+ times) removed/,', $1 removed'):''}return czRelMemo[k]}
+function czName(id,box){const b=czEl('button','node',shortName(P[id].n),box);b.type='button';b.dataset.id=id;b.onclick=()=>czSelect(id,b);return b}
+function czSelect(id,at){select(id,'tree');const d=document.getElementById('drawer'),st=d.parentElement.getBoundingClientRect(),r=(at||document.getElementById('cz')).getBoundingClientRect();const wide=window.innerWidth>700;
+  d.classList.toggle('dl',wide&&r.left+r.width/2>st.left+st.width/2+20);d.style.top=wide?Math.max(12,Math.min(12-st.top,st.height-300))+'px':'';d.style.maxHeight=wide?Math.max(320,window.innerHeight-Math.max(12,d.getBoundingClientRect().top)-12)+'px':'';d.scrollTop=0;
+  const rel=czRel(id);if(!rel||id===fanRoot||id===myPerson||myPerson===fanRoot||id.startsWith('hk_'))return;const h=d.querySelector('h3');if(h){const e=czEl('div','eyebrow',first(P[fanRoot].n)+'\u2019s '+rel);h.after(e)}}
+
+// Living relatives: the people alive today that the research has turned up, furthest-found first, with the one path that joins them
+function czNear(root,id,A){A=A||ancestors(root);const r=blood(root,id);if(!r)return null;const B=ancestors(id);let best=null;
+  for(const c in A)if(c in B||c===id){const d=A[c]+(c===id?0:B[c]);if(!best||d<best.d||(d===best.d&&A[c]<A[best.c]))best={c,d,up:A[c]}}
+  if(!best&&id in A)best={c:id,d:A[id],up:A[id]};return best?{t:r.t,anc:best.c,up:best.up}:null}
+// the picker lists the family, not the distant people the research turned up: anyone whose nearest shared ancestor with the household is no further back than a great-grandparent
+const CZHOME=['shane','kelley'];
+let czNearSet=null;
+function czHousehold(){if(czNearSet)return czNearSet;const S=new Set(),q=[];CZHOME.forEach(h=>{if(P[h]){S.add(h);q.push([h,0])}});
+  while(q.length){const [x,d]=q.shift();if(d>=6)continue;const next=[...(P[x].par||[]),...(P[x].sp||[]),...Object.keys(P).filter(k=>P[k].par.includes(x))];
+    next.forEach(y=>{if(P[y]&&!S.has(y)){S.add(y);q.push([y,d+1])}})}
+  return czNearSet=S}
+function czClose(id){if(typeof isFamily==='function')return isFamily(id);if(CZHOME.includes(id))return true;if(czHousehold().has(id))return true;const q=P[id];if(!q)return false;
+  for(const h of CZHOME){if(!P[h])continue;const A=ancestors(h);if(ancestors(id)[h]!==undefined)return true;const x=czNear(h,id,A);if(x&&x.up<=3)return true;
+    for(const sp of q.sp||[]){if(sp===h||ancestors(sp)[h]!==undefined)return true;const y=czNear(h,sp,A);if(y&&y.up<=3)return true}}
+  return false}
+function czLive(root){const out=[],A=ancestors(root),seen=new Set();
+  const near=id=>czNear(root,id,A);
+  for(const id in P){const q=P[id];if(q.st!=='liv'||id===root||seen.has(id))continue;
+    let x=near(id),via=null;
+    if(!x)for(const sp of q.sp||[]){const y=near(sp);if(y){x=y;via=sp;break}}
+    const rec=typeof foundInRecord==='function'&&(foundInRecord(id)||(via&&foundInRecord(via)));
+    if(!x||(!rec&&x.up<4))continue;seen.add(id);
+    out.push({id,via,rel:x.t,anc:x.anc,up:x.up,pl:q.pl||'',rec})}
+  return out.sort((a,b)=>(b.rec?1:0)-(a.rec?1:0)||b.up-a.up||P[a.id].n.localeCompare(P[b.id].n))}
+function czGaps(root){const A=ancestors(root),g=[];for(const k in CBSTOP){if(!P[k])continue;const B=ancestors(k);if(!Object.keys(A).some(c=>c in B||c===k))continue;const r=blood(root,k);if(!r)continue;g.push([k,CBSTOP[k],r.t])}return g}
+function czPath(root,o,host){const A=ancestors(root),B=ancestors(o.id),a=o.via||o.id;const anc=o.anc;
+  const up=chain(root,anc,A),down=chain(a,anc,ancestors(a)).reverse();
+  const w=czEl('div','czpath','',host),g=czEl('div','czpcols','',w);
+  const col=(t,ks,last)=>{const c=czEl('div','',''  ,g);czEl('b','',t,c);const ol=czEl('ol','',''  ,c);ks.forEach((k,i)=>{const li=czEl('li',i===ks.length-1&&last?'top':'',' ',ol);li.textContent='';czName(k,li);const s=czEl('small','',[yearsOf(P[k]),P[k].st==='liv'?'living':''].filter(Boolean).join(' \u00b7 '),li)})};
+  col('From '+first(P[root].n)+' back',up,true);
+  col('Down to '+shortName(P[o.id].n),down.concat(o.via?[o.id]:[]).filter((v,i,z)=>z.indexOf(v)===i).slice(1),false);
+  czEl('p','','They share '+shortName(P[anc].n)+(P[anc].sp&&P[anc].sp[0]&&A[P[anc].sp[0]]?' and '+shortName(P[P[anc].sp[0]].n):'')+', '+(o.up===1?'parent':o.up===2?'grandparent':o.up===3?'great-grandparent':(o.up-2)+'\u00d7 great-grandparent')+' of '+first(P[root].n)+'.',w);
+  return w}
+function czList(root,box){const A0=czLive(root),G=czGaps(root),name=first(P[root].n);const L=A0.filter(o=>o.rec),K=A0.filter(o=>!o.rec);
+  const s=czEl('section','czlist','',box);
+  czEl('h3','','Relatives you\u2019ve never met',s);
+  czEl('p','czcount',L.length?L.length+(L.length===1?' living person found in a record so far':' living people found in records so far'):'Nobody found in a record yet',s);
+  czEl('p','czlead',(L.length?'People alive today who are related to '+name+' and were found in a published record, usually a death notice, rather than from anyone the family already knew. Tap Show the line to see the one chain of births that joins them.':'We have traced '+name+'\u2019s branches, but nobody alive on them has turned up in a published record yet. The branches below are where to look next.')+(K.length?'':' '),s);
+  const cards=(list,host)=>{const ul=czEl('div','czcards','',host);
+    list.forEach(o=>{const c=czEl('div','czcard','',ul),h=czEl('div','czch','',c);czName(o.id,h);
+      czEl('div','czrel',(o.via?'married to '+shortName(P[o.via].n)+', ':'')+name+'\u2019s '+o.rel,c);
+      if(o.pl)czEl('div','czpl',o.pl,c);
+      czEl('div','czanc','Shared ancestor: '+shortName(P[o.anc].n),c);
+      const b=czEl('button','czshow','Show the line',c);b.type='button';let pa=null;
+      b.onclick=()=>{if(pa){pa.remove();pa=null;b.textContent='Show the line';return}pa=czPath(root,o,c);b.textContent='Hide the line'}})};
+  if(L.length)cards(L,s);
+  if(K.length){const d=czEl('details','czgaps','',s);czEl('summary','',K.length+(K.length===1?' more distant relative the family already knew of':' more distant relatives the family already knew of'),d);cards(K,d)}
+  if(G.length){const d=czEl('details','czgaps','',s);czEl('summary','',G.length+(G.length===1?' branch where more living relatives probably are':' branches where more living relatives probably are'),d);
+    const ul=czEl('ul','','',d);G.forEach(([k,t,rel])=>{const li=czEl('li','','',ul);czName(k,li);czEl('small','',name+'\u2019s '+rel+' \u00b7 '+t,li)})}
+  return s}
+
+function drawCous(root){fanRoot=root;let box=document.getElementById('cz');box.innerHTML='';const D=czData(root),T=D.top,name=first(P[root].n);const groups=[],joins=[];
+  (function w(o){if(!o)return;if(o.sib.length)groups.push(o);if(o.join)joins.push(o);w(o.fa);w(o.mo)})(T);
+  if(czFor!==root){czOpen=new Set();czFor=root;if(window.innerWidth>=900){const g=groups.filter(o=>o.d>1).sort((a,b)=>b.all.size-a.all.size)[0];if(g)czOpen.add(g.key)}}
+  const tot=new Set();groups.forEach(o=>o.all.forEach(x=>tot.add(x)));const live=[...tot].filter(x=>P[x].st==='liv').length;
+  const top=czEl('div','cztop','',box);const lb=czEl('label','','Distant relatives of ',top);lb.htmlFor='cz-who';const se=czEl('select','','',top);se.id='cz-who';
+  let ids=Object.keys(P).filter(i=>P[i].st==='liv'&&czClose(i)).sort((a,b)=>P[a].n.localeCompare(P[b].n));if(!ids.length)ids=Object.keys(P).filter(i=>P[i].st==='liv').sort((a,b)=>P[a].n.localeCompare(P[b].n));if(!ids.includes(root))ids.unshift(root);ids.forEach(i=>{const o=czEl('option','',P[i].n,se);o.value=i});se.value=root;se.onchange=()=>setFanRoot(se.value);
+  if(!T||(!tot.size&&!joins.length)){czEl('p','cznone','We have not traced any branches off '+shortName(P[root].n)+'\u2019s direct line yet, so there is nobody here to show. Pick someone else above.',box);return}
+  czList(root,box);
+  const more=czEl('details','czmore','',box);more.open=czOpen.size>0;const sum=czEl('summary','','',more);
+  czEl('b','','Explore every branch',sum);czEl('span','',' \u00b7 '+tot.size+' relatives beyond '+name+'\u2019s direct line, on '+groups.length+(groups.length===1?' branch':' branches')+(live?', '+live+' living':'')+(joins.length?'. '+(joins.length===1?'1 line reaches':joins.length+' lines reach')+' the world tree':''),sum);
+  box=czEl('div','','',more);const top2=czEl('div','cztop czt2','',box);
+  if(joins.length){const w=czEl('p','czwt','',top2);w.innerHTML=G0;w.append((joins.length===1?'One of '+name+'\u2019s lines carries on':joins.length+' of '+name+'\u2019s lines carry on')+' into WikiTree, the tree volunteers are building for everyone. WikiTree keeps living people hidden, so a globe shows where to look for more relatives, never who they are.')}
+  const allB=czEl('button','btn ghost sm','',top2);allB.type='button';const every=[];(function w(o){if(!o)return;if(o.sib.length){every.push(o.key);o.all.forEach(x=>{if((czKids[x]||[]).some(k=>!D.line.has(k)))every.push(o.key+'>'+x)})}w(o.fa);w(o.mo)})(T);
+  allB.textContent=czOpen.size?'Close all branches':'Open every branch';allB.onclick=()=>{czOpen=czOpen.size?new Set():new Set(every);drawCous(root)};
+  const key=czEl('div','czkey','',box);const G=G0;const _unused='<svg class="wm" viewBox="-9 -9 18 18" aria-hidden="true">'+GLOBE+'</svg>';
+  [['czdot','Ancestor or cousin found in a record'],['czdot hyp','Not yet proved'],['czdot liv','Living']].forEach(([c,t])=>{const s=czEl('span','','',key);czEl('i',c,'',s).style.margin='0';s.append(t)});
+  if(tot.size){const s=czEl('span','','',key);const i=czEl('i','czpill','+',s);i.style.cssText='min-height:0;padding:1px 8px;cursor:default;font-style:normal';s.append('Tap to open a cousin branch')}
+  if(joins.length){const s=czEl('span','','',key);s.innerHTML=G;s.append('Tap to see where the line carries on in the world tree')}
+  const map=czEl('div','czmap','',box),sv=document.createElementNS(NS,'svg');map.appendChild(sv);const links=[];
+  const flip=(k,o)=>{const was=czOpen.has(k);if(was)czOpen.delete(k);else{if(o&&window.innerWidth>=900&&czOpen.size<every.length){[...czOpen].forEach(x=>{if(x.split('>')[0]!==T.key&&!x.startsWith(k))czOpen.delete(x)})}czOpen.add(k);if(o&&o.all.size<=9)every.filter(x=>x.startsWith(k+'>')).forEach(x=>czOpen.add(x))}
+    const el0=box.querySelector('[data-k="'+k+'"]'),y=el0?el0.getBoundingClientRect().top:0;drawCous(root);const e2=box.querySelector('[data-k="'+k+'"]');if(e2){window.scrollBy(0,e2.getBoundingClientRect().top-y);e2.focus({preventScroll:true})}};
+  const byAge=(a,b)=>(yearOf(P[a].b)||9999)-(yearOf(P[b].b)||9999);
+  const kids=(ks,o,host,from)=>{const w=czEl('div','czkids','',host);ks.slice().sort(byAge).forEach(id=>{const q=P[id],ln=czEl('div','czln','',w),dot=czEl('i','czdot cou '+q.st,'',ln);links.push([from,dot,'c']);const lab=czEl('div','czlab','',ln);czName(id,lab);
+      czEl('small','',[q.st==='liv'?'living':yearsOf(q),czRel(id),q.st==='hyp'?'not yet proved':''].filter(Boolean).join(' \u00b7 '),lab);
+      const ch=(czKids[id]||[]).filter(k=>!D.line.has(k));const k=o.key+'>'+id,op=czOpen.has(k);const end=()=>{if(!CBSTOP[id])return;const l=czEl('div','czln','',czEl('div','czkids','',w)),d=czEl('i','czdot cou may','',l);links.push([dot,d,'c']);czEl('div','czlab may',CBSTOP[id],l)};
+      if(ch.length){const b=czEl('button','czplus',op?'\u2212':'+ '+ch.length+(ch.length===1?' child':' children'),ln);b.type='button';b.dataset.k=k;b.setAttribute('aria-expanded',op);b.setAttribute('aria-label',(op?'Hide':'Show')+' children of '+shortName(q.n));b.onclick=()=>flip(k);if(op){kids(ch,o,w,dot);end()}}else end()})};
+  const pill=(o,host)=>{const op=czOpen.has(o.key),b=czEl('button','czpill',(op?'\u2212 ':'+ ')+o.all.size+(o.all.size===1?' relative':' relatives'),host);b.type='button';b.dataset.k=o.key;b.setAttribute('aria-expanded',op);czEl('small','',czKind(o),b);b.onclick=()=>flip(o.key,o);return op};
+  const globe=(o,host)=>{const J=JOINS[o.join];czEl('i','czbeam'+(J.soft?' soft':''),'',host);const b=czEl('button','czglobe'+(J.soft?' soft':''),'',host);b.type='button';b.innerHTML=G;b.append('World tree');b.title='See where this line carries on in WikiTree, the world tree';b.onclick=()=>{czSelect(o.join,b);const d=document.getElementById('drawer'),w=d.querySelector('.wjoin');if(w)d.scrollTop=w.offsetTop-14}};
+  const wide=window.innerWidth>=900;let md=2;(function w(o){if(o){md=Math.max(md,o.d);w(o.fa);w(o.mo)}})(T);const half=(box.clientWidth-32-172)/2,step=wide?Math.max(16,Math.min(52,(half-360)/Math.max(1,md-2))):Math.min(14,Math.floor(84/Math.max(1,md-2)));
+  const toWorld=o=>{if(!o)return '';const a=[o.join?(JOINS[o.join].soft?'w soft':'w'):'',toWorld(o.fa),toWorld(o.mo)];return a.includes('w')?'w':a.includes('w soft')?'w soft':''};
+  const side=(o,host,L,from)=>{if(!o)return;const row=document.createElement('div');row.className='czrow'+(o.sib.length||o.join?'':' thru');row.style[L&&wide?'paddingRight':'paddingLeft']=((wide?26:4)+(o.d-2)*step)+'px';const ln=czEl('div','czln','',row),dot=czEl('i','czdot '+(o.ps.some(q=>P[q].st==='hyp')?'hyp':'rec'),'',ln);links.push([from,dot,toWorld(o)]);
+    const lab=czEl('div','czlab','',ln);o.ps.forEach((q,i)=>{if(i)lab.append(' & ');czName(q,lab)});czEl('small','',o.ps.length>1?czGen(o.d):czGen(o.d).replace('parents','parent'),lab);
+    side(o.fa,host,L,dot);host.appendChild(row);const both=o.sib.length&&o.join,end=both?czEl('div','czcol','',ln):ln;if(o.join&&both)globe(o,end);if(o.sib.length&&pill(o,end))kids(o.sib,o,row,dot);if(o.join&&!both)globe(o,ln);side(o.mo,host,L,dot)};
+  const mk=(o,x,cls)=>{const s=czEl('div','czside '+cls,'',map);if(o)czEl('h4','','Through '+shortName(P[x].n),s);return s};
+  const fa=T.ps[0],mo=T.ps[1],lo=T.fa,ro=T.mo;const mid=document.createElement('div');mid.className='czmid';const me=czEl('button','czme node',shortName(P[root].n),mid);me.type='button';me.dataset.id=root;me.onclick=()=>czSelect(root,me);
+  const ls=mk(lo,fa,'l');map.appendChild(mid);const rs=mk(ro,mo,'r');side(lo,ls,true,me);side(ro,rs,false,me);
+  {const l=czEl('div','czlab','',mid);czEl('small','','Parents',l);T.ps.forEach((q,i)=>{if(i)l.append(' & ');czName(q,l)});if(T.sib.length&&pill(T,mid))kids(T.sib,T,mid,null);if(T.join)globe(T,mid)}
+  czLinks=()=>{const R=map.getBoundingClientRect();sv.innerHTML='';links.forEach(([a,b,c])=>{if(!a||!b.isConnected)return;const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();let x1=x.left+x.width/2-R.left,y1=x.top+x.height/2-R.top;const x2=y.left+y.width/2-R.left,y2=y.top+y.height/2-R.top;
+      let d;if(a===me){if(wide){x1+=(x2>x1?1:-1)*x.width/2;const m=(x1+x2)/2;d=`M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`}else{x1=4;y1=x.bottom-R.top-20;d=`M${x.left-R.left+8} ${y1}C${x1} ${y1} ${x1} ${y1+30} ${x1} ${y1+60}V${y2-12}Q${x1} ${y2} ${x2} ${y2}`}}
+      else{const r=Math.min(10,Math.abs(x2-x1),Math.abs(y2-y1));d=`M${x1} ${y1}V${y2-Math.sign(y2-y1)*r}Q${x1} ${y2} ${x1+Math.sign(x2-x1)*r} ${y2}H${x2}`}
+      const e=el('path',{d,class:c});sv.appendChild(e)})};czLinks();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>czLinks())}
+let czLinks=()=>{};{let t=0,w=window.innerWidth;window.addEventListener('resize',()=>{if(!cousMode||window.innerWidth===w)return;w=window.innerWidth;clearTimeout(t);t=setTimeout(()=>drawCous(fanRoot),150)})}
+{const _b=buildFan,_s=setLayout,_g=goTo,B=document.getElementById('lay-cous');
+ buildFan=function(root){if(cousMode)drawCous(root);else _b(root)};
+ setLayout=function(m){const was=cousMode;cousMode=false;document.body.classList.toggle('cous',m==='cousins');B.setAttribute('aria-pressed',m==='cousins');const dr=document.getElementById('drawer');if(was||m==='cousins'){dr.classList.remove('open','dl');dr.style.top=dr.style.maxHeight=''}
+   if(m!=='cousins')return _s(m);leaveBig();window.descMode=false;fanMode=true;cousinChart(null);document.body.classList.add('fan');document.body.classList.remove('desc');['fan','desc','classic'].forEach(k=>document.getElementById('lay-'+k).setAttribute('aria-pressed','false'));cousMode=true;drawCous(fanRoot||myPerson||'shane')};
+ goTo=function(id,view){if(cousMode&&view!=='family'&&P[id]&&!document.getElementById('view-tree').hidden){const n=document.querySelector('#cz .node[data-id="'+id+'"]');if(n)n.scrollIntoView({block:'nearest',behavior:'smooth'});czSelect(id,n);return}return _g(id,view)};
+ B.addEventListener('click',()=>setLayout('cousins'))}
+// links such as #cousins or #cousins-kelley open this view
+function czDeep(){const m=/^#cousins(?:-([A-Za-z0-9-]+))?$/.exec(location.hash);if(!m)return false;document.body.classList.remove('landed');document.body.classList.add('entered');setTimeout(()=>{goTab('tree');const id=(m[1]||'').replace(/-/g,'_');if(P[id])fanRoot=id;setLayout('cousins')},600);return true}
 
 // ---------- DOCUMENTS ----------
 const DOCT={art:['Article','Articles and histories'],reg:['Parish register','Parish registers'],civ:['Civil record','Civil births, marriages and deaths'],stone:['Headstone','Headstones and graveyards'],obit:['Death notice','Obituaries and death notices'],cen:['Census','Census'],land:['Land record','Land and tax records'],ped:['Published pedigree','Published pedigrees'],web:['Record or web page','Other records and web pages'],fs:['Shared tree lead','FamilySearch shared trees (unproven leads)']};
@@ -8273,7 +8431,7 @@ let byHash=false;const hash=()=>{const m=/^#journey(?:-([a-z]+)(?:-from-([a-z0-9
  document.getElementById('brand').addEventListener('click',e=>{e.preventDefault();goTab('tree');window.scrollTo(0,0)});
  window.enterTree=enter;
  // deep link to one person: #p-<id>, with hyphens where the id has underscores
- function deep(){if(location.hash==="#famous"){body.classList.remove("landed");body.classList.add("entered");goTab("famous");return}const m=/^#p-([A-Za-z0-9-]+)$/.exec(location.hash);if(!m)return;const id=m[1].replace(/-/g,'_');if(!P[id])return;body.classList.remove('landed');body.classList.add('entered');setTimeout(()=>{try{goTo(id)}catch(e){}},600)}
+ function deep(){if(location.hash==="#famous"){body.classList.remove("landed");body.classList.add("entered");goTab("famous");return}if(czDeep())return;const m=/^#p-([A-Za-z0-9-]+)$/.exec(location.hash);if(!m)return;const id=m[1].replace(/-/g,'_');if(!P[id])return;body.classList.remove('landed');body.classList.add('entered');setTimeout(()=>{try{goTo(id)}catch(e){}},600)}
  deep();window.addEventListener('hashchange',deep);
  // backdrop: the family's own landscape, from Wikipedia
  wikiInfo('Fore_Abbey').then(w=>{if(!w||!w.img)return;let big=w.img.replace(/\/(\d+)px-/,'/1800px-');const bg=document.getElementById('landing-bg');const im=new Image();im.onload=()=>{bg.style.backgroundImage=`url("${big}")`};im.onerror=()=>{bg.style.backgroundImage=`url("${w.img}")`};im.src=big;
