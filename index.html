@@ -7256,10 +7256,14 @@ function czLive(root){const out=[],A=ancestors(root),seen=new Set();
   for(const id in P){const q=P[id];if(q.st!=='liv'||id===root||seen.has(id))continue;
     let x=near(id),via=null;
     if(!x)for(const sp of q.sp||[]){const y=near(sp);if(y){x=y;via=sp;break}}
-    const rec=typeof foundInRecord==='function'&&(foundInRecord(id)||(via&&foundInRecord(via)));
-    if(!x||(!rec&&x.up<4))continue;seen.add(id);
+    if(!x)continue;
+    const rec0=typeof foundInRecord==='function'&&(foundInRecord(id)||(via&&foundInRecord(via)));
+    const close=x.up<=2||CZCLOSE.test(x.t||''),rec=rec0&&!close;
+    if(!rec&&x.up<4&&!(close&&rec0))continue;seen.add(id);
     out.push({id,via,rel:x.t,anc:x.anc,up:x.up,pl:q.pl||'',rec})}
   return out.sort((a,b)=>(b.rec?1:0)-(a.rec?1:0)||b.up-a.up||P[a.id].n.localeCompare(P[b.id].n))}
+// family nobody would call a distant relative, however the research found them
+const CZCLOSE=/\b(parent|father|mother|child|son|daughter|brother|sister|sibling|aunt|uncle|niece|nephew|grand|husband|wife|the same person)\b/i;
 function czGaps(root){const A=ancestors(root),g=[];for(const k in CBSTOP){if(!P[k])continue;const B=ancestors(k);if(!Object.keys(A).some(c=>c in B||c===k))continue;const r=blood(root,k);if(!r)continue;g.push([k,CBSTOP[k],r.t])}return g}
 function czLight(ids,on){const s=new Set(ids);document.querySelectorAll('#cz .node').forEach(n=>{if(s.has(n.dataset.id)&&!n.closest('.czpath')&&!n.closest('.czcard'))n.classList.toggle('czlit',on)});
   if(!on)return;const m=document.querySelector('#cz .czmore');if(m)m.open=true;
@@ -7292,7 +7296,7 @@ function czList(root,box){const A0=czLive(root),G=czGaps(root),name=first(P[root
       const b=czEl('button','czshow','Show the line',c);b.type='button';let pa=null;
       b.onclick=()=>{if(pa){czLight(pa.czIds,false);pa.remove();pa=null;b.textContent='Show the line';return}pa=czPath(root,o,c);czLight(pa.czIds,true);b.textContent='Hide the line'}})};
   if(L.length)cards(L,s);
-  if(K.length){const d=czEl('details','czgaps','',s);czEl('summary','',K.length+(K.length===1?' more distant relative the family already knew of':' more distant relatives the family already knew of'),d);cards(K,d)}
+  if(K.length){const d=czEl('details','czgaps','',s);czEl('summary','',K.length+(K.length===1?' more relative you already know':' more relatives you already know'),d);cards(K,d)}
   if(G.length){const d=czEl('details','czgaps','',s);czEl('summary','',G.length+(G.length===1?' branch where more living relatives probably are':' branches where more living relatives probably are'),d);
     const ul=czEl('ul','','',d);G.forEach(([k,t,rel])=>{const li=czEl('li','','',ul);czName(k,li);czEl('small','',name+'\u2019s '+rel+' \u00b7 '+t,li)})}
   return s}
