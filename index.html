@@ -964,7 +964,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);marg
 .ev.hist::before{background:var(--rule)}
 .ev .yr{font-family:var(--display);font-size:1.15rem;margin-right:8px}
 .ev .who{color:var(--accent);cursor:pointer}
-.chips{display:flex;gap:6px;flex-wrap:wrap}.tlmore{margin:10px 0}.frow[hidden]{display:none!important}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.tlmore{margin:10px 0}.frow[hidden],.fgrid[hidden]{display:none!important}
 .chips button{font:inherit;font-size:.85rem;background:var(--panel);border:1px solid var(--rule);color:var(--fg);padding:4px 12px;border-radius:999px;cursor:pointer}
 .chips button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 .gb{display:grid;gap:10px;margin-top:10px;max-width:760px}
@@ -1369,7 +1369,7 @@ h2{font-size:1.5rem}
 
 <section class="view" id="view-explore" hidden>
   <h2>Places</h2>
-  <p class="sub">The townlands and towns the family came from, farmed, married in and are buried in. Each card shows the place as it looks today (from Wikipedia, where it has an article — townlands fall back to their parish) with a link to read more. Pins are on the townland, not the house; a few are approximate until someone points us to the right field.</p>
+  <p class="sub">The townlands and towns the family came from, farmed, married in and are buried in. Tap a pin or a card to read more. Pins mark the townland, not the house.</p>
   <div id="map" role="img" aria-label="Map of family places in Ireland, America and Italy"></div>
   <div class="toolbar"><button id="mapIE">Ireland</button><button id="mapUS">America</button><button id="mapIT">Italy</button><button id="mapMine" hidden></button><button id="journey" title="Fly from the first townland to today">Take the journey</button><span class="eyebrow">Map © OpenStreetMap contributors</span></div>
   <p class="sub" id="mapWho" hidden style="margin:.4rem 0 .8rem"></p>
@@ -1485,7 +1485,7 @@ h2{font-size:1.5rem}
       <div class="tellrow"><button type="button" class="btn ghost" id="tell-mic" aria-pressed="false">🎙 Speak</button><span class="why" id="tell-mic-hint"></span><span class="sp"></span><button type="button" class="btn" id="tell-go">Make sense of it</button></div>
     </div>
     <div id="tell-out" hidden>
-      <p class="eyebrow">Here's what we understood — untick anything that's wrong</p>
+      <p class="eyebrow" id="tell-got">Here's what we understood — untick anything that's wrong</p>
       <div id="tell-people" class="tellpeople"></div>
       <p class="why" id="tell-summary"></p>
       <div class="tellrow"><input id="tell-by" placeholder="Your name (so we can credit you)"><button type="button" class="btn" id="tell-add">Add to the tree & send</button></div>
@@ -7631,11 +7631,12 @@ function select(id,view){if(typeof hideTip==='function')hideTip();const p=P[id];
   if(stories.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent='Stories from the family';drawer.appendChild(h4);stories.forEach(st=>{const d=document.createElement('div');d.className='story';d.textContent=st.details;const by=document.createElement('span');by.className='by';by.textContent='— '+(st.byName||'a family member');d.appendChild(by);drawer.appendChild(d)})}
   if(p.gaps.length){const h4=document.createElement('div');h4.className='eyebrow';h4.textContent='Still missing';drawer.appendChild(h4);const ul=document.createElement('ul');p.gaps.forEach(f=>{const li=document.createElement('li');li.textContent=f;ul.appendChild(li)});drawer.appendChild(ul);}
   const acts=document.createElement('div');acts.className='acts';
-  const b=document.createElement('button');b.className='btn ghost sm';b.textContent=(p.st==='liv'?'Add a story or photo of ':'Know something about ')+first(p.n)+'?';b.addEventListener('click',()=>{if(canWrite)openContribute(id);else comment(h,'about '+p.n)});acts.appendChild(b);
+  const b=document.createElement('button');b.className='btn ghost sm';b.textContent=(p.st==='liv'?(canWrite?'Add a story or photo of ':'Add a story about '):'Know something about ')+first(p.n)+(p.st==='liv'?'':'?');b.addEventListener('click',()=>{if(canWrite)openContribute(id);else comment(h,'about '+p.n)});acts.appendChild(b);
+  if(!canWrite){const pb=document.createElement('button');pb.className='btn ghost sm';pb.textContent='Share a photo of '+first(p.n);pb.addEventListener('click',()=>openContribute(id,'doc'));acts.appendChild(pb)}
   if(p.st==='liv'){const ad=document.createElement('button');ad.className='btn ghost sm';ad.textContent='Add a detail (birthday, birthplace…)';ad.addEventListener('click',()=>openContribute(id,'correct'));acts.appendChild(ad)}
   {const lb=document.createElement('button');lb.className='btn ghost sm';lb.textContent='Longest line back';lb.addEventListener('click',()=>openLine(id));acts.appendChild(lb)}
   if(window.JOURNEY_IDS&&JOURNEY_IDS.has(id)){const jb=document.createElement('button');jb.className='btn sm';jb.textContent='Journey back in time';jb.addEventListener('click',()=>openJourney(id));acts.appendChild(jb)}
-  const r=document.createElement('button');r.className='btn ghost sm';r.textContent='How am I related?';r.addEventListener('click',()=>{goTab('related');document.getElementById('relB').value=id;if(myPerson)document.getElementById('relA').value=myPerson;relate()});acts.appendChild(r);
+  const r=document.createElement('button');r.className='btn ghost sm';r.textContent=myPerson?'How am I related?':'How is '+first(p.n)+' related to Shane?';r.addEventListener('click',()=>{goTab('related');document.getElementById('relB').value=id;document.getElementById('relA').value=myPerson||'shane';relate();setTimeout(()=>document.querySelector('.rel').scrollIntoView({block:'center'}),60)});acts.appendChild(r);
   if(p.st==='liv'){const m=document.createElement('button');m.className='btn sm';m.textContent=myPerson===id?'That\'s me ✓':'That\'s me';m.addEventListener('click',()=>{setMe(id);if(canWrite&&DBN&&myId)claim(id);select(id,view)});acts.appendChild(m)}
   if(window.canInvite&&canInvite(id)&&id!==myPerson){const iv=document.createElement('button');iv.className='btn ghost sm';iv.textContent='Send the tree to '+first(p.n);iv.addEventListener('click',()=>openInvite(id));acts.appendChild(iv)}
   drawer.appendChild(acts);
@@ -7680,6 +7681,7 @@ document.addEventListener('pointerdown',e=>{if(!sBox.hidden&&!sBox.contains(e.ta
 // Escape closes the list, then the open person; changing the layout closes the person too
 function closePerson(){worldLine(null);document.querySelectorAll('.drawer.open').forEach(d=>d.classList.remove('open'));document.querySelectorAll('.node.sel').forEach(n=>n.classList.remove('sel'))}
 document.addEventListener('keydown',e=>{if(e.key!=='Escape'||document.querySelector('.modal:not([hidden])'))return;const jn=document.getElementById('jn');if(jn&&!jn.hidden)return;if(!sBox.hidden){sBox.hidden=true;return}if(document.querySelector('.drawer.open'))closePerson()},true);
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',closePerson));document.getElementById('brand').addEventListener('click',closePerson);
 document.querySelectorAll('.seg button[id^="lay-"]').forEach(b=>b.addEventListener('click',()=>{closePerson();if(b.id==='lay-classic'){fanCrumb();const c=document.getElementById('canvas'),q=pos[fanRoot];if(q)c.scrollTo(Math.max(0,q[0]*Z.tree.z-20),Math.max(0,q[1]*Z.tree.z-c.clientHeight/2))}}));
 // the Everyone table can be narrowed by name or place
 document.getElementById('pfind').addEventListener('input',e=>{const w=e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;document.querySelectorAll('#ptable tbody tr').forEach(r=>{const t=r.textContent.toLowerCase(),ok=w.every(x=>t.includes(x));r.hidden=!ok;if(ok)n++});document.getElementById('pfind-n').textContent=w.length?n+(n===1?' person':' people'):''});
@@ -7985,11 +7987,20 @@ const gate=document.getElementById('contrib-gate'), cform=document.getElementByI
 let DBN=null, ASSETS=null, USER=null, canWrite=false;
 Object.entries(P).sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const o=document.createElement('option');o.value=id;o.textContent=p.n;cperson.appendChild(o)});
 const oNone=document.createElement('option');oNone.value='';oNone.textContent='— not about one person —';cperson.prepend(oNone);cperson.value='';
+// where relatives' photos go: the web address of the script in site-tools/photo-inbox. Empty means none is set up, and the form asks how to reach them instead.
+const PHOTO_URL='';
+async function photoData(f){if(f.type==='application/pdf'){if(f.size>6e6)throw new Error(f.name+' is over 6 MB');return new Uint8Array(await f.arrayBuffer())}
+  const u=URL.createObjectURL(f);try{const im=new Image();im.src=u;try{await im.decode()}catch(e){throw new Error(f.name+' is not a picture this browser can open')}
+    const k=Math.min(1,2400/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+    return new Uint8Array(await (await new Promise(r=>c.toBlob(r,'image/jpeg',.88))).arrayBuffer())}finally{URL.revokeObjectURL(u)}}
+function b64(u){let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)}
+async function photoSend(f,about,by,note){const r=await fetch(PHOTO_URL,{method:'POST',body:JSON.stringify({site:'famtree',about,by,note,data:b64(await photoData(f))})});const j=await r.json();if(!j.ok)throw new Error(j.why==='busy'?'the photo box is full for today, so please try tomorrow':f.name+' could not be saved');return j.name}
 function shapeForm(){const t=ctype.value;
   document.getElementById('rel-row').hidden=t!=='person'; document.getElementById('name-row').hidden=t!=='person'; document.getElementById('dates-row').hidden=!(t==='person'||t==='correct');
   document.getElementById('cperson-l').textContent=t==='person'?'Connected to':'About';
   document.getElementById('cdetails-l').textContent={person:'What you know about them',correct:'What is wrong, and what is right',doc:'What this document is',note:'Story or note'}[t];
-  document.getElementById('file-row').hidden=!ASSETS;}
+  document.getElementById('file-row').hidden=canWrite?!ASSETS:!(PHOTO_URL&&t==='doc');
+  if(!canWrite&&t==='doc'){document.getElementById('cdetails-l').textContent=PHOTO_URL?'Who is in it, where and when, if you know':'What it shows, and an email or phone number so Shane can ask you for it'}}
 ctype.addEventListener('change',shapeForm);
 async function initContrib(){
   try{USER=await window.claude?.use?.('user')}catch(e){USER=null}
@@ -8000,7 +8011,7 @@ async function initContrib(){
   canWrite=!!(DBN&&edit);
   cform.hidden=false;shapeForm();
   if(canWrite){gate.hidden=true;if(!ASSETS)document.getElementById('file-hint').textContent='Uploads are not available for your login; describe the document instead.';}
-  else{gate.textContent='Anyone can send details, with no account. Press Send and your words go straight to Shane, who adds them to the tree with you credited.';{const d=ctype.querySelector('option[value=doc]');if(d)d.remove()}document.getElementById('add-sub').textContent='Add a person we have missed, correct something that is wrong, or tell a story about someone.';document.getElementById('sug-h').hidden=document.getElementById('sug-hint').hidden=!DBN;document.getElementById('file-row').hidden=true;document.getElementById('csubmit').textContent='Send';}
+  else{gate.textContent='Anyone can send details, with no account. Press Send and your words go straight to Shane, who adds them to the tree with you credited.';{const d=ctype.querySelector('option[value=doc]');if(d)d.textContent='Share a photo or document';document.getElementById('cfiles').accept='image/*,application/pdf';document.getElementById('file-hint').textContent='Photos or a PDF, up to 10 at a time. They go to a private folder that only Shane can open.'}document.getElementById('add-sub').textContent='Add a person we have missed, correct something that is wrong, share a photo, or tell a story about someone.';document.getElementById('sug-h').hidden=document.getElementById('sug-hint').hidden=!DBN;document.getElementById('file-row').hidden=true;document.getElementById('csubmit').textContent='Send';}
   if(DBN){watchSuggestions();watchClaims();}
   initGuest();
 }
@@ -8009,6 +8020,14 @@ cform.addEventListener('submit',async e=>{e.preventDefault();const st=document.g
   const t=ctype.value, person=cperson.value, details=document.getElementById('cdetails').value.trim(), name=document.getElementById('cname').value.trim(), by=document.getElementById('cby').value.trim();
   if(t==='person'&&!name){st.textContent='Please give the person\'s name.';return}
   if(!details&&t!=='doc'){st.textContent='Please add some details.';return}
+  if(!canWrite&&t==='doc'){const inp=document.getElementById('cfiles'),fs=[...inp.files].slice(0,10),about=person?P[person].n:'',done=[];
+    if(PHOTO_URL&&!fs.length){st.textContent='Choose a photo first.';return}
+    if(!PHOTO_URL&&!details){st.textContent='Please say what it shows and how Shane can reach you.';return}
+    btn.disabled=true;
+    if(PHOTO_URL){try{for(const f of fs){st.textContent=`Sending ${done.length+1} of ${fs.length}…`;done.push(await photoSend(f,about,by,details))}}
+      catch(e){st.textContent=(done.length?`${done.length} of ${fs.length} sent, then it stopped: `:'Not sent: ')+(e instanceof TypeError?'the connection dropped. Please try again.':e.message+'.');const left=new DataTransfer();fs.slice(done.length).forEach(f=>left.items.add(f));inp.files=left.files;btn.disabled=false;if(done.length)formPost('Photo sent'+(about?' of '+about:'')+': '+done.join('; ')+(details?'\n'+details:''),by).catch(()=>{});return}}
+    await sendOut(st,(PHOTO_URL?'Photo sent':'Has a photo or document to share')+(about?' about '+about:'')+(done.length?': '+done.join('; '):'')+(details?'\n'+details:''),PHOTO_URL?(done.length===1?'The photo is':'The photos are')+' in the family folder.':'Shane will be in touch.',by);
+    inp.value='';btn.disabled=false;return}
   if(!canWrite){ // public visitor: hand the text to the page's comment composer (or the clipboard)
     const v=id=>document.getElementById(id).value.trim();
     const lines=[{person:'New person',correct:'Correction / detail',doc:'Document',note:'Story / note'}[t]+(person?' — about '+P[person].n:''),name?('Name: '+name+(t==='person'?' ('+v('crel')+' of '+(person?P[person].n:'?')+')':'')):'',v('cborn')?'Born: '+v('cborn'):'',v('cdied')?'Died: '+v('cdied'):'',v('cplace')?'Place: '+v('cplace'):'',details,by?'— '+by:''].filter(Boolean);
@@ -8973,7 +8992,7 @@ function unsentBanner(){try{if(canWrite)return;const u=unsentGet();let txt=u.map
 setTimeout(unsentBanner,12000);
 // ---------- TELL US WHAT YOU KNOW (speech / free text → structured people) ----------
 {const modal=document.getElementById('tell'),ta=document.getElementById('tell-text'),out=document.getElementById('tell-out'),st=document.getElementById('tell-status');let parsed=null;
- ['tell-open1','tell-open2'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',e=>{e.preventDefault();modal.hidden=false;out.hidden=true;st.textContent='';setTimeout(()=>ta.focus(),50)})});
+ ['tell-open1','tell-open2'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',e=>{e.preventDefault();modal.hidden=false;out.hidden=true;st.textContent='';setTimeout(()=>ta.focus(),50);getSample().then(s=>{if(s)return;parsed=null;out.hidden=false;document.getElementById('tell-got').hidden=true;document.getElementById('tell-summary').textContent='';document.getElementById('tell-go').hidden=true;document.getElementById('tell-add').textContent='Send to Shane';const by=document.getElementById('tell-by');by.placeholder='Your name';if(!by.value&&myPerson)by.value=P[myPerson].n})})});
  document.getElementById('tell-x').addEventListener('click',()=>{stopMic();modal.hidden=true});modal.addEventListener('click',e=>{if(e.target===modal){stopMic();modal.hidden=true}});
  // speech
  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const mic=document.getElementById('tell-mic'),hint=document.getElementById('tell-mic-hint');let rec=null,base='';
@@ -9008,7 +9027,7 @@ Rules: a 'parent' link means a is a parent of b. Never invent people not mention
  function render(r){const box=document.getElementById('tell-people');box.innerHTML='';(r.people||[]).forEach((q,i)=>{const ex=q.id&&P[q.id]?P[q.id]:(findByName(q.name)?P[findByName(q.name)]:null);const l=document.createElement('label');l.className=ex?'known':'';l.innerHTML=`<input type="checkbox" checked data-i="${i}"><div><b>${q.name||'?'}</b>${ex?`<span>Already on the tree as ${ex.n} — details added to them</span>`:''}<span>${[q.born?'b. '+q.born:'',q.died?'d. '+q.died:'',q.place,q.note].filter(Boolean).join(' · ')}</span></div>`;box.appendChild(l)});
   const links=(r.links||[]).map(l=>{const n=k=>{const q=(r.people||[]).find(p=>p.key===k||p.id===k);return q?q.name:(P[k]?P[k].n:k)};return n(l.a)+(l.rel==='spouse'?' married ':' → parent of ')+n(l.b)}).join('; ');
   document.getElementById('tell-summary').textContent=(r.summary||'')+(links?' ('+links+')':'')+((r.uncertain||[]).length?' Unsure: '+r.uncertain.join('; '):'');out.hidden=false}
- document.getElementById('tell-add').addEventListener('click',async()=>{const by=document.getElementById('tell-by').value.trim()||(myPerson?P[myPerson].n:'');const text=ta.value.trim();st.textContent='Adding…';
+ document.getElementById('tell-add').addEventListener('click',async()=>{const by=document.getElementById('tell-by').value.trim()||(myPerson?P[myPerson].n:'');const text=ta.value.trim();if(text.length<8){st.textContent='Say or type a little more first.';return}st.textContent='Adding…';
   let made=[];if(parsed){const keep=[...document.querySelectorAll('#tell-people input:checked')].map(i=>+i.dataset.i);const r={...parsed,people:(parsed.people||[]).filter((_,i)=>keep.includes(i))};made=applyParsed(r,by);NOTES.push({parsed:r,by,at:new Date().toISOString(),text});try{localStorage.setItem('gt-notes',JSON.stringify(NOTES))}catch(e){}
     made.forEach(id=>{if(P[id].st==='liv'){[whoami,whoami0].forEach(w=>{if(!w.querySelector(`option[value="${id}"]`)){const o=document.createElement('option');o.value=id;o.textContent=P[id].n+' (you added)';w.appendChild(o)}})}});
     buildPedigree(myPerson||'shane');if(typeof buildFan==='function')buildFan(fanRoot||myPerson||'shane');drawFamilyNodes()}
