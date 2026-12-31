@@ -5,7 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 30 DEC 2026
+1 DATE 31 DEC 2026
 0 @I1@ INDI
 1 NAME Mary /Galligan/
 1 SEX F
@@ -1213,6 +1213,12 @@
 1 SOUR
 2 TITL Civil death, Ballyjamesduff district: William Gilligan, died 6 April 1890 at Kilbride, widower, aged 82, farmer (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1890/06104/4742259.pdf
+1 SOUR
+2 TITL Cavan Petty Sessions order book, 1 October 1852, no. 997: Thomas Rahill, labourer, v. William Galligan of Cuttragh, parish Lavey, farmer (image read on FamilySearch; original at the National Archives of Ireland)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:9396-8W6B-9
+1 SOUR
+2 TITL Cavan Petty Sessions order book, 16 November 1857, no. 713: Terence Mohan of Cuttragh, labourer, v. Wm Galligan of Cuttragh, farmer (image read on FamilySearch; original at the National Archives of Ireland)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:9396-WJ98-1C
 1 FAMS @F16@
 0 @I67@ INDI
 1 NAME Rose /Rudden/
