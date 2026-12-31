@@ -796,8 +796,31 @@
 1 SOUR
 2 TITL Collinstown and Fore Catholic parish, marriage register 1784-1837 (National Library of Ireland, microfilm 04168/09; page read): 23 February 1802, 'Michael Murtach & Madge Cormick, present Bryan & James Cormick'
 2 NOTE https://registers.nli.ie/pages/vtls000635115_025
-1 FAMS @F5@
 1 FAMS @F1437@
+0 @I2625@ INDI
+1 NAME Mary /Murtagh/
+1 SEX F
+1 NOTE She and James McCormack had four children baptised at Castlepollard: Catherine in 1852, John in 1854, and Mary and James in May 1857
+1 NOTE Very probably the Mary McCormack who stood godmother, with James, to Patt McCormack's son James on 17 January 1863
+1 NOTE Shown in amber because the index gives no townland, so the link to the Stonestown family rests on the names and the godparents
+1 NOTE Three of the four baptisms have now been read on the register film. James and Mary, in May 1857, were twins. Every godparent but one was a McCormack: John, Thomas, Catherine, James and Bridget. The register gives no townlands, so the pages do not name Stonestown, but so many McCormack sponsors show a close-knit family group
+1 NOTE The godparent evidence is less firm than first thought: another James and Mary McCormack (Mary Regan) lived at Faughalstown nearby, so the 1863 sponsors may not be this couple. Her link to Stonestown is better described as possible than probable
+1 SOUR
+2 TITL FamilySearch index to the Castlepollard register, searched 29 Dec 2026: children of James McCormack and Mary Murtagh: Catherine, 18 July 1852; John, 7 May 1854; Mary, 5 May 1857; James, 15 May 1857. An earlier couple of the same names had Bernard (October 1805, Castlepollard), Anne (30 September 1807) and Christian (12 August 1809, both Collinstown)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=McCormack&q.fatherGivenName=James&q.motherSurname=Murtagh&q.birthLikePlace=Westmeath%2C%20Ireland&count=100
+1 SOUR
+2 TITL Castlepollard RC register, baptism, 17 January 1863: James McCormack, parents Patt and Margt. Fagan; sponsors James and Mary McCormack (NLI microfilm 04165/02, page 100; image read). The FamilySearch index gives the year as 1862 in error
+2 NOTE https://registers.nli.ie/pages/vtls000635093_100
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 84), read from the image: 15 May 1857, marked 'twins' in the margin: James, parents James McCormack and Mary Murtagh, sponsors John McCormack and Bridget Reynolds; and Mary McCormack, parents James and Mary Murtagh, sponsors James and Bridget McCormack. No townland is given
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/84/mode/1up
+1 SOUR
+2 TITL Castlepollard baptism register (NLI microfilm 04165/02, page 77), read from the image: 7 May 1854, John McCormack, parents James and Mary Murtagh, sponsors Thomas McCormack and Catherine McCormack. No townland is given
+2 NOTE https://registers.nli.ie/registers/vtls000635093#page/77/mode/1up
+1 SOUR
+2 TITL Census search form (old age pension), Co. Westmeath, read from the image: extract from the 1851 census made in April 1916 for Michael McCormack, then care of Miss Lizzie Higgins, 15 Lower Pembroke Street, Dublin; parents James and Mary McCormack (Regan); residence in 1851 Faughalstown townland, Faughalstown parish, barony of Fore; children noted Catherine 18, Jane 16, Mary 14, Anne 6
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV9D-WQNS
+1 FAMS @F5@
 0 @I43@ INDI
 1 NAME Catherine /McCormack/
 1 SEX F
@@ -20377,7 +20400,7 @@
 2 DATE 20 MAR 2020
 1 NOTE Born 6 March 1930 and died 20 March 2020, aged 90 — the dates printed with his obituary in the Longview Daily News, 31 March 2020
 1 NOTE The Columbian death notices, 21 March 2020: 'Howard K. Hopkins, 90, Vancouver, died March 20, 2020', in the care of All County Cremation and Burial Services
-1 NOTE The obituary opens: he 'lived to be 90 years old, which was not enough' — the rest is behind the newspaper's paywall and has not been read, so his parents and birthplace are still unknown
+1 NOTE The obituary opens: he 'lived to be 90 years old, which was not enough' — the rest is behind the newspaper's paywall and has not been read
 1 NOTE Raised his family in Vernonia, Oregon; may have grown up in Oakridge, Oregon; later lived at Sisters, Oregon, and Longview and Vancouver, Washington — family account
 1 NOTE Son of Marcus A. Hopkins and Rose Anna Tucker: a newborn in their house at Timber, Oregon, in the 1930 census (image read: 'Howard K., son'), aged 10 at Albany in 1940, and 19, a forester for a logging company, at Oakridge in 1950
 1 NOTE The match of the 2020 obituary to the family rests on the full name, the age and the Longview and Vancouver addresses Shane gave; its list of survivors would confirm it
@@ -20450,15 +20473,35 @@
 1 FAMS @F829@
 1 FAMC @F831@
 0 @I1582@ INDI
-1 NAME Rose A. /Hopkins/
+1 NAME Rose Anna /Tucker/
 1 SEX F
 1 BIRT
-2 DATE ABT 1904
+2 DATE ABT 1906
 2 PLAC Nebraska
-1 NOTE A likely match, not yet proven: wife of Marcus A. Hopkins in the 1950 census of Oakridge, Oregon, aged 46, born Nebraska
-1 NOTE Mother of Howard, 19, and Stanley E. in that household
+1 DEAT
+2 DATE 1982
+1 NOTE The 1928 marriage return, read from the image: Rose A. Ellis of Portland, Oregon, 22, divorced, second marriage, born Nebraska, a domestic; maiden name Rose Tucker; father H. A. Tucker and mother Rose Wright, both born in Iowa
+1 NOTE Born in Nebraska about 1904–1907; both her parents born in Iowa (1930 census); died 1982 according to the FamilySearch shared tree
+1 NOTE Daughter of H. A. Tucker and Rose Wright, as named on her 1928 marriage record
+1 NOTE First married an Ellis, at 17 by the 1930 census; her daughters Betty Rose and Helen L. Ellis, both born in Colorado, are in the Hopkins household in 1930 and 1940
+1 NOTE Married Marcus A. Hopkins at Vancouver, Washington, 3 November 1928, aged 22; mother of Howard (1930) and Stanley E.
+1 NOTE As a child: Rosana, 4, on her father's farm in Ford precinct, Scotts Bluff County, Nebraska, in 1910, with brothers Lester and Lloyd and baby sister Ada (census image read)
+1 NOTE Chief operator at the telephone company in Oakridge in 1950
+1 NOTE The unproved label came off in December 2026. The 1930 census shows Howard K., a few weeks old, as son in the house of Marcus and Rose Anna Hopkins at Timber, and the 1928 marriage return names Rose's parents, so each step has a record
 1 SOUR
-2 TITL 1950 US census, Oakridge, Lane County, Oregon, ED 20-127, page 17, lines 27–29 (7 April 1950): Marcus A. Hopkins, 50, born Indiana (father born Wales, mother England), railroad; Rose A., 46, born Nebraska; Howard, 19, born Oregon, forester,
+2 TITL 1910 US census, Ford precinct, Scotts Bluff County, Nebraska, ED 203, image 15 of 17, family 159: A. J. Tucker 44, Rose 37, Lester F. 11, Lloyd A. 7, Rosana 4, Ada E. (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLH9-5GZ
+1 SOUR
+2 TITL Marriage, Marcus A. Hopkins (28; parents Wm T. Hopkins and Marie Arelius) and Rose A. Tucker Ellis (22; parents H. A. Tucker and Rose Wright), Vancouver, Clark County, Washington, 3 Nov 1928 — Washington County Marriages (Cowlitz County form, filed 7 Dec 1928); image read 15 Nov 2026: groom a soldier, both his parents born South Wales; bride divorced, of Portland, parents born Iowa; married at Vancouver Barracks by a US Army chaplain
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPMN-ZNW9
+1 SOUR
+2 TITL 1930 US census, Timber, Washington County, Oregon, sheet 6A: Marcus A. Hopkins, 27, born Indiana (father Wales, mother England); Rose Anna, 23, born Nebraska; Betty Rose (6) and Helen L. Ellis (4), both born Colorado; Howard K., a few weeks old, born Oregon — image read 15 Nov 2026 (dwelling 112, family 116; rented at $15 a month); the index misreads the baby as 'Howark'
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XCSF-21N
+1 SOUR
+2 TITL 1940 US census, Albany (Ward 3), Linn County, Oregon: Marcus A. and Rose A. Hopkins with Betty R., Helen L., Howard K. (b. c.1930) and Stanley E. — sheet 6A, lines 30–35, Thurston Street, home owned; Marcus 40, born West Virginia; Rose born Nebraska; Betty 16 (Nebraska), Helen 14 (Colorado), Howard 10 and Stanley 7 (Oregon). Census image read
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:VRTS-ZDP
+1 SOUR
+2 TITL 1950 US census, Oakridge, Lane County, Oregon, ED 20-127, page 17, lines 27–29 (7 April 1950): Marcus A. Hopkins, 50, born Indiana (father born Wales, mother England), railroad; Rose A., 46, born Nebraska; Howard, 19, born Oregon, forester, logging company; Stanley E., stock boy. Census image read: Marcus a main-line hostler's helper on the railroad, Rose chief operator at the telephone company
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XVR-XLTG
 1 FAMS @F829@
 1 FAMC @F832@
@@ -35917,7 +35960,7 @@
 1 CHIL @I19@
 0 @F5@ FAM
 1 HUSB @I20@
-1 WIFE @I42@
+1 WIFE @I2625@
 1 CHIL @I21@
 1 CHIL @I43@
 1 CHIL @I44@
@@ -39216,6 +39259,9 @@
 1 HUSB @I1581@
 1 WIFE @I1582@
 1 CHIL @I1579@
+1 MARR
+2 DATE 3 NOV 1928
+2 PLAC Vancouver, Clark County, Washington
 0 @F830@ FAM
 1 HUSB @I1587@
 1 WIFE @I1588@
