@@ -19726,7 +19726,7 @@
 1 NAME Patrick /Shine/
 1 SEX M
 1 BIRT
-2 DATE ABT 1827
+2 DATE ABT 1828
 2 PLAC Inchantotane, Newmarket, Co. Cork
 1 NOTE Agricultural labourer at Inchantotane; aged 74 in 1901 and 83 in 1911; spoke Irish and English; could not read
 1 NOTE Married Margaret about 1859 — 52 years married in 1911, 12 children born, 10 living
@@ -19734,6 +19734,7 @@
 1 NOTE A Patrick Shine and a James Shine held land at Inchantotane in Griffith's Valuation (c.1852) — the same family a generation earlier
 1 NOTE We first gave him a death on 25 February 1916, but that Patrick was a retired farmer and fits a different man, Patrick Shine of Taur Beg. Patsy was a labourer, and his wife was still described as a wife, not a widow, when she died that Apri
 1 NOTE He very probably had a brother John, a dairyman, who died on 12 July 1886 aged 64. The informant was 'Patrick Shine, his mark, Brother, Inchintotane'
+1 NOTE New on 30 December 2026: Daniel Shine and Johanna Galvin are now his probable parents. They were living at Inchantotane when they baptised a daughter Johanna in June 1823. No record names his parents, so they stay in amber
 1 SOUR
 2 TITL 1901 census, Inchantotane, Clonfert East DED, Co. Cork — Shine households (house 8: Patrick 74, Margaret 64, James 29, Patrick 21; house 13: Humphrey 50, Hannah 46)
 2 NOTE https://www.census.nationalarchives.ie/pages/1901/Cork/Clonfert_East/Inchantotane/
@@ -19761,8 +19762,11 @@
 1 SOUR
 2 TITL Schools' Collection (Dúchas): 'Inchintotane Hedge School', collected by John McAuliffe, 1937-38
 2 NOTE https://www.duchas.ie/en/cbes/4921733/4901418/5180559
+1 SOUR
+2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000634910_015
 1 FAMS @F739@
-1 FAMC @F815@
+1 FAMC @F1448@
 0 @I1559@ INDI
 1 NAME Margaret /McAuliffe/
 1 SEX F
@@ -19841,6 +19845,7 @@
 1 NOTE Six children of Patrick Shine and Margaret Sullivan are in the index to the Newmarket register: Margaret (1829), James (1831), an unnamed child (1833), Patt (1840), Daniel (1845) and Humphrey (1846). Whether their Patt is Patsy of Inchantot
 1 NOTE His death is probably found: Patrick Shine, farmer, widower, died at Inchantotane on 29 March 1889 aged 90. The informant was his son Humphrey, and this couple baptised a Humphrey in November 1846
 1 NOTE He was still living in February 1878, when his son Humphrey married Johannah McCarthy of Rowel
+1 NOTE No longer shown as Patsy's father. Daniel Shine and Johanna Galvin, also of Inchantotane, fit Patsy's age far better, so this link is only possible
 1 SOUR
 2 TITL Clonfert graveyard: Margaret Shine alias Sullivan headstone (Historic Graves, CO-CLFT-0505)
 2 NOTE https://historicgraves.com/clonfert/co-clft-0505/grave
@@ -19859,6 +19864,9 @@
 1 SOUR
 2 TITL Civil marriage: Humphrey Shine of Inchintotane, farmer, and Johannah McCarthy of Rowel, 17 Feb 1878, Meelin; fathers Patrick Shine, farmer, living, and William McCarthy, farmer, deceased; witnesses William McCarthy and Roger D. Sullivan (register image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1878/11096/8061285.pdf
+1 SOUR
+2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000634910_015
 1 FAMS @F815@
 1 FAMC @F817@
 0 @I1562@ INDI
@@ -19872,12 +19880,16 @@
 1 NOTE Her headstone at Clonfert gives her death as 3 February 1859, aged 54, and her own surname as Sullivan
 1 NOTE No record names her as Patsy's mother
 1 NOTE A rival candidate turned up in the Newmarket baptism register on 27 Dec 2026: 'Patt, son of Daniel Shine and Johana Galvin', baptised 29 June 1828, sponsors Daniel and Mary Riordan. It fits Patsy's census ages (74 in 1901, 83 in 1911) and h
+1 NOTE No longer shown as Patsy's mother. Johanna Galvin is now the probable one
 1 SOUR
 2 TITL Clonfert graveyard: Margaret Shine alias Sullivan headstone (Historic Graves, CO-CLFT-0505)
 2 NOTE https://historicgraves.com/clonfert/co-clft-0505/grave
 1 SOUR
 2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, page 55: baptism of Patt, son of Daniel Shine and Johana Galvin, 29 June 1828; sponsors Daniel and Mary Riordan. Read from the register image, 27 Dec 2026
 2 NOTE https://registers.nli.ie/pages/vtls000634910_055
+1 SOUR
+2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000634910_015
 1 FAMS @F815@
 0 @I1563@ INDI
 1 NAME James /Shine/
@@ -20349,14 +20361,19 @@
 1 NAME William T. /Hopkins/
 1 SEX M
 1 BIRT
-2 DATE ABT 1870
-2 PLAC South Wales
+2 DATE ABT 1866
+2 PLAC Pontarddulais, South Wales
+1 DEAT
+2 DATE ABT 13 MAY 1948
 1 NOTE Born in South Wales (his son's 1928 marriage return, image read). The 1900 census of Pipe Creek Township, Madison County, Indiana, has him born May 1870, arrived in the United States in 1895, married three years, with Marie and their first 
 1 NOTE Born in Wales about 1868, both parents Welsh; head of the household at Elwood, Indiana, in 1910, aged 42
 1 NOTE Elwood was a tinplate town: the American Tin Plate Company opened there in 1892 on the Indiana natural-gas boom and recruited skilled tinplate workers from the South Wales valleys; a Welsh family arriving in that town in that decade is almo
 1 NOTE Edward Aurelius, from the same part of Monmouthshire, lived next door in 1910
 1 NOTE A roller in the Elwood tin plate mill in 1910; arrived in the United States in 1895 and naturalised (census image read)
 1 NOTE Named as Marcus's father on the 1928 marriage record and in his Social Security file
+1 NOTE Very probably the William Thomas Hopkins of Weirton, West Virginia, who died at Steubenville, Ohio, on 13 May 1948. The certificate says he was a retired steel mill worker, born at Pontarddulais, son of Thomas Hopkins and Gladys Harris; the informant was Archie Hopkins
+1 NOTE What ties the two together: his son Archibald was born at Elwood in 1898. Archie B. Hopkins, a tin worker born in Indiana about 1899, named his father as William T. Hopkins of Mercer, Pennsylvania, in 1922 and as William Hopkins of Weirton in 1932
+1 NOTE In 1881 a William Hopkins, 15, was a cold roller in the tinplate works at Llanedy, beside Pontarddulais, with his parents Thomas and Gwladys. He was still there in 1891 (index)
 1 SOUR
 2 TITL 1900 US census, Pipe Creek Township, Madison County, Indiana: William Hopkins, 30, born May 1870 in Wales, arrived 1895; Marie, 22, born July 1878 in Wales; Archibald, 2; Marcus, born Feb 1900 — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M9M9-NRP
@@ -20369,7 +20386,20 @@
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Marcus Arelius Hopkins: born 23 Feb 1900, Atlanta, Hamilton County, Indiana; died 15 Jan 1977; father William T. Hopkins — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KW1-Z6GB
+1 SOUR
+2 TITL Ohio death certificate: William Thomas Hopkins of Weirton, West Virginia, 13 May 1948, Steubenville; born 28 May 1866, Pontarddulais, Wales; parents Thomas Hopkins and Gladys Harris; informant Archie Hopkins (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HY-6657-8H9
+1 SOUR
+2 TITL Soldiers' home register, Dayton, 1922: Archie B. Hopkins, 23, born Indiana, tin plate worker; father William T. Hopkins, Mercer, Pennsylvania (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GP82-VLD
+1 SOUR
+2 TITL Soldiers' home register, Danville, 1932: Archie B. Hopkins, 33, born Indiana, tin worker; father Wm Hopkins, Weirton, West Virginia (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-9P8P-9Z83
+1 SOUR
+2 TITL 1881 census index, Llanedy, Carmarthenshire: Thomas Hopkins, 48, Gwladys, 41, and nine children, William 15, cold roller in tinplate works
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2W9-GSBG
 1 FAMS @F831@
+1 FAMC @F1449@
 0 @I1584@ INDI
 1 NAME Maria Emily /Aurelius/
 1 SEX F
@@ -20537,19 +20567,26 @@
 1 NAME Mittie Jane /Jones/
 1 SEX F
 1 BIRT
-2 DATE ABT 1885
+2 DATE 6 AUG 1885
 2 PLAC Antelope, then Springfield, Oregon
 1 DEAT
-2 DATE 1948
-1 NOTE Dates 1885–1948 are from the FamilySearch shared tree — unverified
+2 DATE 31 DEC 1948
+1 NOTE Born 6 August 1885 and died 31 December 1948; buried at Eugene, Oregon (Find a Grave index)
 1 NOTE Alice's mother, 'Mittie Ransdell' in the 1910 and 1920 census; her maiden name Jones is from Alice's Social Security file
 1 NOTE 1910 census, Antelope (image read): Mittie, 25, born in Oregon, married eight years, two children, both living
+1 NOTE Probably the 'Minnie', 15, with Alvis and Lizzie Jones at Antelope in the 1900 census. No record found names her parents outright
 1 SOUR
 2 TITL 1910 US census, Antelope, Wasco County, Oregon, ED 296, image 5 of 10, lines 18–22: Herb Ransdell 35, Mittie 25, Blanch 5, Alice 3, Edward Ransdell 48 (census image read)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLBM-5ZP
 1 SOUR
 2 TITL Social Security file (NUMIDENT), Alice E. Ransdell: born 12 May 1906, Antelope, Oregon; died 16 Apr 1997; parents Herbert T. Ransdell and Mittie Jones — FamilySearch index
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWR-J8YV
+1 SOUR
+2 TITL Find a Grave index: Mittie Jane Jones Ransdell, 6 Aug 1885 to 31 Dec 1948, Eugene, Oregon
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV2J-693V
+1 SOUR
+2 TITL 1900 census, Antelope, Wasco County, Oregon: Alvis P. Jones, wife Lizzie and family; next household Alexander Kelsay, 71 (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HT-DRSS-4YQ
 1 FAMS @F837@
 1 FAMC @F839@
 0 @I1591@ INDI
@@ -21540,36 +21577,59 @@
 1 NAME Alvis Pierce /Jones/
 1 SEX M
 1 BIRT
-2 DATE ABT 1856
+2 DATE 10 DEC 1855
 2 PLAC Long Tom, Lane, Oregon
 1 DEAT
-2 DATE 1927
+2 DATE 31 OCT 1927
 1 NOTE Places, from the shared tree and not yet checked: born at Long Tom, Lane, Oregon; died at Antelope, Wasco, Oregon
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1856–1927
+1 NOTE Named with Elizabeth Saltana Kelsay as parents in three Oregon birth records, one of them for a daughter Victoria Elizabeth in 1887 (index)
+1 NOTE Buried at Antelope; the grave gives 10 December 1855 to 31 October 1927 (Find a Grave index)
 1 NOTE His name was Alvis, not Alvin: aged 15 in W. S. Jones's house in Lane County, Oregon, in 1870 (index)
+1 NOTE In the 1900 census he farmed at Antelope with his wife Lizzie, married 21 years. His parents were born in Missouri (image read)
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
 1 SOUR
 2 TITL 1870 census index: W. S. Jones household, Lane County, Oregon
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MF8Y-JGX
+1 SOUR
+2 TITL 1900 census, Antelope, Wasco County, Oregon: Alvis P. Jones, wife Lizzie and family; next household Alexander Kelsay, 71 (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HT-DRSS-4YQ
+1 SOUR
+2 TITL Oregon birth record index: Victoria Elizabeth, born Antelope 17 Apr 1887, daughter of Alvis Pierce Jones and Elizabeth Saltana Kelsay
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:HR3Z-FJ3Z
+1 SOUR
+2 TITL Find a Grave index: Alvis Jones, 10 Dec 1855 to 31 Oct 1927, Antelope, Oregon
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVV1-JLSX
 1 FAMS @F839@
 1 FAMC @F875@
 0 @I1646@ INDI
-1 NAME Elizabeth Saltana /Kelsey/
+1 NAME Elizabeth Saltana /Kelsay/
 1 SEX F
 1 BIRT
-2 DATE ABT 1861
+2 DATE 19 MAY 1860
 2 PLAC Lathrop, Clinton, Missouri
 1 DEAT
-2 DATE 1941
+2 DATE 25 FEB 1941
 1 NOTE Places, from the shared tree and not yet checked: born at Lathrop, Clinton, Missouri; died at Springfield, Lane, Oregon
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
-1 NOTE Tree dates: 1861–1941
+1 NOTE Named with Alvis Pierce Jones as parents in three Oregon birth records, one of them for a daughter Victoria Elizabeth in 1887 (index)
+1 NOTE Buried at Eugene, Oregon; the grave gives 19 May 1860 to 25 February 1941 (Find a Grave index)
+1 NOTE Daughter of Alexander Kelsay: 'Sultana E.', 8, is in his house in Clay County, Missouri, in 1870, and he was her next-door neighbour at Antelope in 1900
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
+1 SOUR
+2 TITL 1900 census, Antelope, Wasco County, Oregon: Alvis P. Jones, wife Lizzie and family; next household Alexander Kelsay, 71 (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HT-DRSS-4YQ
+1 SOUR
+2 TITL Oregon birth record index: Victoria Elizabeth, born Antelope 17 Apr 1887, daughter of Alvis Pierce Jones and Elizabeth Saltana Kelsay
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:HR3Z-FJ3Z
+1 SOUR
+2 TITL 1870 census index, Clay County, Missouri: Alexander Kelsey household, with Louisa E., 41, and Sultana E., 8
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4DT-P49
+1 SOUR
+2 TITL Find a Grave index: Sultana Elizabeth Jones, 19 May 1860 to 25 Feb 1941, Eugene, Oregon
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q29B-CYH5
 1 FAMS @F839@
 1 FAMC @F876@
 0 @I1647@ INDI
@@ -21762,11 +21822,18 @@
 1 DEAT
 2 DATE 1900
 1 NOTE Places, from the shared tree and not yet checked: born at Wayne, Kentucky; died at Wasco, Oregon
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
+1 NOTE Father of Elizabeth Saltana, who is 8 in his house in Clay County, Missouri, in 1870 (index)
 1 NOTE Tree dates: 1829–1900
+1 NOTE A widower of 71, born in Kentucky, farming next door to Alvis and Lizzie Jones at Antelope in 1900 (image read). He was already a widower there in 1880
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
+1 SOUR
+2 TITL 1870 census index, Clay County, Missouri: Alexander Kelsey household, with Louisa E., 41, and Sultana E., 8
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4DT-P49
+1 SOUR
+2 TITL 1900 census, Antelope, Wasco County, Oregon: Alvis P. Jones, wife Lizzie and family; next household Alexander Kelsay, 71 (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HT-DRSS-4YQ
 1 FAMS @F876@
 1 FAMC @F885@
 0 @I1658@ INDI
@@ -35308,6 +35375,102 @@
 2 TITL Civil marriage: Benjamin O'Doherty of Meenishal, farmer, 34, and Julia O'Keeffe of Gooseberryhill, 31, 26 Jun 1928, Newmarket; fathers Patrick O'Doherty and Jeremiah O'Keeffe, farmers (register image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1928/09088/5287727.pdf
 1 FAMS @F1447@
+0 @I2602@ INDI
+1 NAME Daniel /Shine/
+1 SEX M
+1 BIRT
+2 PLAC Inchantotane, Newmarket, Co. Cork
+1 NOTE Probably Patsy Shine's father. He and Johanna Galvin baptised a son Patt at Newmarket on 29 June 1828, which fits the ages Patsy gave in 1901 and 1911
+1 NOTE He was of Inchantotane, Patsy's own townland, when a daughter Johanna was baptised in June 1823
+1 NOTE No record names Patsy's parents, and the 1828 entry gives no townland, so this is probable and not proved
+1 NOTE A Daniel Shine from Newmarket, a labourer of 84, died in Kanturk Workhouse on 11 October 1884. He is only possibly this man
+1 SOUR
+2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000634910_015
+1 FAMS @F1448@
+0 @I2603@ INDI
+1 NAME Johanna /Galvin/
+1 SEX F
+1 BIRT
+2 PLAC Inchantotane, Newmarket, Co. Cork
+1 NOTE Probably Patsy Shine's mother. The Newmarket register names her with Daniel Shine at the baptisms of Johanna in June 1823 and Patt on 29 June 1828
+1 NOTE No record names her as Patsy's mother
+1 SOUR
+2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000634910_015
+1 FAMS @F1448@
+0 @I2604@ INDI
+1 NAME Thomas /Hopkins/
+1 SEX M
+1 BIRT
+2 DATE ABT 1831
+2 PLAC Betws and Llandybie, Carmarthenshire, Wales
+1 DEAT
+2 DATE 1909
+1 NOTE Named as father on William Thomas Hopkins's death certificate of 1948
+1 NOTE At Llandybie in 1861, 1871 and 1901, and at Llanedy, beside Pontarddulais, in 1881, aged 48, born at Betws (index)
+1 NOTE Married Gwladys Harries on 17 March 1859
+1 NOTE Brought up by Anthony and Anne Howells of Llandybie: he is with them at 11 in 1841 and at 20 in 1851, and named a son Anthony Howell (index)
+1 NOTE The FamilySearch shared tree gives his parents as William Hopkins and Sarah Morgans, but their son Thomas was at home with them in 1851, so that looks wrong
+1 SOUR
+2 TITL Ohio death certificate: William Thomas Hopkins of Weirton, West Virginia, 13 May 1948, Steubenville; born 28 May 1866, Pontarddulais, Wales; parents Thomas Hopkins and Gladys Harris; informant Archie Hopkins (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HY-6657-8H9
+1 SOUR
+2 TITL 1881 census index, Llanedy, Carmarthenshire: Thomas Hopkins, 48, Gwladys, 41, and nine children, William 15, cold roller in tinplate works
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2W9-GSBG
+1 SOUR
+2 TITL Carmarthenshire parish register index: marriage of Thomas Hopkins, 29, and Gladis Harries, 19, 17 Mar 1859
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KCLL-KSR
+1 SOUR
+2 TITL 1851 census index, Llandybie: Thomas Hopkins, 20, 'nursling' in the house of Anthony and Anne Howells
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-VJY
+1 FAMS @F1449@
+0 @I2605@ INDI
+1 NAME Gwladys /Harries/
+1 SEX F
+1 BIRT
+2 DATE ABT 1841
+2 PLAC Betws and Llandybie, Carmarthenshire, Wales
+1 NOTE Named as Gladys Harris, mother, on William Thomas Hopkins's death certificate of 1948
+1 NOTE Born at Betws. Aged 10 there in 1851 with her parents John and Hannah Harries (index)
+1 NOTE Married Thomas Hopkins on 17 March 1859, and had at least nine children
+1 NOTE Still living at Llandybie in 1911, aged 70 (index)
+1 SOUR
+2 TITL Ohio death certificate: William Thomas Hopkins of Weirton, West Virginia, 13 May 1948, Steubenville; born 28 May 1866, Pontarddulais, Wales; parents Thomas Hopkins and Gladys Harris; informant Archie Hopkins (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HY-6657-8H9
+1 SOUR
+2 TITL 1881 census index, Llanedy, Carmarthenshire: Thomas Hopkins, 48, Gwladys, 41, and nine children, William 15, cold roller in tinplate works
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2W9-GSBG
+1 SOUR
+2 TITL Carmarthenshire parish register index: marriage of Thomas Hopkins, 29, and Gladis Harries, 19, 17 Mar 1859
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KCLL-KSR
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 FAMC @F1450@
+1 FAMS @F1449@
+0 @I2606@ INDI
+1 NAME John /Harries/
+1 SEX M
+1 BIRT
+2 DATE ABT 1814
+2 PLAC Llandeilo
+1 NOTE A farmer at Betws in 1851, aged 37, born at Llandeilo, with his wife Hannah and their daughter Gwladys, 10 (index)
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 FAMS @F1450@
+0 @I2607@ INDI
+1 NAME Hannah //
+1 SEX F
+1 BIRT
+2 DATE ABT 1815
+2 PLAC Betws, Carmarthenshire, Wales
+1 NOTE Wife of John Harries of Betws, born about 1815 (index)
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 FAMS @F1450@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -38570,7 +38733,6 @@
 0 @F815@ FAM
 1 HUSB @I1561@
 1 WIFE @I1562@
-1 CHIL @I1558@
 1 CHIL @I2600@
 0 @F816@ FAM
 1 HUSB @I1381@
@@ -40926,4 +41088,18 @@
 1 WIFE @I1309@
 1 MARR
 2 DATE 26 JUN 1928
+0 @F1448@ FAM
+1 HUSB @I2602@
+1 WIFE @I2603@
+1 CHIL @I1558@
+0 @F1449@ FAM
+1 HUSB @I2604@
+1 WIFE @I2605@
+1 CHIL @I1583@
+1 MARR
+2 DATE 17 MAR 1859
+0 @F1450@ FAM
+1 HUSB @I2606@
+1 WIFE @I2607@
+1 CHIL @I2605@
 0 TRLR
