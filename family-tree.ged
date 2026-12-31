@@ -40498,6 +40498,7 @@
 1 NOTE Born in California in 1919 or 1920, by the two censuses
 1 NOTE Living at Klamath Falls in 1955, by his uncle Jackie’s obituary
 1 NOTE Buried at Sunset Park Cemetery, Lakeview, in the family block
+1 NOTE No wife or child has been found for him in the records searched
 1 NOTE He has the same name as his uncle George Edward, born at Newmarket in 1882, who went to South America
 1 SOUR
 2 TITL Find a Grave memorial 38301561, George Edward Verling (27 Jun 1919 - 15 May 1991), Sunset Park Cemetery, Lakeview. The memorial makes him a son of Walter "Jackie" Verling, but the 1940 and 1950 censuses and both obituaries make him a son of
@@ -40522,11 +40523,13 @@
 2 DATE 1 OCT 1983
 1 NOTE Married Jane Elizabeth Hynes in Lake County on 27 December 1950
 1 NOTE Living at Ephrata, Washington, in 1955, by his uncle Jackie’s obituary
-1 NOTE Their headstone reads "Loving mother and father", so they had children
+1 NOTE Their headstone reads "Loving mother and father". His mother-in-law’s notice of 2005 names six of their children: George, Bill, Mary Sharp, Frances Fritz, Laura Nicholes and one more whose name the index runs together with a son-in-law’s
 1 NOTE Died at Lakeview, aged 62
 1 SOUR
 2 TITL Find a Grave memorial 38301547, Francis Patrick Verling (9 Mar 1921 - 1 Oct 1983), Sunset Park Cemetery, Lakeview, with the Oregon marriage index (Francis Verling and Jane Hynes, Lake County, 27 December 1950) and the Oregon death index
 2 NOTE https://www.findagrave.com/memorial/38301547/francis-patrick-verling
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 SOUR
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
@@ -40543,9 +40546,12 @@
 1 NOTE Married Francis Patrick Verling in Lake County on 27 December 1950
 1 NOTE Daughter of William Edward Hynes (1889-1949)
 1 NOTE Her last home was at Klamath Falls; buried beside her husband at Lakeview
+1 NOTE Her 2005 death notice in the Herald and News names her surviving children
 1 SOUR
 2 TITL Find a Grave memorial 59189604, Jane Elizabeth Hynes Verling (5 Nov 1926 - 19 Nov 2005), Sunset Park Cemetery, Lakeview, with the Social Security death index giving her last home at Klamath Falls
 2 NOTE https://www.findagrave.com/memorial/59189604/jane-elizabeth-verling
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 SOUR
 2 TITL Find a Grave memorial 38301547, Francis Patrick Verling (9 Mar 1921 - 1 Oct 1983), Sunset Park Cemetery, Lakeview, with the Oregon marriage index (Francis Verling and Jane Hynes, Lake County, 27 December 1950) and the Oregon death index
 2 NOTE https://www.findagrave.com/memorial/38301547/francis-patrick-verling
@@ -40577,6 +40583,7 @@
 1 NOTE Born and died at Lakeview, where he lived all his life, aged 91
 1 NOTE At home with his mother and stepfather in 1940, aged 16
 1 NOTE Buried at Sunset Park Cemetery, Lakeview
+1 NOTE No wife or child has been found for him in the records searched
 1 SOUR
 2 TITL Find a Grave memorial 146510683, Morgan Joseph Verling (15 Nov 1923 - 10 May 2015), Sunset Park Cemetery, Lakeview
 2 NOTE https://www.findagrave.com/memorial/146510683/morgan-joseph-verling
@@ -40772,6 +40779,56 @@
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
 1 FAMC @F826@
+0 @I2880@ INDI
+1 NAME George /Verling/
+1 SEX M
+1 BIRT
+2 PLAC Klamath Falls, Oregon
+1 NOTE Living — details held by the family
+1 NOTE Named as a son in his mother’s 2005 death notice, with his wife Teresa
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
+1 FAMC @F1510@
+0 @I2881@ INDI
+1 NAME Bill /Verling/
+1 SEX M
+1 BIRT
+2 PLAC Klamath Falls, Oregon
+1 NOTE Living — details held by the family
+1 NOTE Named as a son in his mother’s 2005 death notice
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
+1 FAMC @F1510@
+0 @I2882@ INDI
+1 NAME Mary /Sharp/
+1 SEX F
+1 BIRT
+2 PLAC Klamath Falls, Oregon
+1 NOTE Living — details held by the family
+1 NOTE Named as a daughter in her mother’s 2005 death notice
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
+1 FAMC @F1510@
+0 @I2883@ INDI
+1 NAME Frances /Fritz/
+1 SEX F
+1 BIRT
+2 PLAC Klamath Falls, Oregon
+1 NOTE Living — details held by the family
+1 NOTE Named as a daughter in her mother’s 2005 death notice
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
+1 FAMC @F1510@
+0 @I2884@ INDI
+1 NAME Laura /Nicholes/
+1 SEX F
+1 BIRT
+2 PLAC Klamath Falls, Oregon
+1 NOTE Living — details held by the family
+1 NOTE Named as a daughter in her mother’s 2005 death notice, with her husband Steve
+1 SOUR
+2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
+1 FAMC @F1510@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -46812,6 +46869,11 @@
 0 @F1510@ FAM
 1 HUSB @I2861@
 1 WIFE @I2862@
+1 CHIL @I2880@
+1 CHIL @I2881@
+1 CHIL @I2882@
+1 CHIL @I2883@
+1 CHIL @I2884@
 0 @F1511@ FAM
 1 HUSB @I2871@
 1 WIFE @I1576@
