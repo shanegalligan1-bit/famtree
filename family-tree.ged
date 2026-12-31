@@ -40748,8 +40748,8 @@
 1 NOTE He was dead by 1955, when only John and Morgan survived of the brothers
 1 NOTE An Arthur Verling died in the Kanturk district between April and June 1954, with his birth given as about June 1884. Kanturk is the family’s own district and the year falls between William in 1874 and Algernon in 1889, so this is very probably him, and it fits his being dead by 1955
 1 NOTE His birth was registered at Kanturk between January and March 1885, which agrees with the age at his death and is the only Arthur Verling birth registered in Ireland in those years. That is the entry that had been missing
-1 NOTE Arthur Butler Verling, who married at Kanturk between January and March 1937, is very probably this same man at 52, not a son: Butler is the line the family claimed, and no second Arthur Verling was born in Ireland up to 1913. The register page of that marriage would settle it, since it names the father
-1 NOTE From indexes; the original page images have not been read
+1 NOTE He married Catherine Sheahan, a shopkeeper of Newmarket, in the Catholic church there on 7 February 1937, when he was 52. The register entry gives him as a bachelor and a farmer of Newmarket, and names his father as Walter Kavanagh Verling, medical doctor — which proves that the Arthur Butler Verling of that marriage is this same Arthur, Dr Walter’s son, and not a son of his. Her father was John Sheahan, a farmer; the witnesses were Benjamin O’Flaherty and Kathleen Murphy, and Rev. Charles Daly married them
+1 NOTE Butler was his second name on that record, which is the family’s own use of the Butler name in his generation
 1 SOUR
 2 TITL Find a Grave memorial 38301531, Francis Kavanaugh Verling (1881–1929), Sunset Park Cemetery, Lakeview — with his 1929 Lake County Examiner obituary
 2 NOTE https://www.findagrave.com/memorial/38301531/francis_kavanaugh-verling
@@ -40759,7 +40759,14 @@
 1 SOUR
 2 TITL Ireland, Civil Registration Indexes, 1845-1958: Arthur Verling, death registered April to June 1954 at Kanturk, Co. Cork, birth given as June 1884; Algernon Verling, death registered October to December 1952 at Dublin South, birth given as 
 2 NOTE https://www.familysearch.org/search/record/results?q.surname=Verling&f.recordCountry=Ireland&q.anyDate.from=1926&q.anyDate.to=1958
+1 SOUR
+2 TITL Civil marriage register, Kanturk district, 7 Feb 1937: Arthur Butler Verling and Catherine Sheahan (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1417478
+1 SOUR
+2 TITL Civil death register, Kanturk district, 21 May 1970: Kate Verling of Scarteen Street, Newmarket (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cide-438720
 1 FAMC @F826@
+1 FAMS @F1525@
 0 @I2858@ INDI
 1 NAME Eva K /Verling/
 1 SEX F
@@ -43187,6 +43194,24 @@
 2 TITL Marriage index, Meelin, Co. Cork, 6 April 1869: Michael Bennett, son of John, and Bridget Connell, daughter of Christopher
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QP78-MFFF
 1 FAMC @F813@
+0 @I3045@ INDI
+1 NAME Catherine /Sheahan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1892
+2 PLAC Newmarket, Co. Cork
+1 DEAT
+2 DATE 21 MAY 1970
+1 NOTE A shopkeeper at Newmarket, and a spinster, when she married Arthur Verling in the church there on 7 February 1937. Her father was John Sheahan, a farmer
+1 NOTE She died a widow at St Patrick’s Hospital, Kanturk, on 21 May 1970, aged 78, her home given as Scarteen Street, Newmarket, and her occupation as old age pensioner. The informant was the hospital’s occupier, not a relative, so the entry names no family
+1 NOTE Her age at death puts her birth about 1892, so she was about 45 when she married
+1 SOUR
+2 TITL Civil marriage register, Kanturk district, 7 Feb 1937: Arthur Butler Verling and Catherine Sheahan (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1417478
+1 SOUR
+2 TITL Civil death register, Kanturk district, 21 May 1970: Kate Verling of Scarteen Street, Newmarket (register page read)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cide-438720
+1 FAMS @F1525@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -49345,4 +49370,7 @@
 1 MARR
 2 DATE 30 DEC 1847
 1 CHIL @I3023@
+0 @F1525@ FAM
+1 HUSB @I2857@
+1 WIFE @I3045@
 0 TRLR
