@@ -1082,7 +1082,13 @@ body.cous .fanwrap,body.cous .rings,body.cous #ring-all,body.cous .bigctl,body.c
 .czcard .czch button{font:600 1.06rem var(--display);color:var(--fg);background:none;border:0;padding:0;cursor:pointer;text-align:left}.czcard .czch button:hover{color:var(--accent);text-decoration:underline}
 .czcard .czrel{font-size:.92rem}.czcard .czpl,.czcard .czanc{font-size:.85rem;color:var(--muted)}
 .czshow{align-self:flex-start;margin-top:8px;font:600 .82rem var(--body);background:none;border:1px solid var(--accent);color:var(--fg);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:34px}
-.czpath{margin-top:10px;border-top:1px solid var(--rule);padding-top:10px}.czpcols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.czpath b{display:block;font-size:.78rem;color:var(--muted);margin-bottom:4px;font-weight:600}
+.czpath{margin-top:10px;border-top:1px solid var(--rule);padding-top:10px}
+.czvtop{text-align:center;margin:4px 0 0}.czvanc{display:inline-flex;align-items:baseline;gap:8px;padding:5px 13px;border:1px solid #6ee7a8;border-radius:999px}
+.czvanc .node{font-weight:600}.czvtop em{display:block;font-style:normal;color:var(--muted);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;margin-top:5px}
+.czvjoin{display:block;width:100%;height:24px}.czvjoin path{fill:none;stroke:#6ee7a8;stroke-opacity:.6;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.czvcol ol{margin-top:4px}.czvcol li{margin:0 0 7px}
+.czlit{outline:2px solid #6ee7a8;outline-offset:2px;border-radius:8px}
+@media(max-width:620px){.czvjoin{display:none}.czvtop{margin-bottom:8px}}.czpcols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.czpath b{display:block;font-size:.78rem;color:var(--muted);margin-bottom:4px;font-weight:600}
 .czpath ol{list-style:none;margin:0;padding:0}.czpath li{font-size:.85rem;margin:0 0 5px}.czpath li::before{content:"\2193 ";color:var(--muted)}.czpath li:first-child::before{content:""}.czpath li button{font:inherit;font-weight:600;color:var(--fg);background:none;border:0;padding:0;cursor:pointer;text-align:left}.czpath li button:hover{color:var(--accent)}.czpath li small{display:block;color:var(--muted);font-size:.78rem}
 .czpath>p{margin:10px 0 0;font-size:.86rem;color:var(--muted)}
 .czgaps{margin:18px 0 4px;font-size:.92rem}.czgaps summary{cursor:pointer;color:var(--accent)}.czgaps .czcards{margin-top:12px}
@@ -7252,12 +7258,22 @@ function czLive(root){const out=[],A=ancestors(root),seen=new Set();
     out.push({id,via,rel:x.t,anc:x.anc,up:x.up,pl:q.pl||'',rec})}
   return out.sort((a,b)=>(b.rec?1:0)-(a.rec?1:0)||b.up-a.up||P[a.id].n.localeCompare(P[b.id].n))}
 function czGaps(root){const A=ancestors(root),g=[];for(const k in CBSTOP){if(!P[k])continue;const B=ancestors(k);if(!Object.keys(A).some(c=>c in B||c===k))continue;const r=blood(root,k);if(!r)continue;g.push([k,CBSTOP[k],r.t])}return g}
-function czPath(root,o,host){const A=ancestors(root),B=ancestors(o.id),a=o.via||o.id;const anc=o.anc;
-  const up=chain(root,anc,A),down=chain(a,anc,ancestors(a)).reverse();
-  const w=czEl('div','czpath','',host),g=czEl('div','czpcols','',w);
-  const col=(t,ks,last)=>{const c=czEl('div','',''  ,g);czEl('b','',t,c);const ol=czEl('ol','',''  ,c);ks.forEach((k,i)=>{const li=czEl('li',i===ks.length-1&&last?'top':'',' ',ol);li.textContent='';czName(k,li);const s=czEl('small','',[yearsOf(P[k]),P[k].st==='liv'?'living':''].filter(Boolean).join(' \u00b7 '),li)})};
-  col('From '+first(P[root].n)+' back',up,true);
-  col('Down to '+shortName(P[o.id].n),down.concat(o.via?[o.id]:[]).filter((v,i,z)=>z.indexOf(v)===i).slice(1),false);
+function czLight(ids,on){const s=new Set(ids);document.querySelectorAll('#cz .node').forEach(n=>{if(s.has(n.dataset.id)&&!n.closest('.czpath')&&!n.closest('.czcard'))n.classList.toggle('czlit',on)});
+  if(!on)return;const m=document.querySelector('#cz .czmore');if(m)m.open=true;
+  document.querySelectorAll('#cz .czlit').forEach(n=>{let p=n.parentElement;while(p&&p.id!=='cz'){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}});
+  const f=document.querySelector('#cz .czmap .czlit');if(f)f.scrollIntoView({block:'center',behavior:'smooth'})}
+function czPath(root,o,host){const A=ancestors(root),a=o.via||o.id;const anc=o.anc;
+  const mine=chain(root,anc,A).slice(0,-1).reverse();
+  const theirs=chain(a,anc,ancestors(a)).slice(0,-1).reverse().concat(o.via?[o.id]:[]).filter((v,i,z)=>z.indexOf(v)===i);
+  const w=czEl('div','czpath','',host),t=czEl('div','czvtop','',w),tb=czEl('div','czvanc','',t);
+  czName(anc,tb);czEl('small','',yearsOf(P[anc])||'',tb);czEl('em','','Shared ancestor',t);
+  const sv=document.createElementNS(NS,'svg');sv.setAttribute('class','czvjoin');sv.setAttribute('viewBox','0 0 100 24');sv.setAttribute('preserveAspectRatio','none');
+  ['M50 0 L13 24','M50 0 L87 24'].forEach(d=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);sv.appendChild(p)});w.appendChild(sv);
+  const g=czEl('div','czpcols','',w);
+  const col=(t2,ks)=>{const c=czEl('div','czvcol','',g);czEl('b','',t2,c);const ol=czEl('ol','','',c);ks.forEach(k=>{const li=czEl('li','','',ol);czName(k,li);czEl('small','',[yearsOf(P[k]),P[k].st==='liv'?'living':''].filter(Boolean).join(' \u00b7 '),li)})};
+  col('Down to '+first(P[root].n),mine);
+  col('Down to '+shortName(P[o.id].n),theirs);
+  w.czIds=[anc].concat(mine,theirs);
   czEl('p','','They share '+shortName(P[anc].n)+(P[anc].sp&&P[anc].sp[0]&&A[P[anc].sp[0]]?' and '+shortName(P[P[anc].sp[0]].n):'')+', '+(o.up===1?'parent':o.up===2?'grandparent':o.up===3?'great-grandparent':(o.up-2)+'\u00d7 great-grandparent')+' of '+first(P[root].n)+'.',w);
   return w}
 function czList(root,box){const A0=czLive(root),G=czGaps(root),name=first(P[root].n);const L=A0.filter(o=>o.rec),K=A0.filter(o=>!o.rec);
@@ -7271,7 +7287,7 @@ function czList(root,box){const A0=czLive(root),G=czGaps(root),name=first(P[root
       if(o.pl)czEl('div','czpl',o.pl,c);
       czEl('div','czanc','Shared ancestor: '+shortName(P[o.anc].n),c);
       const b=czEl('button','czshow','Show the line',c);b.type='button';let pa=null;
-      b.onclick=()=>{if(pa){pa.remove();pa=null;b.textContent='Show the line';return}pa=czPath(root,o,c);b.textContent='Hide the line'}})};
+      b.onclick=()=>{if(pa){czLight(pa.czIds,false);pa.remove();pa=null;b.textContent='Show the line';return}pa=czPath(root,o,c);czLight(pa.czIds,true);b.textContent='Hide the line'}})};
   if(L.length)cards(L,s);
   if(K.length){const d=czEl('details','czgaps','',s);czEl('summary','',K.length+(K.length===1?' more distant relative the family already knew of':' more distant relatives the family already knew of'),d);cards(K,d)}
   if(G.length){const d=czEl('details','czgaps','',s);czEl('summary','',G.length+(G.length===1?' branch where more living relatives probably are':' branches where more living relatives probably are'),d);
