@@ -19854,7 +19854,6 @@
 1 NAME John /Galligan/
 1 SEX M
 1 BIRT
-2 DATE ABT 1953
 2 PLAC Co. Cavan; Kells, Co. Meath
 1 NOTE Living — details held by the family
 1 NOTE Son of Tom and Gretta; brother of Jim and Rose (McManus)
@@ -19871,7 +19870,6 @@
 1 NAME Margaret /McCormack/
 1 SEX F
 1 BIRT
-2 DATE ABT 1957
 2 PLAC Co. Westmeath; Kells, Co. Meath
 1 NOTE Living — details held by the family
 1 NOTE Daughter of Jimmy and Bridget; sister of Chris Brendan and Michael McCormack
@@ -20104,9 +20102,8 @@
 1 NAME Aoife Bridget /Galligan/
 1 SEX F
 1 BIRT
-2 DATE 2026
 1 NOTE Living — details held by the family
-1 NOTE Daughter of Cormac Galligan and Claire Atkinson, born in 2026
+1 NOTE Daughter of Cormac Galligan and Claire Atkinson
 1 FAMC @F807@
 0 @I1530@ INDI
 1 NAME Niamh /Galligan/
@@ -20162,7 +20159,7 @@
 1 BIRT
 2 PLAC Newcastle, Moynalty, Co. Meath
 1 NOTE Living — details held by the family
-1 NOTE Son of Martin and Bernadette Gargan — named in his mother's 2013 obituary
+1 NOTE Son of Martin and Bernadette Gargan — named in his mother's obituary
 1 FAMC @F808@
 0 @I1536@ INDI
 1 NAME Finn /Galligan/
@@ -20198,10 +20195,9 @@
 1 NAME Shane /Galligan/
 1 SEX M
 1 BIRT
-2 DATE 3 AUG 1981
-2 PLAC Cavan Hospital; raised Kells, Co. Meath; Bend, Oregon
+2 PLAC Cavan; raised Kells, Co. Meath; Bend, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Married Kelley Shine, 2018
+1 NOTE Married to Kelley Shine
 1 NOTE Siblings Cormac, Niamh and Rory
 1 FAMC @F806@
 1 FAMS @F840@
@@ -20209,11 +20205,10 @@
 1 NAME Kelley /Galligan/
 1 SEX F
 1 BIRT
-2 DATE 26 APR 1987
 2 PLAC Fresno, California; Bend, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Born Kelley Shine in Fresno, California, 26 April 1987
-1 NOTE Married Shane in 2018; mother of Bridget and Laura
+1 NOTE Born Kelley Shine in Fresno, California
+1 NOTE Married to Shane; mother of Bridget and Laura
 1 NOTE Daughter of John Shine and Teresa; granddaughter of John (Seán) Shine of Newmarket, Co. Cork, and Laura Verling of Lakeview, Oregon
 1 FAMC @F797@
 1 FAMS @F840@
@@ -21113,7 +21108,7 @@
 1 DEAT
 2 DATE 19 APR 1929
 1 NOTE Married Mary Josephine O'Keeffe in San Francisco on 18 June 1916; a first son, Walter Francis, was born there in 1917 (FamilySearch shared tree)
-1 NOTE Born in Newmarket, Co. Cork, on 3 August — the same town the Shines came from, and the same birthday as Shane Galligan. His father, the district registrar, entered the birth late, on 2 August 1889 by statutory declaration. That makes the year 1888, not the 1881 the family used; the 1881 Verling child was Arrabella
+1 NOTE Born in Newmarket, Co. Cork, on 3 August — the same town the Shines came from. His father, the district registrar, entered the birth late, on 2 August 1889 by statutory declaration. That makes the year 1888, not the 1881 the family used; the 1881 Verling child was Arrabella
 1 NOTE A Francis Verling’s birth was registered at Kanturk between July and September 1889, in the quarter after the 3 August birthday, which fits the late entry his father made. An Algernon was registered in the same quarter
 1 NOTE He is not in the 1901 census household at Garraunawarrig Upper, so he was away from home at 12
 1 NOTE Son of the town doctor, Walter Kavanagh Verling, and one of a family of nineteen or more children (the obituary says 21; the 1911 census says 19 born, 15 living)
@@ -37381,7 +37376,7 @@
 1 NAME Jamie /Gargan/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Brother of Martin Gargan. From Shane, December 2026
+1 NOTE Brother of Martin Gargan. From Shane
 1 FAMC @F1459@
 0 @I2646@ INDI
 1 NAME James /Gargan/
@@ -37961,7 +37956,7 @@
 2 DATE 14 JUL 2020
 1 NOTE At home in 1950
 1 NOTE Dates from his death notice of July 2020, which names his wife Iona, his son Bryan and his daughter Cindy
-1 NOTE He married Iona Richards on 11 June 1961 and farmed near Wilcox
+1 NOTE He married Iona Richards and farmed near Wilcox
 1 NOTE His middle name is that of his great-great-grandfather, Milton Heacock
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
@@ -39380,7 +39375,7 @@
 2 PLAC DeKalb, Illinois
 1 DEAT
 2 DATE 3 AUG 2020
-1 NOTE His death notice of August 2020 names his parents, his wife Linda Harris, whom he married at DeKalb on 3 November 1990, and his four children. He died at his home in Genoa
+1 NOTE His death notice of August 2020 names his parents, his wife Linda Harris, and his four children. He died at his home in Genoa
 1 NOTE He also had five stepchildren, who are not on this tree
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
@@ -39474,7 +39469,7 @@
 2 TITL Social Security file (NUMIDENT): John Laurence Dewane, born 2 March 1921, died 11 January 1990; parents John E. Dewane and Agnes Holsker (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQM-DHLP
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1483@
 1 FAMS @F1485@
 0 @I2767@ INDI
@@ -39640,7 +39635,7 @@
 1 NOTE He and Audrey had nine grandchildren. They are not on this tree, because the notice does not say which of the five is the parent of each
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 SOUR
 2 TITL Find a Grave index: Raymond Edward Dewane, 23 June 1934 to 28 May 2021, Belvidere, Illinois
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:68JM-LY67
@@ -40080,8 +40075,8 @@
 2 PLAC Holdrege, Nebraska
 1 NOTE Living — details held by the family
 1 NOTE The other child of Wilmer and Florence who had not been found before
-1 NOTE She married Dale Holm on 14 June 1959
-1 NOTE She was living at Holdrege in 2020, the last of the eight
+1 NOTE She married Dale Holm
+1 NOTE She lives at Holdrege, the last of the eight
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name, town and relationship only
 1 SOUR
 2 TITL Nelson-Bauer Funeral Home: death notice of Dale A. Holm, November 2010, naming his wife Mary Jane Ransdell and her brothers and sisters, with their towns. Not linked here, because it names living people
@@ -40099,7 +40094,7 @@
 2 PLAC Holdrege, Nebraska
 1 DEAT
 2 DATE 11 NOV 2010
-1 NOTE Married Mary Jane Ransdell on 14 June 1959
+1 NOTE Married Mary Jane Ransdell
 1 NOTE His parents were Oscar George Holm and Ellen Swanson
 1 SOUR
 2 TITL Nelson-Bauer Funeral Home: death notice of Dale A. Holm, November 2010, naming his wife Mary Jane Ransdell and her brothers and sisters, with their towns. Not linked here, because it names living people
@@ -40110,7 +40105,7 @@
 1 BIRT
 2 PLAC Wilcox, Nebraska
 1 NOTE Living — details held by the family
-1 NOTE She married Harvey Ransdell on 11 June 1961
+1 NOTE She married Harvey Ransdell
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name, town and relationship only
 1 SOUR
 2 TITL Nelson-Bauer Funeral Home, Alma, Nebraska: death notice of Harvey M. Ransdell, July 2020. It names his parents as Wilmer and Florence Elizabeth (Perkins) Ransdell, his wife, his two children, his seven brothers and sisters and their husband
@@ -40297,7 +40292,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE The other daughter of Frank and Vera. She was living in August 2020, when her brother Robert’s death notice named her as his surviving sister
+1 NOTE The other daughter of Frank and Vera. Her brother Robert’s death notice names her as his surviving sister
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
 2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
@@ -40308,7 +40303,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE She married Robert Merriman at DeKalb on 3 November 1990
+1 NOTE She married Robert Merriman at DeKalb
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
 2 TITL Anderson Funeral Home, Genoa, Illinois: death notice of Robert T. Merriman, August 2020. It names his parents as Francis and Vera (Johnson) Merriman, his wife Linda Harris, his four children, his surviving sister Mary Evers, and his brother
@@ -40359,10 +40354,10 @@
 1 BIRT
 2 PLAC Belvidere, Illinois
 1 NOTE Living — details held by the family
-1 NOTE She married Raymond DeWane at St James’s, Belvidere, on 16 July 1955
+1 NOTE She married Raymond DeWane at St James’s, Belvidere
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMS @F1503@
 0 @I2826@ INDI
 1 NAME Steve /DeWane/
@@ -40372,7 +40367,7 @@
 1 NOTE Living — details held by the family
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1503@
 0 @I2827@ INDI
 1 NAME Lori /DeWane/
@@ -40382,7 +40377,7 @@
 1 NOTE Living — details held by the family
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1503@
 0 @I2828@ INDI
 1 NAME Mark /DeWane/
@@ -40392,7 +40387,7 @@
 1 NOTE Living — details held by the family
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1503@
 0 @I2829@ INDI
 1 NAME Julie /DeWane/
@@ -40402,7 +40397,7 @@
 1 NOTE Living — details held by the family
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1503@
 0 @I2830@ INDI
 1 NAME John /DeWane/
@@ -40412,7 +40407,7 @@
 1 NOTE Living — details held by the family
 1 NOTE Named in a death notice of the family. Living people on this page are shown by name and relationship only
 1 SOUR
-2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, whom he married on 16 July 1955, and his five children. Not linked her
+2 TITL Belvidere Funeral Home, Illinois: death notice of Raymond Edward DeWane, May 2021. It names his parents as John Edward and Agnes (Holsker) DeWane, his wife Audrey Pundt, and his five children. Not linked her
 1 FAMC @F1503@
 0 @I2831@ INDI
 1 NAME Mary /Fagan/
@@ -40499,7 +40494,7 @@
 2 TITL US census 1950, Queens Village, Queens, New York (index): Patrick Wrynn, 44, manager, bar and grill, born in Ireland; Elizabeth A., wife, 40, born in Ireland; son John F.; daughter Patricia A.
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XT2-J4XJ
 1 SOUR
-2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F. and Patricia A., both born in New York
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
 1 FAMS @F1505@
 0 @I2835@ INDI
@@ -41124,8 +41119,8 @@
 1 BIRT
 2 PLAC Butte, Montana
 1 NOTE Living — details held by the family
-1 NOTE Named in her mother’s 2006 death notice as her daughter, with her husband John Coulthard
-1 NOTE Living at Butte, Montana, in 2006
+1 NOTE Named in her mother’s death notice as her daughter, with her husband John Coulthard
+1 NOTE Living at Butte, Montana
 1 SOUR
 2 TITL The Montana Standard, 4 September 2006: the death notice of V. Jean (Harrison) Verling of Butte, widow of Bill Verling, which names their two children and where each was living
 1 FAMC @F1508@
@@ -41135,7 +41130,7 @@
 1 BIRT
 2 PLAC Troy, Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named in his mother’s 2006 death notice as her son, and again in his wife Pauline’s 2026 notice, which gives his home town as Lakeview, Oregon
+1 NOTE Named in his mother’s death notice as her son, and again in his wife Pauline’s notice, which gives his home town as Lakeview, Oregon
 1 NOTE A career in the military; living at Troy, Illinois
 1 SOUR
 2 TITL The Montana Standard, 4 September 2006: the death notice of V. Jean (Harrison) Verling of Butte, widow of Bill Verling, which names their two children and where each was living
@@ -41148,7 +41143,7 @@
 1 BIRT
 2 PLAC San Francisco
 1 NOTE Living — details held by the family
-1 NOTE Named in his mother’s 2017 death notice, with his wife Constance
+1 NOTE Named in his mother’s death notice, with his wife Constance
 1 SOUR
 2 TITL The 2017 death notice of Julia Frances Verling Fitzgerald of San Francisco, on her Find a Grave memorial. It names her ten brothers and sisters - Walter, Jeremiah, George, Thomas, Francis, Mary, Morgan, Laura and William - and her own child
 1 FAMC @F1509@
@@ -41158,7 +41153,7 @@
 1 BIRT
 2 PLAC San Francisco
 1 NOTE Living — details held by the family
-1 NOTE Named in her mother’s 2017 death notice
+1 NOTE Named in her mother’s death notice
 1 SOUR
 2 TITL The 2017 death notice of Julia Frances Verling Fitzgerald of San Francisco, on her Find a Grave memorial. It names her ten brothers and sisters - Walter, Jeremiah, George, Thomas, Francis, Mary, Morgan, Laura and William - and her own child
 1 FAMC @F1509@
@@ -41168,7 +41163,7 @@
 1 BIRT
 2 PLAC San Francisco
 1 NOTE Living — details held by the family
-1 NOTE Named in his mother’s 2017 death notice
+1 NOTE Named in his mother’s death notice
 1 SOUR
 2 TITL The 2017 death notice of Julia Frances Verling Fitzgerald of San Francisco, on her Find a Grave memorial. It names her ten brothers and sisters - Walter, Jeremiah, George, Thomas, Francis, Mary, Morgan, Laura and William - and her own child
 1 FAMC @F1509@
@@ -41178,7 +41173,7 @@
 1 BIRT
 2 PLAC San Francisco
 1 NOTE Living — details held by the family
-1 NOTE Named in her mother’s 2017 death notice
+1 NOTE Named in her mother’s death notice
 1 SOUR
 2 TITL The 2017 death notice of Julia Frances Verling Fitzgerald of San Francisco, on her Find a Grave memorial. It names her ten brothers and sisters - Walter, Jeremiah, George, Thomas, Francis, Mary, Morgan, Laura and William - and her own child
 1 FAMC @F1509@
@@ -41188,7 +41183,7 @@
 1 BIRT
 2 PLAC San Francisco
 1 NOTE Living — details held by the family
-1 NOTE Named in her mother’s 2017 death notice
+1 NOTE Named in her mother’s death notice
 1 SOUR
 2 TITL The 2017 death notice of Julia Frances Verling Fitzgerald of San Francisco, on her Find a Grave memorial. It names her ten brothers and sisters - Walter, Jeremiah, George, Thomas, Francis, Mary, Morgan, Laura and William - and her own child
 1 FAMC @F1509@
@@ -41214,7 +41209,7 @@
 1 BIRT
 2 PLAC Klamath Falls, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Named as a son in his mother’s 2005 death notice, with his wife Teresa
+1 NOTE Named as a son in his mother’s death notice, with his wife Teresa
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
@@ -41224,7 +41219,7 @@
 1 BIRT
 2 PLAC Klamath Falls, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Named as a son in his mother’s 2005 death notice
+1 NOTE Named as a son in his mother’s death notice
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
@@ -41234,7 +41229,7 @@
 1 BIRT
 2 PLAC Klamath Falls, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Named as a daughter in her mother’s 2005 death notice
+1 NOTE Named as a daughter in her mother’s death notice
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
@@ -41244,7 +41239,7 @@
 1 BIRT
 2 PLAC Klamath Falls, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Named as a daughter in her mother’s 2005 death notice
+1 NOTE Named as a daughter in her mother’s death notice
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
@@ -41254,7 +41249,7 @@
 1 BIRT
 2 PLAC Klamath Falls, Oregon
 1 NOTE Living — details held by the family
-1 NOTE Named as a daughter in her mother’s 2005 death notice, with her husband Steve
+1 NOTE Named as a daughter in her mother’s death notice, with her husband Steve
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
@@ -41278,7 +41273,7 @@
 2 TITL Find a Grave index: Rev. Fr. John F. Wrynn (4 Feb 1940 - 20 Jan 2018), Jesuit Cemetery, Auriesville, Montgomery County, New York
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.givenName=John&q.birthLikeDate.from=1938&q.birthLikeDate.to=1942
 1 SOUR
-2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F. and Patricia A., both born in New York
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
 1 FAMC @F1505@
 0 @I2886@ INDI
@@ -41287,10 +41282,10 @@
 1 BIRT
 2 PLAC Queens, New York
 1 NOTE Living — details held by the family
-1 NOTE The younger child of Patrick Wrynn and Lizzie Donnelly, with them at Queens Village in the 1950 census
+1 NOTE The younger child of Patrick Wrynn and Lizzie Donnelly, at home with them at Queens Village, New York, in the census
 1 NOTE No later record has been found under that name, and no death record, so she is very probably living. She would have married under another surname
 1 SOUR
-2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F. and Patricia A., both born in New York
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
 1 FAMC @F1505@
 0 @I2887@ INDI
@@ -41373,7 +41368,7 @@
 1 BIRT
 2 PLAC Nashville, Tennessee
 1 NOTE Living — details held by the family
-1 NOTE Named as his wife in Tom Holsker’s 2019 death notice
+1 NOTE Named as his wife in Tom Holsker’s death notice
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
 1 FAMS @F1513@
@@ -41383,7 +41378,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a brother in Tom Holsker’s 2019 death notice, with his wife Kelly
+1 NOTE Named as a brother in Tom Holsker’s death notice, with his wife Kelly
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41394,7 +41389,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a brother in Tom Holsker’s 2019 death notice
+1 NOTE Named as a brother in Tom Holsker’s death notice
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41405,7 +41400,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband David
+1 NOTE Named as a sister in Tom Holsker’s death notice, with her husband David
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41416,7 +41411,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a sister in Tom Holsker’s 2019 death notice
+1 NOTE Named as a sister in Tom Holsker’s death notice
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41427,7 +41422,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband Jody
+1 NOTE Named as a sister in Tom Holsker’s death notice, with her husband Jody
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41438,7 +41433,7 @@
 1 BIRT
 2 PLAC Illinois
 1 NOTE Living — details held by the family
-1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband Kerry
+1 NOTE Named as a sister in Tom Holsker’s death notice, with her husband Kerry
 1 NOTE No town is given in the notice, so only the state is shown
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41447,7 +41442,7 @@
 1 NAME Lee /Holsker/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Named as a son in his father’s 2019 death notice, with his wife Jawnie
+1 NOTE Named as a son in his father’s death notice, with his wife Jawnie
 1 NOTE His two children are left out: they may still be young
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -41456,7 +41451,7 @@
 1 NAME Ben /Holsker/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Named as a son in his father’s 2019 death notice
+1 NOTE Named as a son in his father’s death notice
 1 NOTE His two children are left out: they may still be young
 1 SOUR
 2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
@@ -42091,7 +42086,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s in 2015
+1 NOTE Named in the death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 NOTE The notices give her first name only. If she married, her surname will be a different one
 1 SOUR
@@ -42105,7 +42100,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42118,7 +42113,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s in 2015
+1 NOTE Named in the death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 NOTE The notices give her first name only. If she married, her surname will be a different one
 1 SOUR
@@ -42132,7 +42127,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42145,7 +42140,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42158,7 +42153,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s in 2015
+1 NOTE Named in the death notice of her mother Gladys McEnroe of Tunnyinn, Kill, and in her father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 NOTE The notices give her first name only. If she married, her surname will be a different one
 1 SOUR
@@ -42172,7 +42167,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42185,7 +42180,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42198,7 +42193,7 @@
 1 BIRT
 2 PLAC Co. Cavan
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2022 death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s in 2015
+1 NOTE Named in the death notice of his mother Gladys McEnroe of Tunnyinn, Kill, and in his father’s
 1 NOTE The notices give no towns, so only the county is shown
 1 SOUR
 2 TITL The death notice of Gladys McEnroe, née Smith, of Tunnyin, Kill, Cootehill, who died at home on 23 July 2022. It names her husband James and her daughter Regina as having died before her, and the same nine children
@@ -42618,7 +42613,7 @@
 1 NAME Katie /Verling/
 1 SEX F
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2017 death notice of her brother Luc Verling and in her father’s in 2023
+1 NOTE Named in the death notice of her brother Luc Verling and in her father’s
 1 NOTE One of the two sisters married Tom Prendergast and the other John Crumlish; the notices do not say which
 1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
 1 SOUR
@@ -42630,7 +42625,7 @@
 1 NAME Eithne /Verling/
 1 SEX F
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2017 death notice of her brother Luc Verling and in her father’s in 2023
+1 NOTE Named in the death notice of her brother Luc Verling and in her father’s
 1 NOTE One of the two sisters married Tom Prendergast and the other John Crumlish; the notices do not say which
 1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
 1 SOUR
@@ -42642,8 +42637,8 @@
 1 NAME Francis /Verling/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Named in the 2017 death notice of his brother Luc Verling and in his father’s in 2023
-1 NOTE His wife is Sarah Daly, named as Luc’s sister-in-law in 2017
+1 NOTE Named in the death notice of his brother Luc Verling and in his father’s
+1 NOTE His wife is Sarah Daly, named as Luc’s sister-in-law
 1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
 1 SOUR
 2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
@@ -42655,7 +42650,7 @@
 1 NAME Sarah /Daly/
 1 SEX F
 1 NOTE Living — details held by the family
-1 NOTE Named as Luc Verling’s sister-in-law in 2017. Luc’s only brother was Francis, so she is his wife
+1 NOTE Named as Luc Verling’s sister-in-law. Luc’s only brother was Francis, so she is his wife
 1 SOUR
 2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
 1 FAMS @F1521@
