@@ -24827,9 +24827,13 @@
 2 DATE 1799
 1 NOTE A lead from the FamilySearch shared family tree, compiled by other researchers — not yet checked against records
 1 NOTE 8 sources are attached there; we have not read them
+1 NOTE Named as a son in John Morgan's Bucks County will, proved 9 March 1743 (read in a published abstract)
 1 SOUR
 2 TITL FamilySearch shared Family Tree, James Morgan (LZNR-3T5), viewed 26 Dec 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/person/details/LZNR-3T5
+1 SOUR
+2 TITL Will of John Morgan of Richland, proved 9 Mar 1743, Bucks County wills, book 2, p. 35 (published abstract)
+2 NOTE https://web.archive.org/web/20250906152914/http://files.usgwarchives.net/pa/bucks/wills/willabstbk2.txt
 1 FAMS @F911@
 1 FAMC @F1014@
 0 @I1840@ INDI
@@ -24872,9 +24876,13 @@
 2 DATE 1815
 1 NOTE A lead from the FamilySearch shared family tree, compiled by other researchers — not yet checked against records
 1 NOTE 14 sources are attached there; we have not read them
+1 NOTE Named as a daughter in John Morgan's Bucks County will, proved 9 March 1743 (read in a published abstract)
 1 SOUR
 2 TITL FamilySearch shared Family Tree, Sarah Morgan (J37B-55Z), viewed 26 Dec 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/person/details/J37B-55Z
+1 SOUR
+2 TITL Will of John Morgan of Richland, proved 9 Mar 1743, Bucks County wills, book 2, p. 35 (published abstract)
+2 NOTE https://web.archive.org/web/20250906152914/http://files.usgwarchives.net/pa/bucks/wills/willabstbk2.txt
 1 FAMS @F912@
 1 FAMC @F1014@
 0 @I1843@ INDI
@@ -25752,9 +25760,18 @@
 2 DATE 1743
 1 NOTE A lead from the FamilySearch shared family tree, compiled by other researchers — not yet checked against records
 1 NOTE 6 sources are attached there; we have not read them
+1 NOTE His will, dated January 1741 and proved 9 March 1743 in Bucks County, Pennsylvania, names his wife Deborah, 'late Deborah Woodruff', sons Isaac, John and James, and daughters Sarah, Susannah and Deborah (read in a published abstract, not the original)
+1 NOTE The will calls him a yeoman of Richland township. It covers 400 acres there and 25 acres in Abington
+1 NOTE His parents are not known. WikiTree gives his father as Morgan Cadwalader of Merionethshire, but no record we found ties him to that family. A 1912 history places the John Morgan of that family at Radnor, and ours lived at Abington and Richland
 1 SOUR
 2 TITL FamilySearch shared Family Tree, John Morgan (LRLZ-7HZ), viewed 26 Dec 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/person/details/LRLZ-7HZ
+1 SOUR
+2 TITL Will of John Morgan of Richland, proved 9 Mar 1743, Bucks County wills, book 2, p. 35 (published abstract)
+2 NOTE https://web.archive.org/web/20250906152914/http://files.usgwarchives.net/pa/bucks/wills/willabstbk2.txt
+1 SOUR
+2 TITL Browning, Welsh Settlement of Pennsylvania (1912), pp. 106-107, on Cadwalader Morgan and his brother John of Radnor
+2 NOTE https://archive.org/details/welshsettlemento00brow
 1 FAMS @F1014@
 0 @I1903@ INDI
 1 NAME Deborah /Woodruff/
@@ -25766,9 +25783,13 @@
 2 DATE 1750
 1 NOTE A lead from the FamilySearch shared family tree, compiled by other researchers — not yet checked against records
 1 NOTE 5 sources are attached there; we have not read them
+1 NOTE She is named as John Morgan's wife and executor, 'late Deborah Woodruff', in his Bucks County will, proved 9 March 1743 (read in a published abstract)
 1 SOUR
 2 TITL FamilySearch shared Family Tree, Deborah Woodruff (2MBT-58C), viewed 26 Dec 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/person/details/2MBT-58C
+1 SOUR
+2 TITL Will of John Morgan of Richland, proved 9 Mar 1743, Bucks County wills, book 2, p. 35 (published abstract)
+2 NOTE https://web.archive.org/web/20250906152914/http://files.usgwarchives.net/pa/bucks/wills/willabstbk2.txt
 1 FAMS @F1014@
 0 @I1904@ INDI
 1 NAME Joseph /Dennis/
