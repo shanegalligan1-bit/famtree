@@ -37582,16 +37582,20 @@
 1 SEX M
 1 RESI
 2 PLAC Rocks Road, Kingscourt, Co. Cavan
-1 NOTE Not yet proved
 1 NOTE Very probably Berna's father. In Kingscourt parish the anniversary Mass for Berna is said together with Michael, Josephine and Michael John Droney, in November bulletins from 2016 to 2023, so he had died by November 2016
 1 NOTE Not marked as proved because the bulletins list the names without saying how they were related
 1 NOTE No other Droney family has been found around Kingscourt. The surname belongs mainly to Co. Clare, so he may have moved from there
+1 NOTE The family were newcomers to the district. There is no Droney at all in the 1911 census of either Co. Cavan or Co. Meath, and no Droney death was registered in Co. Cavan between 1900 and 1975. So they came to Kingscourt after 1911, and on the evidence so far well after it
+1 NOTE That is why nothing can be looked up yet: his marriage to Josephine was after 1950, and the civil marriage index stops there
 1 SOUR
 2 TITL Kingscourt parish bulletin, 20 November 2016: anniversary Mass for Michael, Josephine and Michael John Droney and Berna Gargan. The same names are read together in November bulletins from 2020 to 2023
 2 NOTE https://kingscourtparish.ie/phooriss/2016/11/Kingscourt-Parish-Bulletin-20th-November-2016.pdf
 1 SOUR
 2 TITL rip.ie death notice, Bernadette (Berna) Gargan (née Droney), Newcastle, Moynalty, Co. Meath — died 10 Nov 2013 at her residence; funeral Mass St Mary's Church, Newcastle; burial Moynalty Cemetery
 2 NOTE https://rip.ie/death-notice/bernadette-berna-gargan-meath-moynalty-198765
+1 SOUR
+2 TITL Census of Ireland 1911, searched for the surname Droney in Co. Cavan and Co. Meath: no household of the name in either county
+2 NOTE https://www.census.nationalarchives.ie/
 1 FAMS @F1462@
 0 @I2653@ INDI
 1 NAME Josephine /Droney/
