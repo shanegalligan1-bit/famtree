@@ -39270,7 +39270,13 @@
 1 DEAT
 2 DATE 22 MAR 2000
 1 NOTE At home in 1940
-1 NOTE From indexes; the original page images have not been read
+1 NOTE He married Doris Larson and lived at Belvidere, Boone County. Their son Tom’s 2019 death notice names seven of their children
+1 NOTE Died at Belvidere on 22 March 2000
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 SOUR
+2 TITL Social Security death index: Charles E. Holsker, born 8 October 1930, died 22 March 2000 at Belvidere, Boone County, Illinois; Doris K. Holsker, born 29 May 1937, died 13 March 2014
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Holsker&q.deathLikeDate.from=1985&q.deathLikeDate.to=2024
 1 SOUR
 2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
@@ -39278,6 +39284,7 @@
 2 TITL Find a Grave index: Charles E. Holsker, 8 October 1930 to 22 March 2000, Genoa
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:68JM-GXPZ
 1 FAMC @F1484@
+1 FAMS @F1512@
 0 @I2774@ INDI
 1 NAME John Laurence /Dewane/
 1 SEX M
@@ -40924,6 +40931,131 @@
 2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
 1 FAMC @F1443@
+0 @I2890@ INDI
+1 NAME Doris /Larson/
+1 SEX F
+1 BIRT
+2 DATE 29 MAY 1937
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 13 MAR 2014
+1 NOTE Named as Doris (Larson), wife of Charles Holsker, in her son Tom’s 2019 death notice
+1 NOTE Born 29 May 1937 and died 13 March 2014 at Belvidere
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 SOUR
+2 TITL Social Security death index: Charles E. Holsker, born 8 October 1930, died 22 March 2000 at Belvidere, Boone County, Illinois; Doris K. Holsker, born 29 May 1937, died 13 March 2014
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Holsker&q.deathLikeDate.from=1985&q.deathLikeDate.to=2024
+1 FAMS @F1512@
+0 @I2891@ INDI
+1 NAME Tom Joseph /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 26 SEP 1961
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 16 APR 2019
+1 NOTE Born at Belvidere on 26 September 1961, son of Charles and Doris Holsker
+1 NOTE He lived at Nashville, Tennessee, and died on 16 April 2019; buried at Shattucks Grove Cemetery
+1 NOTE His death notice is what links this generation to the Holskers of Genoa, and so to the Merrimans and the McCormicks of Corbally
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+1 FAMS @F1513@
+0 @I2892@ INDI
+1 NAME Brenda /Norton/
+1 SEX F
+1 BIRT
+2 PLAC Nashville, Tennessee
+1 NOTE Living — details held by the family
+1 NOTE Named as his wife in Tom Holsker’s 2019 death notice
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMS @F1513@
+0 @I2893@ INDI
+1 NAME Mike /Holsker/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a brother in Tom Holsker’s 2019 death notice, with his wife Kelly
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2894@ INDI
+1 NAME Bill /Holsker/
+1 SEX M
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a brother in Tom Holsker’s 2019 death notice
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2895@ INDI
+1 NAME Mary /Hoyles/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband David
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2896@ INDI
+1 NAME Anne /Comstock/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a sister in Tom Holsker’s 2019 death notice
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2897@ INDI
+1 NAME Karin /Ferguson/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband Jody
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2898@ INDI
+1 NAME Peggy /Barber/
+1 SEX F
+1 BIRT
+2 PLAC Illinois
+1 NOTE Living — details held by the family
+1 NOTE Named as a sister in Tom Holsker’s 2019 death notice, with her husband Kerry
+1 NOTE No town is given in the notice, so only the state is shown
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1512@
+0 @I2899@ INDI
+1 NAME Lee /Holsker/
+1 SEX M
+1 NOTE Living — details held by the family
+1 NOTE Named as a son in his father’s 2019 death notice, with his wife Jawnie
+1 NOTE His two children are left out: they may still be young
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1513@
+0 @I2900@ INDI
+1 NAME Ben /Holsker/
+1 SEX M
+1 NOTE Living — details held by the family
+1 NOTE Named as a son in his father’s 2019 death notice
+1 NOTE His two children are left out: they may still be young
+1 SOUR
+2 TITL The 2019 death notice of Tom Joseph Holsker of Nashville, Tennessee, from Belvidere Funeral Home, Illinois. It names his parents as Charles “Charlie” and Doris (Larson) Holsker, and his brothers, sisters, wife and sons
+1 FAMC @F1513@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -46977,4 +47109,19 @@
 0 @F1511@ FAM
 1 HUSB @I2871@
 1 WIFE @I1576@
+0 @F1512@ FAM
+1 HUSB @I2773@
+1 WIFE @I2890@
+1 CHIL @I2891@
+1 CHIL @I2893@
+1 CHIL @I2894@
+1 CHIL @I2895@
+1 CHIL @I2896@
+1 CHIL @I2897@
+1 CHIL @I2898@
+0 @F1513@ FAM
+1 HUSB @I2891@
+1 WIFE @I2892@
+1 CHIL @I2899@
+1 CHIL @I2900@
 0 TRLR
