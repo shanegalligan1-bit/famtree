@@ -217,12 +217,16 @@
 1 NAME Michael /Brady/
 1 SEX M
 1 BIRT
-2 DATE ABT 1919
+2 DATE ABT OCT 1918
 2 PLAC Shankill Lower, Co. Cavan
 1 NOTE Son of Michael Brady and Rose Reilly. Aged 7 at home in Shankill Lower in the 1926 census, an elder brother of Gretta
+1 NOTE The 1926 form gives his age as 7 years and 6 months, so he was born about October 1918. His birth was registered late, in 1932 by the file's address, and the index gives only the year 1919. The register picture is missing from the State's site, so it has not been read
 1 SOUR
 2 TITL Census of Ireland 1926, Shankill Lower, Clonervy DED, Co. Cavan — Michael Brady 42, Rose 45, John 9, Michael 7, Maggie 5, Rose under 1 (index read; form image not yet opened)
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Shankill Lower, Co. Cavan, household Form A read from the image: Michael Brady, head, 42, farmer on his own account, born Laragh, Stradone, Co. Cavan; Rose, wife, 45, born Shankill Lower, married 9 years 10 months, four children, all living; John, 9; Michael, 7 years 6 months; Maggie, 5 years 4 months; Rose, 2
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Brady&county=Cavan&townland=Shankill+Lower&a_id=2294935
 1 FAMC @F3@
 0 @I11@ INDI
 1 NAME Margaret /Gilsenan/
@@ -2170,7 +2174,7 @@
 1 NOTE Married Mary Anne McGuire of Drumgill at the Roman Catholic chapel of Corick on 25 October 1905, a bachelor and a farmer of Tonyin. His father is named on it as James McEnroe, farmer
 1 NOTE Died 10 September 1946 at Tonyin, a widower of 81, a farmer. The informant was his son James McEnroe, present at the death
 1 NOTE He held Tonyin for his whole life, and his son was still there in 1946 — the family stayed on the land for at least eighty years
-1 NOTE His five children are named in the 1926 census of Tonyin: Mary Ann 19, James 17, Charles 16, Kathleen 14 and Briget 12. The McEnroes of Tunnyinn, Kill, are the same family on the same land today
+1 NOTE His five children are named in the 1926 census of Tonyin: Mary Ann 19, James 17, Charles 16, Kathleen 14 and Briget 12. The McEnroes of Tunnyinn today very probably come from the other McEnroe house in the townland, Edward's, not from his
 1 NOTE In the 1926 census at Tonyin: a farm labourer, with his wife Mary Ann, 51, and five children, Mary Ann 19, James 17, Charles 16, Kathleen 14 and Briget 12. His age is given as 68, a few years older than other records suggest
 1 NOTE In the 1911 census at Tonyin he was 56, with his wife Mary Anne, his elder brother Charles, 67, and three small children
 1 NOTE In the 1901 census he was 40 and unmarried, living at Tonyin with his brother Charles, their niece Bridget Rudden and their nephew Andrew Brady. The niece means that a McEnroe sister very probably married a Rudden; she has not been found yet
@@ -2199,6 +2203,9 @@
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 61, 8 February 1872: Pat Rudden of Cordoggin and Bridget McEnroe, 19, of Tunnyin, father Phil McEnroe, at Kill (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1872/11298/8144888.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
 1 FAMC @F7@
 1 FAMS @F1438@
 0 @I96@ INDI
@@ -18358,6 +18365,8 @@
 1 NOTE The Lisatoo man is now ruled out by his own census form as well. In April 1926 he was single, born at Lisatoo and living there alone, while the Shankill man had a wife and four children (household form read)
 1 NOTE The words on the Shankill form fit too. It says he was born at Laragh, Stradone, and a grant of 1952 for a neighbour, Peter Brady, gives the address as Monelty, Stradone. So Monelty is in Larah parish and took its post from Stradone
 1 NOTE Every rival found so far has been excluded, so Monelty is now very probable to the point of near certainty. It is still an argument from fit: no single record names both Monelty and Shankill
+1 NOTE The civil births of his children were checked for a relative from Monelty. John's was reported by the district nurse and Rose's by Michael himself, so neither helps (images read)
+1 NOTE The baptism sponsors are still unread. The free National Library films of Cavan parish stop at January 1881. RootsIreland, which needs a subscription, has indexed Cavan parish baptisms to 1920, which should take in John in 1917 and Michael in about 1918. Maggie in 1921 and Rose in 1924 fall outside it, so for them only the parish's own register would do
 1 SOUR
 2 TITL Civil marriage, Thomas Galligan and Margaret Brady, Cathedral of SS Patrick and Felim, Cavan, 21 Feb 1949 (Cavan district, entry 110)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-1077980
@@ -18406,6 +18415,15 @@
 1 SOUR
 2 TITL Calendar of grants, 1952, page 29 (image read): Peter Brady, farmer, of Monelty, Stradone, Co. Cavan, died 16 June 1949
 2 NOTE https://nationalarchives.ie/wp-content/uploads/2026/10/Calendar-of-grants-of-probate-of-wills-and-letters-of-administration-1952.pdf
+1 SOUR
+2 TITL Civil birth, Ballyhaise district: John Joseph, born 3 May 1917 at Shankill; father Michael Brady, farmer, Shankill; mother Rose Brady, formerly Reilly; informant M. Donlon, district nurse, present at birth (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1917/01311/1541792.pdf
+1 SOUR
+2 TITL Civil birth register, Ballyhaise district, Cavan, entry 413: Rose, born June 1924 at Shankill, daughter of Michael Brady, farmer, and Rose Brady formerly Reilly; her father reported it (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1924/01109/1465019.pdf
+1 SOUR
+2 TITL RootsIreland's list of the Catholic registers indexed for Co. Cavan: Cavan parish baptisms 1812 to 1920
+2 NOTE https://rootsireland.ie/cavan-genealogy/cavan-roman-catholic-records
 1 FAMS @F3@
 1 FAMC @F779@
 0 @I1445@ INDI
@@ -42137,7 +42155,8 @@
 2 PLAC Tonyin, Kildrumsherdan, Co. Cavan
 1 NOTE Aged 3 at Tonyin in 1911 and 17 there in 1926
 1 NOTE He reported his father’s death at Tonyin on 10 September 1946 and was present at it, so he was holding the home place then
-1 NOTE He would have been about 106 in 2015, so the James McEnroe of Tunnyin who died that year is much more likely to be his son than himself
+1 NOTE No marriage for him was found in the Cavan index up to 1950
+1 NOTE The James McEnroe of Tunnyin who died in 2015 was very probably not his son, as was thought here before, but the son of his neighbour Edward
 1 SOUR
 2 TITL Census of Ireland 1911, Tonyin, Co. Cavan, house 12 (index): Bernard McEnroe, 56, farmer; Mary Anne, 38, wife; Charles, 67, brother, farmer; Mary Anne 4, James 3, Charles 1
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -42147,8 +42166,10 @@
 1 SOUR
 2 TITL Civil death record (image read): Bernard McEnroe, 10 September 1946, Tonyin — widower, 81, farmer; informant James McEnroe, son, present at death
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-2819577
+1 SOUR
+2 TITL Civil birth register, Tullyvin district, Cavan, entry 159: James, born 14 December 1922 at Tunnyin, son of Edward McEnroe of Tunnyin, farmer, and Bridget McEnroe formerly McDonald; registered 1 March 1923 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1923/01139/1475955.pdf
 1 FAMC @F1438@
-1 FAMS @F1516@
 0 @I2935@ INDI
 1 NAME Charles /McEnroe/
 1 SEX M
@@ -42189,14 +42210,18 @@
 1 NAME James /McEnroe/
 1 SEX M
 1 BIRT
+2 DATE 14 DEC 1922
 2 PLAC Tunnyinn, Kill, Cootehill, Co. Cavan
 1 DEAT
 2 DATE 27 OCT 2015
 1 NOTE He farmed at Tunnyinn, Kill, Cootehill — the same townland, spelt Tunnyin, that is written beside Edward McEnroe’s baptism in 1859 and that the family held in 1901, 1911 and 1926
-1 NOTE He died on 27 October 2015 at Cavan General Hospital and was buried at St Brigid’s, Kill, the chapel where his kinswoman Bridget McEnroe of Tonyin married in 1895
+1 NOTE He died on 27 October 2015 at Cavan General Hospital and was buried at St Brigid’s, Kill, the chapel where Bridget McEnroe of Tonyin married in 1895
 1 NOTE He married Gladys Smith. One of their ten children was named Barney, the family’s own name for Bernard
-1 NOTE Which generation he belongs to is not proved. Bernard’s son James was born about 1909 and would have been 106 in 2015, so this James is very probably that man’s son. The 1926 census names Bernard’s five children, but nothing yet found names this James’s father
-1 NOTE Another possible father is now known. The second McEnroe house at Tonyin in 1911 was that of James McEnroe and Anne Maguire, with two grown sons, Eddie, 30, and Patrick, 26. This James could be a son of one of them as easily as of Bernard's James
+1 NOTE Two McEnroe families lived side by side at Tonyin in 1911 and 1926, Bernard's and Edward's, and each had a son James
+1 NOTE In 1911 the second house was that of James McEnroe and Anne Maguire, with two grown sons, Eddie, 30, and Patrick, 26
+1 NOTE James is now very probably identified. Edward and Bridget McEnroe of Tunnyin had a son James on 14 December 1922, so he would have been 92 in 2015. James's death notice speaks of great-grandchildren and of brothers and sisters still living, which fits a man of that age and Edward's young family (birth entry read)
+1 NOTE It corrects an earlier guess here, that he was a son of Bernard's son James. No marriage for that James was found in the Cavan index before 1951. The step to Edward is still not proved, because the death notice gives no age and no parents
+1 NOTE He is therefore a more distant relation than was shown before. Edward's grandfather, also Edward, farmed at Tonyin beside Mary Brady's father, and the two were probably brothers, but no record says so
 1 SOUR
 2 TITL The death notice of James McEnroe of Tunnyin, Kill, Cootehill, Co. Cavan, who died on 27 October 2015, from Mullen’s Funeral Directors of Cootehill. It names his wife Gladys, his daughter Regina, who died before him, and his nine other chil
 1 SOUR
@@ -42205,7 +42230,13 @@
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
-1 FAMC @F1516@
+1 SOUR
+2 TITL Civil birth register, Tullyvin district, Cavan, entry 159: James, born 14 December 1922 at Tunnyin, son of Edward McEnroe of Tunnyin, farmer, and Bridget McEnroe formerly McDonald; registered 1 March 1923 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1923/01139/1475955.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 FAMC @F1550@
 1 FAMS @F1517@
 0 @I2939@ INDI
 1 NAME Gladys /Smith/
@@ -44323,6 +44354,99 @@
 2 TITL Civil death entry: Bridget Coalrick, labourer's widow, aged 80, died 7 March 1876 at Newcastle, Bridget Monaghan present (register page read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1876/20597/7227049.pdf
 1 FAMS @F1527@
+0 @I3089@ INDI
+1 NAME Edward /McEnroe/
+1 SEX M
+1 DEAT
+2 DATE BEF JAN 1876
+1 NOTE Farmer of Tonyin, named as the father, and by then dead, when James McEnroe of Tonyin married Anne Maguire in January 1876 (image read)
+1 NOTE He and Mary Brady's father James held land in the same small townland, and James named a son Edward in 1859. They were probably brothers, but no record says so. The names of his parents here rest on that guess
+1 SOUR
+2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
+1 FAMC @F777@
+1 FAMS @F1548@
+0 @I3090@ INDI
+1 NAME James /McEnroe/
+1 SEX M
+1 BIRT
+2 DATE ABT 1843
+1 DEAT
+2 DATE BET APR 1911 AND APR 1926
+1 NOTE Married Anne Maguire of Gorteen at Corick on 27 January 1876, aged 32, son of Edward McEnroe, deceased (image read)
+1 NOTE Aged 69 at Tonyin in 1911, in the house beside Bernard McEnroe's, with his wife and three grown children, Eddie, Patrick and Bridget. They had ten children, of whom six were living (index)
+1 NOTE His wife was a widow by April 1926
+1 SOUR
+2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
+1 SOUR
+2 TITL Census of Ireland 1911, Tonyin, Co. Cavan, house 11 (index): James McEnroe, 69, and Anne, 59, with sons Eddie and Patrick and daughter Bridget
+2 NOTE https://api-census.nationalarchives.ie/census/query?townland=Tonyin&county=Cavan&census_year=1911&limit=100
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 FAMC @F1548@
+1 FAMS @F1549@
+0 @I3091@ INDI
+1 NAME Anne /Maguire/
+1 SEX F
+1 BIRT
+2 DATE ABT 1852
+1 DEAT
+2 DATE AFT APR 1926
+1 NOTE Of Gorteen when she married James McEnroe at Corick on 27 January 1876 (image read)
+1 NOTE A widow of 73 in April 1926, living with her son Edward at Tonyin. The form gives her birthplace as Gorteen (household form read)
+1 SOUR
+2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 FAMS @F1549@
+0 @I3092@ INDI
+1 NAME Edward /McEnroe/
+1 SEX M
+1 BIRT
+2 DATE ABT 1880
+1 DEAT
+2 DATE 2 AUG 1943
+1 NOTE Son of James McEnroe and Anne Maguire. He was Eddie, 30, at home at Tonyin in 1911
+1 NOTE Married Bridget McDonnell of Dromod, Co. Monaghan, at Latton on 15 June 1920. He signed the register as Eddy McEnroe, and a Philip Brady was a witness (image read)
+1 NOTE In April 1926 he was 45, a farm labourer with six acres of his own, living with his wife, his mother and four small children (household form read)
+1 NOTE Died at Tunnyinn on 2 August 1943, aged 66 by the register. His son Bernard reported it (image read)
+1 SOUR
+2 TITL Census of Ireland 1911, Tonyin, Co. Cavan, house 11 (index): James McEnroe, 69, and Anne, 59, with sons Eddie and Patrick and daughter Bridget
+2 NOTE https://api-census.nationalarchives.ie/census/query?townland=Tonyin&county=Cavan&census_year=1911&limit=100
+1 SOUR
+2 TITL Civil marriage register, Ballybay district, Castleblayney, entry 151, 15 June 1920: Edward McEnroe, son of James McEnroe, farmer, and Bridget McDonnell of Dromod, daughter of Bernard McDonnell, at Latton (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1920/09257/5351139.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 SOUR
+2 TITL Civil death register, Tullyvin district, Cavan, entry 146: Edward McEnroe, married, 66, farmer, died 2 August 1943 at Tunnyinn; his son Bernard reported it (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1943/04659/4239788.pdf
+1 FAMC @F1549@
+1 FAMS @F1550@
+0 @I3093@ INDI
+1 NAME Bridget /McDonnell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1898
+1 DEAT
+2 DATE 19 DEC 1949
+1 NOTE Daughter of Bernard McDonnell, farmer. She was a servant, of Dromod, when she married Edward McEnroe in June 1920, and she signed her name McDonald (image read)
+1 NOTE Died a widow at Tunnyinn on 19 December 1949, aged 49 by the register. Her daughter Eileen reported it (image read)
+1 SOUR
+2 TITL Civil marriage register, Ballybay district, Castleblayney, entry 151, 15 June 1920: Edward McEnroe, son of James McEnroe, farmer, and Bridget McDonnell of Dromod, daughter of Bernard McDonnell, at Latton (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1920/09257/5351139.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 SOUR
+2 TITL Civil death register, Tullyvin district, Cavan, entry 468: Bridget McEnroe, widow, 49, died 19 December 1949 at Tunnyinn; her daughter Eileen reported it (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1950/04530/4193583.pdf
+1 FAMS @F1550@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -47422,6 +47546,7 @@
 1 WIFE @I87@
 1 CHIL @I1441@
 1 CHIL @I2619@
+1 CHIL @I3089@
 0 @F778@ FAM
 1 HUSB @I85@
 1 CHIL @I1442@
@@ -50439,9 +50564,6 @@
 1 CHIL @I2919@
 1 CHIL @I2920@
 1 CHIL @I2921@
-0 @F1516@ FAM
-1 HUSB @I2934@
-1 CHIL @I2938@
 0 @F1517@ FAM
 1 HUSB @I2938@
 1 WIFE @I2939@
@@ -50608,4 +50730,19 @@
 1 MARR
 2 DATE 16 SEP 1895
 2 PLAC Moynalty, Co. Meath
+0 @F1548@ FAM
+1 HUSB @I3089@
+1 CHIL @I3090@
+0 @F1549@ FAM
+1 HUSB @I3090@
+1 WIFE @I3091@
+1 MARR
+2 DATE 27 JAN 1876
+1 CHIL @I3092@
+0 @F1550@ FAM
+1 HUSB @I3092@
+1 WIFE @I3093@
+1 MARR
+2 DATE 15 JUN 1920
+1 CHIL @I2938@
 0 TRLR
