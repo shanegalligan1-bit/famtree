@@ -1305,6 +1305,10 @@ body.heroj #jn-open,body.hasme #br-open1,body.hasme #tell-open1{display:none}.dr
 #q-rest[hidden],#q-more[hidden]{display:none}#q-more{margin:0 0 24px}
 .drawer details.more2{margin-top:10px;border-top:1px solid var(--rule)}.drawer details.more2 summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:.95rem}
 @media(max-width:700px){.welcome .welcome-act select{flex:1 1 100%!important;width:100%}.welcome .welcome-act .btn{background:none;color:var(--accent);box-shadow:none;border-color:transparent;padding:4px}#hero{flex-direction:column-reverse;align-items:stretch;gap:14px;padding:18px 16px}#hero .hp{flex:none}#hero .hp img,#hero .hp.r img{height:96px}#hero .hl{font-size:1.06rem;margin:6px 0 14px}#hero .big{width:100%}}
+.more3{display:block;margin:12px auto 24px;min-height:44px}.more3[hidden],#plist.few>:nth-child(n+7),.upday li[hidden]{display:none}
+.upday li.long .uptx{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.upday li .lk{padding:6px 0;min-height:32px}
+#ptable+*{margin-top:0}.pfind+.chips{margin:0 0 14px}
+@media(max-width:700px){#ptable,#ptable tbody{display:block}#ptable thead{display:none}#ptable tr{display:block;padding:12px 2px;border-bottom:1px solid var(--rule)}#ptable tr[hidden]{display:none}#ptable td{display:inline;padding:0;border:0;color:var(--muted);font-size:.92rem}#ptable td.n{display:block;color:var(--fg);font-size:1.05rem;font-weight:600;margin-bottom:2px}#ptable td:nth-child(2)::before{content:"Born "}#ptable td:nth-child(3)::before{content:"Died "}#ptable td:nth-child(2):not(.none)+td::before{content:" · Died "}#ptable td:nth-child(4){display:block}#ptable td:nth-child(n+5),#ptable td.none{display:none}}
 /* /VISITOR-CSS */
 
 </style>
@@ -1371,7 +1375,7 @@ body.heroj #jn-open,body.hasme #br-open1,body.hasme #tell-open1{display:none}.dr
 
 <section class="view" id="view-family" hidden>
   <h2>Family today</h2>
-  <p class="sub">Everyone descended from Tom &amp; Gretta Galligan, Jimmy &amp; Bridget McCormack, and John &amp; Laura Shine. Click a person to see details or add a birthday or birthplace.</p>
+  <p class="sub">Everyone descended from Tom &amp; Gretta Galligan, Jimmy &amp; Bridget McCormack, and John &amp; Laura Shine. Tap anyone to see more, or to add a birthday or birthplace.</p>
   <div class="layout">
     <div>
       <div class="toolbar"><button id="fzin" aria-label="Zoom in">＋</button><button id="fzout" aria-label="Zoom out">－</button><button id="fzfit">Fit</button><span class="eyebrow" id="fzlvl">100%</span></div>
@@ -8148,17 +8152,17 @@ function initMap(){if(map||!window.L)return;map=L.map('map',{scrollWheelZoom:fal
  [[1901,'Census: James and Rose Galligan at Cuttragh with James (15); Andrew and Maria McCormick at Ballynacree','Galligan'],[1911,'Census: James Galligan (25) still single at Cuttragh; Andrew McCormick a widower at Ballynacree','Galligan'],[1926,'Census: James McCormack with seven children at Hammondstown, Jimmy aged 11','McCormack']].forEach(([y,t,l])=>evs.push({y,line:l,t,census:true}));
  HISTORY.forEach(([y,t])=>evs.push({y,t,hist:true}));
  evs.sort((a,b)=>a.y-b.y);
- const chips=document.getElementById('tlchips'),tl=document.getElementById('tl');let filt='mine',early=false,shown=80;
+ const chips=document.getElementById('tlchips'),tl=document.getElementById('tl');let filt='mine',early=false,shown=20;
  const btn=(t,fn,cls)=>{const b=document.createElement('button');b.type='button';b.textContent=t;if(cls)b.className=cls;b.addEventListener('click',fn);return b};
  function mine(){const s=new Set(),q=[myPerson||'shane'];while(q.length){const k=q.pop();if(s.has(k)||!P[k])continue;s.add(k);P[k].par.forEach(x=>q.push(x))}return s}
- function render(){chips.innerHTML='';[['mine',myPerson?'Your line':'Shane’s line'],['Galligan','Galligan'],['McCormack','McCormack'],['All','Everyone']].forEach(([k,t])=>{const b=btn(t,()=>{filt=k;shown=80;early=false;render()});b.setAttribute('aria-pressed',k===filt);chips.appendChild(b)});
+ function render(){chips.innerHTML='';[['mine',myPerson?'Your line':'Shane’s line'],['Galligan','Galligan'],['McCormack','McCormack'],['All','Everyone']].forEach(([k,t])=>{const b=btn(t,()=>{filt=k;shown=20;early=false;render()});b.setAttribute('aria-pressed',k===filt);chips.appendChild(b)});
   const own=filt==='mine'?mine():null,ok=e=>filt==='All'||(own?!!e.id&&own.has(e.id):(e.line||'').includes(filt)||(filt==='Galligan'&&/Smith|Brady/.test(e.line||''))||(filt==='McCormack'&&/Gilsenan/.test(e.line||'')));
   const fam=evs.filter(e=>!e.hist&&ok(e)),old=fam.filter(e=>e.y<1800).length,from=early?-9999:1800;
   const L=evs.filter(e=>e.y>=from&&(e.hist||ok(e)));tl.innerHTML='';
-  if(old)tl.appendChild(btn(early?'Start from 1800 again':`Show ${old} earlier event${old===1?'':'s'}, before 1800`,()=>{early=!early;shown=80;render()},'btn ghost sm tlmore'));
+  if(old)tl.appendChild(btn(early?'Start from 1800 again':`Show ${old} earlier event${old===1?'':'s'}, before 1800`,()=>{early=!early;shown=20;render()},'btn ghost sm tlmore'));
   L.slice(0,shown).forEach(e=>{const d=document.createElement('div');d.className='ev'+(e.hist?' hist':'');d.innerHTML=`<span class="yr">${e.y}</span>`;const s=document.createElement('span');if(e.id){s.className='who';s.textContent=e.t;s.addEventListener('click',()=>goTo(e.id))}else s.textContent=e.t;d.appendChild(s);tl.appendChild(d)});
   if(L.length>shown)tl.appendChild(btn(`Show more (${L.length-shown} left)`,()=>{shown+=80;render()},'btn ghost sm tlmore'))}
- window.tlFor=()=>{shown=80;early=false;render()};render();}
+ window.tlFor=()=>{shown=20;early=false;render()};render();}
 
 // ---------- MYSTERIES (headline open problems) ----------
 const MYST=[
@@ -9549,8 +9553,54 @@ const openRest=v=>{rest.hidden=!v;restb.hidden=v};restb.onclick=()=>openRest(tru
 {const a=openContribute;openContribute=function(){openRest(true);const r=a.apply(this,arguments),h=document.getElementById('file-hint');if(COPY&&!canWrite&&h&&arguments[1]==='doc')h.replaceChildren('To send a photo, ',liveLink(P[arguments[0]]?arguments[0]:'tom','open the family’s live page','lk'),'.');return r};const b=setMe;setMe=function(){const r=b.apply(this,arguments);try{drawHero();drawAsk()}catch(e){console.error('hero',e)}return r}}
 let jn=false;new MutationObserver(()=>{const on=document.body.classList.contains('jn-on');if(jn&&!on&&myPerson){put('gt-journeyed',myPerson);drawHero()}jn=on}).observe(document.body,{attributes:true,attributeFilter:['class']});
 document.querySelector('nav.tabs button[data-view="questions"]').addEventListener('click',()=>{if(!ask.querySelector('.sentbox'))drawAsk()});
+// ---- finding a person: forgives spelling and accents, and knows "granny", a place or a year ----
+const ALIAS={jim:'james',jimmy:'james',jamie:'james',tom:'thomas',tommy:'thomas',bill:'william',billy:'william',willie:'william',will:'william',paddy:'patrick',pat:'patrick',packie:'patrick',kate:'catherine',cathy:'catherine',kathleen:'catherine',katherine:'catherine',kathy:'catherine',maggie:'margaret',peg:'margaret',peggy:'margaret',lizzie:'elizabeth',bessie:'elizabeth',liz:'elizabeth',nora:'honora',jack:'john',sean:'john',johnny:'john',mick:'michael',mike:'michael',biddy:'bridget',bridie:'bridget',breda:'bridget',brigid:'bridget',delia:'bridget',molly:'mary',maire:'mary',ned:'edward',ted:'edward',seamus:'james',liam:'william',joe:'joseph',frank:'francis',dan:'daniel',annie:'anne',nan:'anne',chris:'christopher',christy:'christopher',barney:'bernard',dick:'richard',bob:'robert',charlie:'charles',sam:'samuel'};
+const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'`]/g,'').replace(/\b(mc|mac|o)\s+(?=[a-z]{3})/g,'$1').replace(/[^a-z0-9]+/g,' ').trim();
+const INDEX={};const ix=id=>{const p=P[id],s=p.n+'|'+p.pl+p.b+p.d;let e=INDEX[id];if(!e||e.s!==s)e=INDEX[id]={s,n:fold(p.n).split(' '),pl:fold(p.pl).split(' '),y:[p.b,p.d].join(' ').match(/\d{3,4}/g)||[]};return e};
+function near(a,b,max){if(Math.abs(a.length-b.length)>max)return false;let r1=null,r=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++){n[j]=Math.min(r[j]+1,n[j-1]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])n[j]=Math.min(n[j],r1[j-2]+1)}r1=r;r=n}return r[b.length]<=max}
+// 0 name starts so, 1 inside a name, 2 another form of the name, 3 place or year, 5 nearly spelled so; -1 no match
+function fit(w,e){if(e.n.some(x=>x.startsWith(w)))return 0;if(/^\d+$/.test(w))return w.length>2&&e.y.some(y=>y.startsWith(w))?3:-1;if(w.length>2&&e.n.some(x=>x.includes(w)))return 1;
+  const f=ALIAS[w]||w;if(e.n.some(x=>x===f||(ALIAS[x]||x)===f))return 2;if(w.length>2&&e.pl.some(x=>x.startsWith(w)))return 3;
+  if(w.length>3){const m=w.length>6?2:1;if(e.n.some(x=>x.length>3&&x[0]===w[0]&&near(w,x,m)))return 5}return -1}
+const KINWORD=[[/^(granny|gran|nana|nan|nanny|grandma|grandmother|grandmothers)$/,'grandmother'],[/^(granda|grandad|granddad|grandpa|grandfather|grandfathers|gramps)$/,'grandfather'],[/^(grandparents?)$/,'grandmother|grandfather'],[/^(mum|mam|mammy|mom|mother|ma)$/,'mother'],[/^(dad|daddy|father|da)$/,'father'],[/^parents?$/,'mother|father'],[/^(uncles?)$/,'uncle'],[/^(aunts?|auntie|aunty)$/,'aunt'],[/^(cousins?)$/,'cousin'],[/^(brothers?)$/,'brother'],[/^(sisters?)$/,'sister'],[/^(sons?)$/,'son'],[/^(daughters?)$/,'daughter'],[/^(wife|husband|spouse|partner)$/,'wife|husband|partner']];
+function kinQuery(ws){ws=ws.filter(w=>!/^(my|the|our)$/.test(w));let g=0;while(ws.length>1&&/^(great|gt)$/.test(ws[0])){g++;ws=ws.slice(1)}if(ws.length!==1)return null;const k=KINWORD.find(([r])=>r.test(ws[0]));return k?{re:new RegExp('^your '+(g?(g===1?'(great-|1× great-)':g===2?'(great-great-|2× great-)':g+'× great-'):'((first|double first|second|half) |half-)?')+'('+k[1]+')\\b(?!’s|\'s|-in-law)'),g}:null}
+function kinHits(q){const me=myPerson,S=new Set(),up=[me];let lay=[me];for(let i=0;i<(q.g?q.g+3:3);i++){lay=lay.flatMap(x=>(P[x].par||[]).filter(y=>P[y]));lay.forEach(x=>S.add(x))}
+  const base=new Set([me,...S]);let grew=!q.g;for(let i=0;grew&&i<4;i++){grew=false;for(const id in P)if(!base.has(id)&&(P[id].par||[]).some(x=>base.has(x))){base.add(id);grew=true}}
+  [...base].forEach(x=>{S.add(x);(P[x].sp||[]).forEach(y=>P[y]&&S.add(y))});S.delete(me);return [...S].filter(id=>q.re.test(relLabel(id)))}
+function findPeople(v){const ws=fold(v).split(' ').filter(Boolean),k=kinQuery(ws);if(k&&myPerson){return {hits:kinHits(k),kin:1}}
+  if(k)return {hits:[],ask:1};
+  const yr=p=>+((String(p.b||p.d||'').match(/\d{3,4}/)||[0])[0]);let out=[];
+  for(const id in P){const e=ix(id);let s=0,ok=true,top=0;for(const w of ws){const f=fit(w,e);if(f<0){ok=false;break}s+=f;top=Math.max(top,f)}if(ok){const p=P[id];out.push({id,top,k:(top>4?100:0)+s*10+(p.st==='liv'&&isFamily(id)?0:id in pos||p.st==='liv'?1:2),y:yr(p)})}}
+  if(out.some(o=>o.top<5))out=out.filter(o=>o.top<5);out.sort((a,b)=>a.k-b.k||b.y-a.y||P[a.id].n.localeCompare(P[b.id].n));
+  return {hits:out.map(o=>o.id),close:out.length&&out[0].top>4}}
+searchList=function(v){const inp=document.getElementById('search');sBox.textContent='';if(v.trim().length<2){sBox.hidden=true;return}const r=findPeople(v);
+  const say=t=>{const m=mk('p','',t);m.setAttribute('role','status');sBox.append(m)};
+  if(r.ask)say('Choose your name at the top first, and we’ll find them for you.');
+  else if(r.close)say('Nobody spelled exactly like that. Did you mean:');
+  r.hits.slice(0,8).forEach(id=>{const p=P[id],b=mk('button');b.type='button';b.append(mk('b','',p.n),mk('span','',[relLabel(id)||roleText(id),yearsOf(p),(p.pl||'').split(/;|→/)[0].trim()].filter(Boolean).join(' · ')));b.onclick=()=>searchPick(id);sBox.append(b)});
+  if(!r.hits.length&&r.kin)say('Nobody on the tree yet fits that for you. Try a name instead.');else if(!r.hits.length&&!r.ask)say('Nobody found. Try a first name, a surname, a townland or a year, or “granny”.');else if(r.hits.length>8)say(`${num(r.hits.length-8)} more. Add another name, a place or a year to narrow it.`);
+  sBox.style.top=(inp.offsetTop+inp.offsetHeight+6)+'px';sBox.style.left=inp.offsetLeft+'px';sBox.hidden=false};
+// ---- the long pages: show a screenful, then more when asked ----
+const moreBtn=(t,f)=>{const b=mk('button','btn ghost more3',t);b.type='button';b.onclick=f;return b};
+{const inp=document.getElementById('pfind'),body=document.querySelector('#ptable tbody'),wrap=body.closest('.tscroll'),cnt=document.getElementById('pfind-n'),rows=[...body.rows].map((r,i)=>({r,id:ranked[i][0]}));let cap2=40,surname='';rows.forEach(({r})=>[...r.cells].forEach(c=>{if(c.textContent==='—')c.classList.add('none')}));
+  const sn=id=>{const n=P[id].n.replace(/\s*\([^)]*\)\s*/g,' ').split(',')[0].trim().split(' ');return fold(n[n.length-1])};rows.forEach(x=>{x.s=sn(x.id);x.f=isFamily(x.id)?0:1;x.n=fold(P[x.id].n)});const byName=[...rows].sort((a,b)=>a.f-b.f||(a.s<b.s?-1:a.s>b.s?1:0)||(a.n<b.n?-1:1));
+  // a button for each surname in the visitor's own family, nearest first
+  const chips=mk('div','chips');function drawChips(){const seen=[];(myPerson?[myPerson]:['shane','kelley']).forEach(m=>{const A=ancestors(m);[m,...Object.keys(A).filter(x=>A[x]<5).sort((a,b)=>A[a]-A[b])].forEach(x=>{const l=P[x].line;if(l&&!seen.includes(l))seen.push(l)})});
+    const L=(myPerson?seen:['Galligan','McCormack','Shine','Hopkins',...seen]).filter((l,i,a)=>a.indexOf(l)===i&&rows.some(x=>P[x.id].line===l)).slice(0,8);if(surname&&!L.includes(surname))surname='';
+    chips.replaceChildren(...L.map(l=>{const b=mk('button','',l);b.type='button';b.setAttribute('aria-pressed',String(surname===l));b.onclick=()=>{surname=surname===l?'':l;cap2=40;show();drawChips()};return b}))}
+  inp.closest('.pfind').after(chips);const more=moreBtn('',()=>{cap2+=100;show()});wrap.after(more);inp.placeholder='Name, place or year…';
+  const closeTo=()=>{const m=new Map();if(!myPerson)return m;const A=ancestors(myPerson);for(const x in A)if(A[x]<4)m.set(x,A[x]);return m};
+  function show(){const q=inp.value.trim(),C=closeTo();let L=rows;if(q){const h=findPeople(q).hits,at=new Map(h.map((x,i)=>[x,i]));L=rows.filter(x=>at.has(x.id)).sort((a,b)=>at.get(a.id)-at.get(b.id))}
+    else L=[...byName].sort((a,b)=>(C.get(a.id)??9)-(C.get(b.id)??9));
+    if(surname)L=L.filter(x=>P[x.id].line===surname);const n=L.length;body.replaceChildren(...L.slice(0,cap2).map(x=>{x.r.hidden=false;return x.r}));cnt.textContent=num(n)+(n===1?' person':' people');more.hidden=n<=cap2;more.textContent=`Show more (${num(n-cap2)} left)`}
+  inp.addEventListener('input',()=>{cap2=40;show()});document.querySelector('nav.tabs button[data-view="people"]').addEventListener('click',()=>{drawChips();show()});body.replaceChildren()}
+{const days=[...document.querySelectorAll('#uplist .upday')],KEEP=4;days.forEach((d,i)=>{const L=[...d.querySelectorAll('li')];
+   L.forEach(li=>{const t=li.textContent;if(t.length<240)return;li.classList.add('long');const b=mk('button','lk','Read more');b.type='button';b.onclick=()=>{li.classList.remove('long');b.remove()};const s=mk('div','uptx');s.append(...li.childNodes);li.append(s,b)});
+   const rest=L.slice(i?2:KEEP);if(rest.length){rest.forEach(x=>x.hidden=true);d.append(moreBtn(`Show ${rest.length} more from ${d.querySelector('h3').textContent.replace(/ \d{4}$/,'')}`,e=>{rest.forEach(x=>x.hidden=false);e.target.remove()}))}})}
+{const pl=document.getElementById('plist');let b=null;const all=()=>{pl.classList.remove('few');if(b)b.remove()};
+ document.querySelector('nav.tabs button[data-view="explore"]').addEventListener('click',()=>{if(b||pl.children.length<9)return;pl.classList.add('few');b=moreBtn(`Show all ${pl.children.length} places`,all);pl.after(b)});document.getElementById('mapMine').addEventListener('click',all)}
 drawHero();drawAsk();
-window.VISITOR={kin,wow,times,asks,placeText,WOW};
+window.VISITOR={findPeople,kin,wow,times,asks,placeText,WOW};
 }
 /* /VISITOR-JS */
 
