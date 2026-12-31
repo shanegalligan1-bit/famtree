@@ -7988,7 +7988,7 @@ let DBN=null, ASSETS=null, USER=null, canWrite=false;
 Object.entries(P).sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const o=document.createElement('option');o.value=id;o.textContent=p.n;cperson.appendChild(o)});
 const oNone=document.createElement('option');oNone.value='';oNone.textContent='— not about one person —';cperson.prepend(oNone);cperson.value='';
 // where relatives' photos go: the web address of the script in site-tools/photo-inbox. Empty means none is set up, and the form asks how to reach them instead.
-const PHOTO_URL='';
+const PHOTO_URL='https://script.google.com/macros/s/AKfycbzwFag_aFWYScPP5hQ7PeXW-j-ZD8ZVDVTq2mcKmOTVFd-8-wZtEgnYXXY0MnKQwR9X/exec';
 async function photoData(f){if(f.type==='application/pdf'){if(f.size>6e6)throw new Error(f.name+' is over 6 MB');return new Uint8Array(await f.arrayBuffer())}
   const u=URL.createObjectURL(f);try{const im=new Image();im.src=u;try{await im.decode()}catch(e){throw new Error(f.name+' is not a picture this browser can open')}
     const k=Math.min(1,2400/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
