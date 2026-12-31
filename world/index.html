@@ -714,7 +714,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:.85rem;border-top:1px so
 .why{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}@media(max-width:860px){.why{grid-template-columns:1fr}}
 .fact{padding:14px 0;border-bottom:1px solid var(--rule)}.fact b{display:block}.fact span{color:var(--muted);font-size:.92rem}
 </style></head><body>
-<header><div class="wrap"><a class="brand" href="./">fam<b>tree</b></a><nav><a href="../">Family tree</a><a href="#mapsec">Map</a><a href="#connect">How are we related?</a><a href="#why">Why everyone is related</a><a href="#bring">Bring your tree</a><a href="#families">Families</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="./">fam<b>tree</b></a><nav><a href="../">Family tree</a><a href="#mapsec">Map</a><a href="#connect">How are we related?</a><a href="joins.html">Where we join</a><a href="#why">Why everyone is related</a><a href="#bring">Bring your tree</a><a href="#families">Families</a></nav></div></header>
 
 <div class="wrap hero">
   <div><div class="eyebrow">A living map of how we are all connected</div>
@@ -730,6 +730,9 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:.85rem;border-top:1px so
 <section id="connect"><div class="wrap"><div class="eyebrow">The finder</div><h2>How are any two of us related?</h2><p class="sub">Pick two people from any families on famtree. The finder walks both trees to their nearest shared ancestor — or the marriage that joins two families — and names the relationship. As more families arrive, more pairs connect.</p>
   <div class="card"><div class="pick"><select id="relA" aria-label="First person"></select><span class="eyebrow" style="text-align:center">and</span><select id="relB" aria-label="Second person"></select></div>
     <div class="ans" id="relAns">—</div><div class="path" id="relPath"></div><p class="note" id="relNote"></p></div></div></section>
+
+<section id="joins"><div class="wrap"><div class="eyebrow">Other trees</div><h2>Where we join the world's shared tree</h2><p class="sub">WikiTree is one family tree that volunteers build together, and more than 41 million people in it are already connected. We have matched nine of our ancestors to their pages there, one by one, and we say how sure we are of each.</p>
+  <a class="btn primary" href="joins.html">See where we join</a></div></section>
 
 <section id="why"><div class="wrap"><div class="eyebrow">The maths</div><h2>Why everyone is related</h2><p class="sub">Not a sentiment — arithmetic. Your ancestors double every generation; the world's population does not. Drag the slider.</p>
   <div class="why"><div class="card"><label for="gens" class="eyebrow">Generations back: <span id="gens-n">10</span> · around the year <span id="gens-y">1725</span></label><input id="gens" type="range" min="1" max="40" value="10">
