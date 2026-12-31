@@ -22097,11 +22097,11 @@
 1 DEAT
 2 DATE 1900
 1 NOTE Places, from the shared tree and not yet checked: born at Mount Penn, Berks, Pennsylvania; died at Harlan, Nebraska
-1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
+1 NOTE First found in the FamilySearch shared family tree, compiled by other researchers. The records below back his family
 1 NOTE Tree dates: 1815–1900
 1 NOTE Born 23 December 1815, son of Nathan and Diana (Dennis) Heacock; married Rebecca Thomas near Salem, Ohio, on 19 September 1838, then Hannah Ann Passmore in 1846 (1925 genealogy, page read)
-1 NOTE A published Quaker genealogy, not an original record, so this stays a lead, though a good one
-1 NOTE He and his wife Hannah Ann, of Mahoning County, Ohio, sold land to William H. Linton of Bucks County, Pennsylvania, on 27 April 1852. This is an original record of the second marriage given in the Quaker genealogy
+1 NOTE The census backs it: in 1850 Milton's house holds Sarah, 10, Anne E, 9, and Ephraim, 8 (index), and in 1900 he is named as the father of Sarah J Passmore in Harlan County, Nebraska (index)
+1 NOTE His son Alfred's 1876 marriage names Milton Heacock and Hannah A. Passmore as parents (index)
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Robert Clarence Cline and Alice Evelyn Ransdell (LC5R-VXY), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/landscape/LC5R-VXY
@@ -22114,8 +22114,21 @@
 1 SOUR
 2 TITL Columbiana County, Ohio, deed of 27 April 1852: Milton Heacock and his wife Hannah Ann, of Mahoning County, to William H. Linton of Bucks County, Pennsylvania (transcript read)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9K5-D99X-3
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL 1900 US census, Scandinavia Township, Harlan County, Nebraska: Milton Heacock, father of Sarah J Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-Z8X
+1 SOUR
+2 TITL Nebraska marriages: Alford C. Heacock, son of Milton Heacock and Hannah A. Passmore, and Lauretta Shreve, 14 Sep 1876 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-D5X
 1 FAMS @F874@
 1 FAMC @F881@
+1 FAMS @F1469@
 0 @I1654@ INDI
 1 NAME Rebecca /Thomas/
 1 SEX F
@@ -36718,6 +36731,1187 @@
 2 TITL rip.ie death notice, Bernadette (Berna) Gargan (née Droney), Newcastle, Moynalty, Co. Meath — died 10 Nov 2013 at her residence; funeral Mass St Mary's Church, Newcastle; burial Moynalty Cemetery
 2 NOTE https://rip.ie/death-notice/bernadette-berna-gargan-meath-moynalty-198765
 1 FAMC @F1462@
+0 @I2655@ INDI
+1 NAME Hannah Ann /Passmore/
+1 SEX F
+1 BIRT
+2 DATE ABT 1826
+2 PLAC Pennsylvania
+1 NOTE Married Milton Heacock in 1846 (1925 Quaker genealogy)
+1 NOTE In Milton's house in 1850, aged 24, and in 1860 as Ann, 34
+1 NOTE Named as Hannah A. Passmore, mother of Alfred, on his 1876 marriage
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL Nebraska marriages: Alford C. Heacock, son of Milton Heacock and Hannah A. Passmore, and Lauretta Shreve, 14 Sep 1876 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-D5X
+1 FAMS @F1469@
+0 @I2656@ INDI
+1 NAME Sarah Jane /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Ohio
+1 NOTE In Milton's house in 1850, aged 10, beside Ann Eliza, 9
+1 NOTE Married George W Passmore in Jennings County, Indiana (licence 22 December 1856)
+1 NOTE In 1900 her father Milton, 84, was living with her in Harlan County, Nebraska
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 SOUR
+2 TITL Indiana marriages: Sarah Jane Heacock and George W Passmore, Jennings County, licence 22 Dec 1856 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KMCW-NZK
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: George W. Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQP
+1 SOUR
+2 TITL 1900 US census, Scandinavia Township, Harlan County, Nebraska: Milton Heacock, father of Sarah J Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-Z8X
+1 FAMC @F874@
+1 FAMS @F1463@
+0 @I2657@ INDI
+1 NAME George W /Passmore/
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1834
+2 PLAC Pennsylvania
+1 DEAT
+2 DATE 26 NOV 1906
+1 NOTE Farmer in Harlan County, Nebraska, in 1880
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Indiana marriages: Sarah Jane Heacock and George W Passmore, Jennings County, licence 22 Dec 1856 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KMCW-NZK
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: George W. Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQP
+1 SOUR
+2 TITL Find a Grave index: George W Passmore, Freewater Cemetery, Ragan, Nebraska
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5RDD
+1 FAMS @F1463@
+0 @I2658@ INDI
+1 NAME Rebecca E /Passmore/
+1 SEX F
+1 BIRT
+2 DATE 1857
+2 PLAC Jennings County, Indiana
+1 NOTE Rebecca Passmore, 12, is with George and Sarah in 1870
+1 NOTE Rebecca E, wife of William Ransdell, born in Indiana in November 1857, lived near the Passmores in Harlan County in 1900
+1 NOTE The two are very probably the same woman, but no record found yet gives Mrs Ransdell's maiden name
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1870 US census, Bigger Township, Jennings County, Indiana: George and Sarah Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXF9-1SD
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 FAMC @F1463@
+1 FAMS @F1464@
+0 @I2659@ INDI
+1 NAME William F /Ransdell/
+1 SEX M
+1 BIRT
+2 PLAC Harlan County, Nebraska
+1 NOTE Farming family in Antelope Township, Harlan County, in 1900 and 1910
+1 NOTE He has the same surname as Ann Eliza’s husband Benjamin. How the two were related is not proved
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 FAMS @F1464@
+0 @I2660@ INDI
+1 NAME Cora /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE 1882
+2 PLAC Ragan, Harlan County, Nebraska
+1 NOTE At home in 1900 and 1910
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 FAMC @F1464@
+0 @I2661@ INDI
+1 NAME Wilmer /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1884
+2 PLAC Ragan, Harlan County, Nebraska
+1 NOTE At home in 1900 and 1910
+1 NOTE Farmed in Scandinavia Township, Harlan County, with his wife Florence Perkins; there in 1920, 1930 and 1950
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 SOUR
+2 TITL 1950 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6F7Y-WSPW
+1 FAMC @F1464@
+1 FAMS @F1465@
+0 @I2662@ INDI
+1 NAME Florence Elizabeth /Perkins/
+1 SEX F
+1 BIRT
+2 PLAC Ragan, Harlan County, Nebraska
+1 NOTE Named as the mother in her children’s Social Security files and marriages
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 SOUR
+2 TITL Social Security file: Clinton Harold Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWC-ZB8F
+1 FAMS @F1465@
+0 @I2663@ INDI
+1 NAME Lula /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1886
+2 PLAC Ragan, Harlan County, Nebraska
+1 NOTE Lola in the 1900 census; the birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 FAMC @F1464@
+0 @I2664@ INDI
+1 NAME Ethel /Ransdell/
+1 SEX F
+1 BIRT
+2 PLAC Ragan, Harlan County, Nebraska
+1 NOTE At home in 1900 and 1910
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 FAMC @F1464@
+0 @I2665@ INDI
+1 NAME Clinton Harold /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE 21 JUN 1918
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 28 APR 1998
+1 NOTE His Social Security file names his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Clinton Harold Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWC-ZB8F
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 FAMC @F1465@
+0 @I2666@ INDI
+1 NAME Grace Ethel /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE 22 APR 1921
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 29 MAR 1998
+1 NOTE Her Social Security file names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Grace Ethel Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KW7-2WRZ
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 FAMC @F1465@
+0 @I2667@ INDI
+1 NAME Alice Marguerite /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE 14 DEC 1926
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 25 DEC 2011
+1 NOTE At home in 1930
+1 NOTE Dates from her death notice of December 2011
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 FAMC @F1465@
+0 @I2668@ INDI
+1 NAME Vivian Leomi /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1929
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 1986
+1 NOTE Her Social Security file names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Vivian Leomi Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWQ-V27L
+1 SOUR
+2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
+1 FAMC @F1465@
+0 @I2669@ INDI
+1 NAME George William /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE 2 JAN 1931
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 30 APR 2005
+1 NOTE His Social Security file names his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: George William Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWW-J83M
+1 SOUR
+2 TITL 1950 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6F7Y-WSPW
+1 FAMC @F1465@
+0 @I2670@ INDI
+1 NAME Harvey Milton /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE 13 DEC 1934
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 14 JUL 2020
+1 NOTE At home in 1950
+1 NOTE Dates from his death notice of July 2020
+1 NOTE His middle name is that of his great-great-grandfather, Milton Heacock
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1950 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6F7Y-WSPW
+1 FAMC @F1465@
+0 @I2671@ INDI
+1 NAME Martha /Passmore/
+1 SEX F
+1 BIRT
+2 DATE ABT 1863
+2 PLAC Jennings County, Indiana
+1 NOTE With her parents in 1870, 1880 and 1900
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1870 US census, Bigger Township, Jennings County, Indiana: George and Sarah Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXF9-1SD
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: George W. Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQP
+1 FAMC @F1463@
+0 @I2672@ INDI
+1 NAME Harlem /Passmore/
+1 SEX M
+1 BIRT
+2 DATE ABT 1870
+2 PLAC Jennings County, Indiana
+1 NOTE A baby in the house in 1870. He is not there in 1880
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1870 US census, Bigger Township, Jennings County, Indiana: George and Sarah Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXF9-1SD
+1 FAMC @F1463@
+0 @I2673@ INDI
+1 NAME Minnie Frances /Passmore/
+1 SEX F
+1 BIRT
+2 DATE ABT 1876
+2 PLAC Harlan County, Nebraska
+1 DEAT
+2 DATE 4 OCT 1937
+1 NOTE With her parents in 1880
+1 NOTE Married William W. Nichols in Harlan County, Nebraska, on 4 March 1896
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: George W. Passmore (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQP
+1 SOUR
+2 TITL Nebraska marriages: William W. Nichols and Minnie Passmore, Harlan County, 4 Mar 1896 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X58C-85C
+1 SOUR
+2 TITL 1900 US census, Goodland, Sherman County, Kansas: W W and Minnie Nichols (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MMY5-ZS9
+1 SOUR
+2 TITL San Francisco County records: Minnie Nichols, died 4 Oct 1937 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QKD4-RHFQ
+1 FAMC @F1463@
+1 FAMS @F1466@
+0 @I2674@ INDI
+1 NAME William Webster /Nichols/
+1 SEX M
+1 BIRT
+2 PLAC Goodland, Kansas
+1 NOTE Webb W Nichols at Santa Cruz in 1930
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: William W. Nichols and Minnie Passmore, Harlan County, 4 Mar 1896 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X58C-85C
+1 SOUR
+2 TITL 1900 US census, Goodland, Sherman County, Kansas: W W and Minnie Nichols (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MMY5-ZS9
+1 FAMS @F1466@
+0 @I2675@ INDI
+1 NAME George W /Nichols/
+1 SEX M
+1 BIRT
+2 DATE ABT 1897
+2 PLAC Goodland, Sherman County, Kansas
+1 NOTE With his parents in 1900. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Goodland, Sherman County, Kansas: W W and Minnie Nichols (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MMY5-ZS9
+1 FAMC @F1466@
+0 @I2676@ INDI
+1 NAME Iva E /Nichols/
+1 SEX F
+1 BIRT
+2 DATE ABT 1899
+2 PLAC Goodland, Sherman County, Kansas
+1 NOTE Written Ivey in the 1900 census. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Goodland, Sherman County, Kansas: W W and Minnie Nichols (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MMY5-ZS9
+1 FAMC @F1466@
+0 @I2677@ INDI
+1 NAME Ephraim Thomas /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1842
+2 PLAC Ohio
+1 NOTE In Milton's house in 1850 and 1860
+1 NOTE In Otoe County, Nebraska, with three children in 1880
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL 1880 US census, North Branch Township, Otoe County, Nebraska: Ephraim Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-P25
+1 FAMC @F874@
+1 FAMS @F1467@
+0 @I2678@ INDI
+1 NAME Ruth Van /Cleave/
+1 SEX F
+1 BIRT
+2 PLAC Indiana
+1 NOTE Named as the mother of Annie (1886) and Howard (1912) on their marriages
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: Charles E. Wilcox and Anna A. Heacock, Otoe County, 27 Jan 1886 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-5V3
+1 SOUR
+2 TITL Hawaii marriages: Howard Dalton Heacock and Fannie Roosa, Hilo, 16 Dec 1912 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2DS-MNXZ
+1 FAMS @F1467@
+0 @I2679@ INDI
+1 NAME Annie A /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Otoe County, Nebraska
+1 NOTE Married Charles E. Wilcox in Otoe County on 27 January 1886; the record names her parents
+1 NOTE In Oklahoma in 1910, Idaho in 1920 and California in 1930 and 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: Charles E. Wilcox and Anna A. Heacock, Otoe County, 27 Jan 1886 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-5V3
+1 SOUR
+2 TITL 1880 US census, North Branch Township, Otoe County, Nebraska: Ephraim Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-P25
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMC @F1467@
+1 FAMS @F1468@
+0 @I2680@ INDI
+1 NAME Charles E /Wilcox/
+1 SEX M
+1 BIRT
+2 PLAC Carney, Oklahoma
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: Charles E. Wilcox and Anna A. Heacock, Otoe County, 27 Jan 1886 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-5V3
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMS @F1468@
+0 @I2681@ INDI
+1 NAME Audrey K /Wilcox/
+1 SEX F
+1 BIRT
+2 DATE ABT 1887
+2 PLAC Carney, Lincoln County, Oklahoma
+1 NOTE With her parents in 1910. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMC @F1468@
+0 @I2682@ INDI
+1 NAME Beulah R /Wilcox/
+1 SEX F
+1 BIRT
+2 DATE ABT 1891
+2 PLAC Carney, Lincoln County, Oklahoma
+1 NOTE With her parents in 1910. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMC @F1468@
+0 @I2683@ INDI
+1 NAME Nellie M /Wilcox/
+1 SEX F
+1 BIRT
+2 DATE ABT 1894
+2 PLAC Carney, Lincoln County, Oklahoma
+1 NOTE With her parents in 1910. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMC @F1468@
+0 @I2684@ INDI
+1 NAME Mildred M /Wilcox/
+1 SEX F
+1 BIRT
+2 DATE ABT 1899
+2 PLAC Carney, Oklahoma
+1 DEAT
+2 DATE 1922
+1 NOTE With her parents in 1910
+1 NOTE Her Idaho death certificate names both parents. A newspaper notice of her death is dated 1 July 1922
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 SOUR
+2 TITL Idaho death certificate: Mildred N Rue, daughter of C E Wilcox and Anna A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FLTF-H3V
+1 FAMC @F1468@
+0 @I2685@ INDI
+1 NAME Glen E /Wilcox/
+1 SEX M
+1 BIRT
+2 DATE ABT 1906
+2 PLAC Carney, Oklahoma
+1 NOTE With his parents in 1910 and 1930. The birth year is from the shared tree, not yet checked
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Carney, Lincoln County, Oklahoma: Charles E and Anna A Wilcox (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLWM-9Q1
+1 FAMC @F1468@
+0 @I2686@ INDI
+1 NAME Ronnie E /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1872
+2 PLAC Indiana
+1 NOTE With Ephraim in 1880 and 1885
+1 NOTE Married in Jennings County, Indiana, where the index calls him Romie, son of Ephraim
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, North Branch Township, Otoe County, Nebraska: Ephraim Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-P25
+1 SOUR
+2 TITL Indiana marriages: Romie E Heacock, son of Ephraim, Jennings County (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KMCQ-DVY
+1 FAMC @F1467@
+0 @I2687@ INDI
+1 NAME Howard Dalton /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1875
+2 PLAC Otoe County, Nebraska
+1 NOTE Married Fannie Roosa at Hilo, Hawaii, on 16 December 1912; the record names both his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, North Branch Township, Otoe County, Nebraska: Ephraim Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-P25
+1 SOUR
+2 TITL Hawaii marriages: Howard Dalton Heacock and Fannie Roosa, Hilo, 16 Dec 1912 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2DS-MNXZ
+1 FAMC @F1467@
+0 @I2688@ INDI
+1 NAME Joseph L /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1846
+2 PLAC Knox Township, Columbiana County, Ohio
+1 NOTE Aged 4 in Milton's house in 1850. He is not there in 1860
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 FAMC @F1469@
+0 @I2689@ INDI
+1 NAME Josiah Wilson /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Ohio
+1 NOTE In Milton's house in 1850 and 1860. That rules out a shared tree’s death date of 1852
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1850 US census, Knox Township, Columbiana County, Ohio: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXSY-ZQB
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 FAMC @F1469@
+0 @I2690@ INDI
+1 NAME Phebe Ann /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1851
+2 PLAC Ohio
+1 NOTE Aged 9 in Milton's house in 1860
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 FAMC @F1469@
+0 @I2691@ INDI
+1 NAME Mary Annette /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1853
+2 PLAC Ohio
+1 DEAT
+2 DATE 17 FEB 1894
+1 NOTE In Milton's house in 1860
+1 NOTE At Molalla, Clackamas County, Oregon, in 1880 with her husband and three children
+1 NOTE Buried in the Friends Cemetery at Newberg, Oregon
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Roberts, Early Friends Families of Upper Bucks, 1925, p. 260: Milton Heacock and Rebecca Thomas
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DX-4LPZ
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL 1880 US census, Molalla, Clackamas County, Oregon: Halladay family (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MNCV-KZC
+1 SOUR
+2 TITL Find a Grave index: Mary Annette Heacock Halladay, Friends Cemetery, Newberg, Oregon
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVVW-TVT3
+1 FAMC @F1469@
+1 FAMS @F1470@
+0 @I2692@ INDI
+1 NAME Benjamin F /Halladay/
+1 SEX M
+1 BIRT
+2 PLAC Molalla, Clackamas County, Oregon
+1 NOTE Named as B F Halliday on his son Stephen’s marriage in 1912
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, Molalla, Clackamas County, Oregon: Halladay family (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MNCV-KZC
+1 SOUR
+2 TITL Washington marriages: Stephen C Halliday and Myrtle E Peck, Union Gap, 21 Feb 1912 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPMY-C1VZ
+1 FAMS @F1470@
+0 @I2693@ INDI
+1 NAME Harold E /Halladay/
+1 SEX M
+1 BIRT
+2 PLAC Molalla, Clackamas County, Oregon
+1 NOTE With his parents in 1880
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, Molalla, Clackamas County, Oregon: Halladay family (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MNCV-KZC
+1 FAMC @F1470@
+0 @I2694@ INDI
+1 NAME Olive Glee /Halladay/
+1 SEX F
+1 BIRT
+2 PLAC Molalla, Clackamas County, Oregon
+1 NOTE With her parents in 1880
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, Molalla, Clackamas County, Oregon: Halladay family (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MNCV-KZC
+1 FAMC @F1470@
+0 @I2695@ INDI
+1 NAME Stephen C /Halladay/
+1 SEX M
+1 BIRT
+2 DATE ABT 1880
+2 PLAC Molalla, Oregon
+1 NOTE Married Myrtle E Peck at Union Gap, Washington, on 21 February 1912; the record names both his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1880 US census, Molalla, Clackamas County, Oregon: Halladay family (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MNCV-KZC
+1 SOUR
+2 TITL Washington marriages: Stephen C Halliday and Myrtle E Peck, Union Gap, 21 Feb 1912 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPMY-C1VZ
+1 FAMC @F1470@
+0 @I2696@ INDI
+1 NAME Alfred Calvin /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 1855
+2 PLAC Jennings County, Indiana
+1 DEAT
+2 DATE 18 JUL 1936
+1 NOTE Married Lauretta Shreve in Otoe County, Nebraska, on 14 September 1876. The record names his parents as Milton Heacock and Hannah A. Passmore
+1 NOTE Buried in Kearney Cemetery, Nebraska
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: Alford C. Heacock, son of Milton Heacock and Hannah A. Passmore, and Lauretta Shreve, 14 Sep 1876 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-D5X
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 SOUR
+2 TITL Find a Grave index: Alfred Calvin Heacock, Kearney Cemetery, Nebraska
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV24-2TKB
+1 FAMC @F1469@
+1 FAMS @F1471@
+0 @I2697@ INDI
+1 NAME Lauretta /Shreve/
+1 SEX F
+1 BIRT
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: Alford C. Heacock, son of Milton Heacock and Hannah A. Passmore, and Lauretta Shreve, 14 Sep 1876 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-D5X
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 FAMS @F1471@
+0 @I2698@ INDI
+1 NAME Elsie D /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1877
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE Married William H Fisher at Kearney on 20 August 1893; the record names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: William H Fisher and Elsie Heacock, Kearney, 20 Aug 1893 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2Z2-TXRS
+1 FAMC @F1471@
+1 FAMS @F1472@
+0 @I2699@ INDI
+1 NAME William H /Fisher/
+1 SEX M
+1 BIRT
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska marriages: William H Fisher and Elsie Heacock, Kearney, 20 Aug 1893 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2Z2-TXRS
+1 FAMS @F1472@
+0 @I2700@ INDI
+1 NAME Roy Alfred /Fisher/
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1894
+2 PLAC Kearney, Buffalo County, Nebraska
+1 DEAT
+2 DATE 24 NOV 1970
+1 NOTE His Social Security file names his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Roy Alfred Fisher (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4V-5531
+1 FAMC @F1472@
+0 @I2701@ INDI
+1 NAME Bertha E /Fisher/
+1 SEX F
+1 BIRT
+2 DATE ABT 1898
+2 PLAC St Joseph, Illinois
+1 NOTE Married George E. Saunders in Wapello County, Iowa, on 24 June 1917; the record names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Iowa marriages: Bertha E. Fisher and George E. Saunders, 24 Jun 1917 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XJJ5-DHH
+1 FAMC @F1472@
+0 @I2702@ INDI
+1 NAME Hazel M /Fisher/
+1 SEX F
+1 BIRT
+2 DATE ABT 1899
+2 PLAC Woodbury County, Iowa
+1 NOTE Married Melvin C McCartney in Woodbury County, Iowa, on 10 January 1924; the record names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Iowa marriages: Hazel M Fisher and Melvin C McCartney, 10 Jan 1924 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QJDS-YB86
+1 FAMC @F1472@
+0 @I2703@ INDI
+1 NAME Clifton N /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 1879
+2 PLAC Syracuse, Nebraska
+1 DEAT
+2 DATE 29 DEC 1952
+1 NOTE His Louisiana death record names his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 SOUR
+2 TITL Louisiana deaths: Clifton N Heacock, Shreveport, 29 Dec 1952 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FS11-BFR
+1 FAMC @F1471@
+1 FAMS @F1473@
+0 @I2704@ INDI
+1 NAME Cora E /Ross/
+1 SEX F
+1 BIRT
+2 PLAC Gibbon, Buffalo County, Nebraska
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 SOUR
+2 TITL Social Security file: Morris Clifton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWH-9M7W
+1 FAMS @F1473@
+0 @I2705@ INDI
+1 NAME Royal E /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1908
+2 PLAC Gibbon, Buffalo County, Nebraska
+1 NOTE With his parents in 1920
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 FAMC @F1473@
+0 @I2706@ INDI
+1 NAME Treva J /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1910
+2 PLAC Gibbon, Buffalo County, Nebraska
+1 NOTE With her parents in 1920
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 FAMC @F1473@
+0 @I2707@ INDI
+1 NAME Doris E /Heacock/
+1 SEX F
+1 BIRT
+2 DATE ABT 1911
+2 PLAC Gibbon, Buffalo County, Nebraska
+1 NOTE With her parents in 1920
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 FAMC @F1473@
+0 @I2708@ INDI
+1 NAME Willis Alfred /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1915
+2 PLAC Kansas City, Kansas
+1 DEAT
+2 DATE 22 JUN 1952
+1 NOTE With his parents in 1920
+1 NOTE Buried in Kearney Cemetery
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 SOUR
+2 TITL Find a Grave index: Willis Alfred Heacock, Kearney Cemetery, Nebraska
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVKG-SXG2
+1 FAMC @F1473@
+0 @I2709@ INDI
+1 NAME Morris Clifton /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1917
+2 PLAC Kearney, Buffalo County, Nebraska
+1 DEAT
+2 DATE 1978
+1 NOTE His Social Security file names his parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1920 US census, Gibbon, Buffalo County, Nebraska: Clifton and Cora Heacock and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MCVD-9W5
+1 SOUR
+2 TITL Social Security file: Morris Clifton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWH-9M7W
+1 FAMC @F1473@
+0 @I2710@ INDI
+1 NAME Grace /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1884
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE With her parents in 1900
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 FAMC @F1471@
+0 @I2711@ INDI
+1 NAME Raymond /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 1888
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE With his parents in 1900
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 FAMC @F1471@
+0 @I2712@ INDI
+1 NAME Myrtle /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1891
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE With her parents in 1900
+1 NOTE Her marriage to Frederick Brown was in the papers in December 1910
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 SOUR
+2 TITL Marriage notice: Myrtle Heacock and Frederick Brown, 27 Dec 1910 (newspaper index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FNJW-BGGY
+1 FAMC @F1471@
+0 @I2713@ INDI
+1 NAME Blanche Elizabeth /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 16 JUL 1894
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE Her Social Security file names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 SOUR
+2 TITL Social Security file: Blanche Elizabeth Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWJ-JK91
+1 FAMC @F1471@
+0 @I2714@ INDI
+1 NAME Gladys /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1897
+2 PLAC Kearney, Buffalo County, Nebraska
+1 NOTE With her parents in 1900, born in Illinois
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Buda, Buffalo County, Nebraska: Alfred and Lauretta Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3BK-GTS
+1 FAMC @F1471@
+0 @I2715@ INDI
+1 NAME Mansel Elmore /Heacock/
+1 SEX M
+1 BIRT
+2 DATE ABT 1857
+2 PLAC Jennings County, Indiana
+1 NOTE Aged 2 in Milton's house in 1860, though the 1925 genealogy leaves him out
+1 NOTE In Portland, Oregon, in 1900
+1 NOTE At Fort Mills on Corregidor in the Philippines in 1910, with his wife and three of their children
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1860 US census, Bigger Township, Jennings County, Indiana: household of Milton Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M4N8-69F
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 SOUR
+2 TITL 1910 US census, Fort Mills, Corregidor, Philippines: Mansel E. and Eliza A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MRSL-FPR
+1 FAMC @F1469@
+1 FAMS @F1474@
+0 @I2716@ INDI
+1 NAME Martha Eliza /Morrin/
+1 SEX F
+1 BIRT
+2 PLAC Portland, Oregon
+1 NOTE Named on the births of Norma and Delbert
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Oregon births: Norma Heacock, Woodburn, 5 Sep 1886 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FZ5G-L2N
+1 SOUR
+2 TITL Oregon births: Delbert Valentine Heacock, Lake Oswego, 16 Oct 1888 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:HR38-GF6Z
+1 SOUR
+2 TITL 1910 US census, Fort Mills, Corregidor, Philippines: Mansel E. and Eliza A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MRSL-FPR
+1 FAMS @F1474@
+0 @I2717@ INDI
+1 NAME Arthur Rupert /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 1885
+2 PLAC Portland, Oregon
+1 NOTE With his parents in 1900 as Arthur R
+1 NOTE Father of Lillian, born in Manila in 1919
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 SOUR
+2 TITL Social Security file: Lillian Roberta Heacock, born in Manila (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4H-PWTX
+1 FAMC @F1474@
+1 FAMS @F1475@
+0 @I2718@ INDI
+1 NAME Marie Delia /Roy/
+1 SEX F
+1 BIRT
+2 PLAC Manila, Philippines
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Lillian Roberta Heacock, born in Manila (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4H-PWTX
+1 FAMS @F1475@
+0 @I2719@ INDI
+1 NAME Lillian Roberta /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1919
+2 PLAC Manila, Philippines
+1 DEAT
+2 DATE 6 MAY 1991
+1 NOTE Born in Manila. Her Social Security file names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Lillian Roberta Heacock, born in Manila (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4H-PWTX
+1 FAMC @F1475@
+0 @I2720@ INDI
+1 NAME Norma Juanita /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1886
+2 PLAC Woodburn, then Portland, Oregon
+1 NOTE Her birth record names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Oregon births: Norma Heacock, Woodburn, 5 Sep 1886 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FZ5G-L2N
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 FAMC @F1474@
+0 @I2721@ INDI
+1 NAME Delbert Valentine /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1888
+2 PLAC Lake Oswego, Oregon
+1 NOTE His birth record names his parents
+1 NOTE On Corregidor with them in 1910, and at Centralia, Washington, when Jeanne was born in 1915
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Oregon births: Delbert Valentine Heacock, Lake Oswego, 16 Oct 1888 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:HR38-GF6Z
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 SOUR
+2 TITL 1910 US census, Fort Mills, Corregidor, Philippines: Mansel E. and Eliza A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MRSL-FPR
+1 FAMC @F1474@
+1 FAMS @F1476@
+0 @I2722@ INDI
+1 NAME Maude Anna /Compton/
+1 SEX F
+1 BIRT
+2 PLAC Centralia, Lewis County, Washington
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Jeanne Virginia Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWB-HLMD
+1 FAMS @F1476@
+0 @I2723@ INDI
+1 NAME Jeanne Virginia /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1 MAY 1915
+2 PLAC Centralia, Lewis County, Washington
+1 DEAT
+2 DATE 11 FEB 2007
+1 NOTE Her Social Security file names her parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file: Jeanne Virginia Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWB-HLMD
+1 FAMC @F1476@
+0 @I2724@ INDI
+1 NAME Rodney E /Heacock/
+1 SEX M
+1 BIRT
+2 DATE 1890
+2 PLAC Portland, Oregon
+1 NOTE With his parents in 1900
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 FAMC @F1474@
+0 @I2725@ INDI
+1 NAME Lona I /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1896
+2 PLAC Portland, Oregon
+1 NOTE With her parents in Portland in 1900 and on Corregidor in 1910
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 SOUR
+2 TITL 1910 US census, Fort Mills, Corregidor, Philippines: Mansel E. and Eliza A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MRSL-FPR
+1 FAMC @F1474@
+0 @I2726@ INDI
+1 NAME Sylverna M /Heacock/
+1 SEX F
+1 BIRT
+2 DATE 1900
+2 PLAC Portland, Oregon
+1 NOTE With her parents in Portland in 1900 and on Corregidor in 1910
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Portland, Multnomah County, Oregon: Mansell and Eliza Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSD2-86Y
+1 SOUR
+2 TITL 1910 US census, Fort Mills, Corregidor, Philippines: Mansel E. and Eliza A Heacock (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MRSL-FPR
+1 FAMC @F1474@
+0 @I2727@ INDI
+1 NAME Edgar /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1862
+2 PLAC Indiana
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read)
+1 NOTE Very probably the Edward Ransdell, 48, in Herbert’s house at Antelope, Oregon, in 1910
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 SOUR
+2 TITL 1910 US census, Antelope, Wasco County, Oregon, ED 296, image 5 of 10, lines 18–22: Herb Ransdell 35, Mittie 25, Blanch 5, Alice 3, Edward Ransdell 48 (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MLBM-5ZP
+1 FAMC @F838@
+0 @I2728@ INDI
+1 NAME Cordelia /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1864
+2 PLAC Indiana
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read)
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 FAMC @F838@
+0 @I2729@ INDI
+1 NAME Julia /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Syracuse, Otoe County, Nebraska
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read)
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 FAMC @F838@
+0 @I2730@ INDI
+1 NAME William Major /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1869
+2 PLAC Syracuse, Otoe County, Nebraska
+1 DEAT
+2 DATE 1938
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read) as Willie, 11
+1 NOTE His Arizona death record names his parents as Benj T. Ransdell and Anne Eliza Heacock (index)
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 SOUR
+2 TITL Arizona deaths: William Major Ransdell, Florence, Pinal County, 1938 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FLVP-C2H
+1 FAMC @F838@
+0 @I2731@ INDI
+1 NAME Albert Vernon /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1872
+2 PLAC Syracuse, Otoe County, Nebraska
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read) as Alvernon, 8
+1 NOTE Married Esther M Peak in Clark County, Washington, on 5 November 1942; the record names his parents as Benjamin T Ransdell and Annie L Heacock (index)
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 SOUR
+2 TITL Washington marriages: Albert V Ransdell and Esther M Peak, Clark County, 5 Nov 1942 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QP9S-G6ST
+1 FAMC @F838@
+0 @I2732@ INDI
+1 NAME Gertrude /Ransdell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1878
+2 PLAC Syracuse, Otoe County, Nebraska
+1 NOTE With Benjamin and Anna at Syracuse in 1880 (census image read)
+1 SOUR
+2 TITL 1880 US census, Syracuse, Otoe County, Nebraska, ED 195, image 8 of 25, family 75: Benj. Ransdell 42, Anna 38, Edgar, Cordelia, Julia, Willie, Alvernon, Herbert 5, Gertrude (census image read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8YJ-1FR
+1 FAMC @F838@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -40093,6 +41287,12 @@
 1 HUSB @I1643@
 1 WIFE @I1644@
 1 CHIL @I1589@
+1 CHIL @I2727@
+1 CHIL @I2728@
+1 CHIL @I2729@
+1 CHIL @I2730@
+1 CHIL @I2731@
+1 CHIL @I2732@
 0 @F839@ FAM
 1 HUSB @I1645@
 1 WIFE @I1646@
@@ -40235,6 +41435,8 @@
 1 HUSB @I1653@
 1 WIFE @I1654@
 1 CHIL @I1644@
+1 CHIL @I2656@
+1 CHIL @I2677@
 0 @F875@ FAM
 1 HUSB @I1655@
 1 WIFE @I1656@
@@ -42434,4 +43636,102 @@
 1 WIFE @I2653@
 1 CHIL @I1534@
 1 CHIL @I2654@
+0 @F1463@ FAM
+1 HUSB @I2657@
+1 WIFE @I2656@
+1 CHIL @I2658@
+1 CHIL @I2671@
+1 CHIL @I2672@
+1 CHIL @I2673@
+0 @F1464@ FAM
+1 HUSB @I2659@
+1 WIFE @I2658@
+1 CHIL @I2660@
+1 CHIL @I2661@
+1 CHIL @I2663@
+1 CHIL @I2664@
+0 @F1465@ FAM
+1 HUSB @I2661@
+1 WIFE @I2662@
+1 CHIL @I2665@
+1 CHIL @I2666@
+1 CHIL @I2667@
+1 CHIL @I2668@
+1 CHIL @I2669@
+1 CHIL @I2670@
+0 @F1466@ FAM
+1 HUSB @I2674@
+1 WIFE @I2673@
+1 CHIL @I2675@
+1 CHIL @I2676@
+0 @F1467@ FAM
+1 HUSB @I2677@
+1 WIFE @I2678@
+1 CHIL @I2679@
+1 CHIL @I2686@
+1 CHIL @I2687@
+0 @F1468@ FAM
+1 HUSB @I2680@
+1 WIFE @I2679@
+1 CHIL @I2681@
+1 CHIL @I2682@
+1 CHIL @I2683@
+1 CHIL @I2684@
+1 CHIL @I2685@
+0 @F1469@ FAM
+1 HUSB @I1653@
+1 WIFE @I2655@
+1 CHIL @I2688@
+1 CHIL @I2689@
+1 CHIL @I2690@
+1 CHIL @I2691@
+1 CHIL @I2696@
+1 CHIL @I2715@
+0 @F1470@ FAM
+1 HUSB @I2692@
+1 WIFE @I2691@
+1 CHIL @I2693@
+1 CHIL @I2694@
+1 CHIL @I2695@
+0 @F1471@ FAM
+1 HUSB @I2696@
+1 WIFE @I2697@
+1 CHIL @I2698@
+1 CHIL @I2703@
+1 CHIL @I2710@
+1 CHIL @I2711@
+1 CHIL @I2712@
+1 CHIL @I2713@
+1 CHIL @I2714@
+0 @F1472@ FAM
+1 HUSB @I2699@
+1 WIFE @I2698@
+1 CHIL @I2700@
+1 CHIL @I2701@
+1 CHIL @I2702@
+0 @F1473@ FAM
+1 HUSB @I2703@
+1 WIFE @I2704@
+1 CHIL @I2705@
+1 CHIL @I2706@
+1 CHIL @I2707@
+1 CHIL @I2708@
+1 CHIL @I2709@
+0 @F1474@ FAM
+1 HUSB @I2715@
+1 WIFE @I2716@
+1 CHIL @I2717@
+1 CHIL @I2720@
+1 CHIL @I2721@
+1 CHIL @I2724@
+1 CHIL @I2725@
+1 CHIL @I2726@
+0 @F1475@ FAM
+1 HUSB @I2717@
+1 WIFE @I2718@
+1 CHIL @I2719@
+0 @F1476@ FAM
+1 HUSB @I2721@
+1 WIFE @I2722@
+1 CHIL @I2723@
 0 TRLR
