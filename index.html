@@ -1006,6 +1006,7 @@ body.jn-on{overflow:hidden}
 .jn-rec.prob small{color:#ffc66e}
 .jn-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
 #jn .jn-pick button{background:#222a36;border:2px solid transparent;border-radius:12px;padding:9px 10px;text-align:left;line-height:1.25}#jn .jn-pick button[aria-pressed=true]{border-color:#fff;background:#2f3a4b}.jn-pick b{display:block;font-weight:600}.jn-pick span{font-size:13px;color:#c3ccd8}
+.jn-card .jn-cap{margin:0 0 7px;font-size:.92rem;color:#c3ccd8}#jn .jn-more{background:none;border:0;padding:4px 6px;margin:-4px 0;color:#b3beff;text-decoration:underline}
 @media(min-width:941px) and (min-height:760px){.jn-card{bottom:128px}}
 @media(max-width:940px){
  .jn-card{left:0;right:0;width:auto;bottom:76px;max-height:calc(100% - 76px - 38svh);border-radius:18px 18px 0 0;background:rgba(14,17,22,.96);padding:14px 18px 14px}
@@ -7857,7 +7858,11 @@ function show(){const s=S[at];card.textContent='';card.scrollTop=0;if(s.r)card.a
  const u=s.src&&(SRC[s.src]&&SRC[s.src].u||s.img&&RECIMG[s.img].link);if(u){const p=el('p',null,'s'),a=el('a','See the record');a.href=u;a.target='_blank';a.rel='noopener';a.title=SRC[s.src].t;p.append(a);if(!s.intro&&!s.end){p.append(' · ');const b=el('a','Open '+(s.nm?s.nm.toLowerCase()==='their'?'their':s.nm:s.who.length>1?'their':P[s.who[0]].n.split(' ')[0].replace('James','Jimmy')+'’s')+' page');b.href='#p-'+s.who[0].replace(/_/g,'-');b.onclick=e=>{e.preventDefault();leave(s.who[0])};p.append(b)}r.append(p)}
  if(s.img&&RECIMG[s.img]){const b=el('button',null,'jn-img');b.type='button';const m=el('img');m.src=RECIMG[s.img].src;m.alt=RECIMG[s.img].cap;b.append(m,el('span',s.imgl||'Read the register entry'));b.onclick=()=>{stop();big(RECIMG[s.img])};card.append(b)}
  const q=el('div',null,'jn-times');q.append(el('small',s.intro?'The times':'The times'),el('p',s.times));card.append(q);
- if(s.intro){const w=el('div',null,'jn-pick');w.setAttribute('role','group');w.setAttribute('aria-label','Which line to travel');Object.entries(JOURNEYS).forEach(([k,j])=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',k===key);b.append(el('b',j.line),el('span',j.to));b.onclick=()=>{if(k===key)return;use(k);trip=null;hd='';show();kick();card.querySelector('[aria-pressed=true]').focus()};w.append(b)});card.insertBefore(w,h.nextSibling)}
+ if(s.intro){const all=Object.keys(JOURNEYS),list=more||!fit.length?all:fit,w=el('div',null,'jn-pick'),q=person&&P[person]?P[person].n.replace(/\s*\(.*/,'').split(' ')[0]:'';w.setAttribute('role','group');w.setAttribute('aria-label','Which line to travel');
+  const cap=!q?'Pick a line to travel':!fit.length?`No journey for ${q} yet. These are ready:`:more?'Every line':!fit.some(k=>on(k,person))?`No journey for ${q} yet. From the family ${q} joined:`:fit.length>1?`${q} has ${fit.length} lines to travel. Pick one:`:`${q}’s line`;const cp=el('p',cap,'jn-cap');
+  list.forEach(k=>{const j=JOURNEYS[k],b=el('button');b.type='button';b.setAttribute('aria-pressed',k===key);b.append(el('b',j.line),el('span',j.to));b.onclick=()=>{if(k===key)return;use(k);trip=null;hd='';show();kick();card.querySelector('[aria-pressed=true]').focus()};w.append(b)});
+  if(!more&&fit.length&&fit.length<all.length){const b=el('button','Other lines','jn-more');b.type='button';b.onclick=()=>{more=true;show();card.querySelector('[aria-pressed=true]').focus()};cp.append(' ',b)}
+  card.insertBefore(cp,h.nextSibling);card.insertBefore(w,cp.nextSibling)}
  if(s.intro||s.end){const g=el('div',null,'go'),a=el('button',s.intro?'Start the journey':'Travel home to today');a.type='button';a.onclick=()=>s.intro?(calm?go(1):play()):home();g.append(a);if(s.end){const b=el('button',`Open ${P[J.end].n.split(' ')[0]}’s page`);b.type='button';b.onclick=()=>leave(J.end);g.append(b)}card.append(g)}
  card.classList.remove('off');evb.classList.remove('on');bar();dwell=2200+(s.rec+s.times).split(' ').length*(s.img?235:205)}
 function bar(){[...$('jn-dots').children].forEach((b,i)=>i===at?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));$('jn-b').disabled=at===0;$('jn-n').disabled=at===N-1;const p=$('jn-play');p.innerHTML=sv(auto?'s':'p');p.setAttribute('aria-label',auto?'Pause':'Play')}
@@ -7869,15 +7874,21 @@ function home(){stop();const y=S.map(s=>s.y).reverse();go(0,15000);if(trip)trip.
 function play(){if(at===N-1){go(0);auto=false;bar();return}auto=true;bar();if(!trip)go(at+1);kick()}
 function stop(){auto=false;bar()}
 function big(r){zoom.textContent='';const x=el('button','Close','jn-x'),w=el('div',null,'w'),m=el('img');x.type='button';x.onclick=()=>{zoom.hidden=true;card.querySelector('.jn-img')?.focus()};m.src=r.src;m.alt='';w.append(m);w.tabIndex=0;zoom.append(x,w,el('p',r.credit));zoom.hidden=false;x.focus()}
-function open(id){if(!root.hidden)return;use(JOURNEYS[id]?id:Object.keys(JOURNEYS).find(k=>k!=='galligan'&&id&&id!=='shane'&&JOURNEYS[k].stops.some(s=>s.who.includes(id)))||'galligan');back=document.activeElement;root.hidden=false;document.body.classList.add('jn-on');const w=document.querySelector('.wrap');if(w)w.inert=true;at=0;cam=0;year=S[0].y;trip=null;auto=false;hd='';size();show();kick();card.querySelector('.go button').focus({preventScroll:true})}
+// the journeys that fit a person: they, one of their ancestors, or failing that their partner's family, are on the way
+const on=(k,id)=>{const w=new Set(JOURNEYS[k].stops.flatMap(s=>s.who));return w.has(id)||Object.keys(ancestors(id)).some(a=>w.has(a))};
+function fits(id){if(!id||!P[id])return [];const f=x=>Object.keys(JOURNEYS).filter(k=>on(k,x)),a=f(id);return a.length?a:[...new Set((P[id].sp||[]).filter(x=>P[x]).flatMap(f))]}
+// whoever is selected on the page: the open panel, else the person at the centre of the chart, else "I am"
+function chosen(){const n=document.querySelector('#drawer.open')&&document.querySelector('.node.sel');return n&&n.dataset.id||fanRoot||myPerson||'shane'}
+let fit=[],person=null,more=false;
+function open(id){if(!root.hidden)return;more=false;if(JOURNEYS[id]&&!P[id]||byHash&&JOURNEYS[id]){person=null;fit=[];use(id)}else{person=id||null;fit=fits(id);use(fit[0]||'galligan')}back=document.activeElement;root.hidden=false;document.body.classList.add('jn-on');const w=document.querySelector('.wrap');if(w)w.inert=true;at=0;cam=0;year=S[0].y;trip=null;auto=false;hd='';size();show();kick();card.querySelector('.go button').focus({preventScroll:true})}
 function leave(id){root.hidden=true;zoom.hidden=true;auto=false;trip=null;document.body.classList.remove('jn-on');const w=document.querySelector('.wrap');if(w)w.inert=false;if(/^#journey/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);if(id)goTo(id);else if(back&&back.focus)back.focus()}
 $('jn-x').onclick=()=>leave();$('jn-n').onclick=()=>{stop();if(at<N-1)go(at+1)};$('jn-b').onclick=()=>{stop();if(at>0)go(at-1)};$('jn-play').onclick=()=>auto?stop():calm?go(Math.min(N-1,at+1)):play();
 document.addEventListener('keydown',e=>{if(root.hidden)return;if(e.key==='Escape'){e.stopPropagation();zoom.hidden?leave():zoom.querySelector('button').click()}else if(!zoom.hidden)return;else if(e.key==='ArrowRight'){e.preventDefault();$('jn-n').click()}else if(e.key==='ArrowLeft'){e.preventDefault();$('jn-b').click()}else if(e.key===' '&&!/^(BUTTON|A)$/.test(e.target.tagName)){e.preventDefault();$('jn-play').click()}});
 card.addEventListener('pointerdown',e=>{if(auto&&e.target.closest('a'))stop()});
 new ResizeObserver(size).observe(root);document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick()});
-$('jn-open').onclick=()=>open();
-window.openJourney=open;window.JOURNEY_IDS=new Set(Object.values(JOURNEYS).flatMap(j=>j.stops.flatMap(s=>s.who)));
-const hash=()=>{const m=/^#journey(?:-([a-z]+))?$/.exec(location.hash);if(m){document.body.classList.remove('landed');document.body.classList.add('entered');open(m[1])}};hash();addEventListener('hashchange',hash);
+$('jn-open').onclick=()=>open(chosen());
+window.openJourney=open;window.JOURNEY_IDS={has:id=>fits(id).length>0};
+let byHash=false;const hash=()=>{const m=/^#journey(?:-([a-z]+))?$/.exec(location.hash);if(m){document.body.classList.remove('landed');document.body.classList.add('entered');byHash=true;open(m[1]);byHash=false}};hash();addEventListener('hashchange',hash);
 }
 /* /JOURNEY-JS */
 // ---------- LANDING ----------
