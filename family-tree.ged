@@ -36396,8 +36396,9 @@
 1 NOTE Married Joseph Creighton, a farmer of Williamstown near Finnea
 1 NOTE Died at Williamstown on 11 November 1908 of pneumonia, after a week's illness. The entry says 40; she was 42. The informant was Joe Creighton, written as her son
 1 NOTE Her brother Christopher named her and three of her children in July 1918, when they were due a share of Barney McCormick's estate in Illinois
+1 NOTE In 1901 she was at Williamstown as Kate, 31, with her husband, his mother Julia and one small son. By 1911 the children were William, Ellen and Lizzie. No son Joe is in either census, so the 'son' on her death entry was probably her husband
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Certified copy of the civil death entry of Catherine Creighton, Williamstown, 11 November 1908, Finea district, Granard union, entry 292, filed in Barney McCormick's estate (image read)
@@ -36411,18 +36412,34 @@
 1 SOUR
 2 TITL Certificates from the Castlepollard baptism register for William (1897), Ellen (1903) and Elizabeth Creighton (1905), filed in Barney McCormick's estate (William's image read, the others from the transcript)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L995-LZ23
+1 SOUR
+2 TITL 1901 Irish census, Williamstown, Finnea: Julia Creighton, 60, widow and farmer, with Joseph, 33, his wife Kate, 31, and a grandson written as Michl, 4 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Creighton&county=Westmeath&townland=Williamstown
+1 SOUR
+2 TITL 1911 Irish census, Williamstown, Finnea: Julia Creighton, 74, farmer, with her son Joseph, 44, and grandchildren William, 12, Ellen, 7, and Lizzie, 5 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Creighton&county=Westmeath
 1 FAMC @F759@
 1 FAMS @F1457@
 0 @I2632@ INDI
 1 NAME Joseph /Creighton/
 1 SEX M
 1 NOTE Farmer at Williamstown, near Finnea. He was a widower from November 1908 and was still living in July 1918
+1 NOTE His mother was Julia Creighton, a widow who held the farm at Williamstown. She was 74 in the 1911 census, with Joseph and his three children in her house, and died in 1913 (index)
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Certified copy of the civil death entry of Catherine Creighton, Williamstown, 11 November 1908, Finea district, Granard union, entry 292, filed in Barney McCormick's estate (image read)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L995-LZVF
+1 SOUR
+2 TITL 1901 Irish census, Williamstown, Finnea: Julia Creighton, 60, widow and farmer, with Joseph, 33, his wife Kate, 31, and a grandson written as Michl, 4 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Creighton&county=Westmeath&townland=Williamstown
+1 SOUR
+2 TITL 1911 Irish census, Williamstown, Finnea: Julia Creighton, 74, farmer, with her son Joseph, 44, and grandchildren William, 12, Ellen, 7, and Lizzie, 5 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Creighton&county=Westmeath
+1 SOUR
+2 TITL Irish civil death index, Granard, July to September 1913: Julia Creighton, aged about 77
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FRV8-WW1
 1 FAMS @F1457@
 0 @I2633@ INDI
 1 NAME William /Creighton/
@@ -36431,12 +36448,20 @@
 2 DATE 10 JUN 1897
 1 NOTE Child of Joseph Creighton and Catherine McCormick, baptised at Castlepollard in June 1897; sponsors Richard Kelly and Bridget Coyle
 1 NOTE Named in July 1918 as an heir of an uncle, Barney McCormick of Genoa, Illinois
+1 NOTE In 1911, aged 12, he was living with his father and grandmother Julia at Williamstown. The 1901 census has one grandson there, aged 4 and written as Michl, who is probably William
+1 NOTE Searched for and not found after 1918: the Irish marriage and death indexes give only a name and district, too little to be sure of anyone
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Certificates from the Castlepollard baptism register for William (1897), Ellen (1903) and Elizabeth Creighton (1905), filed in Barney McCormick's estate (William's image read, the others from the transcript)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L995-LZ23
+1 SOUR
+2 TITL 1911 Irish census, Williamstown, Finnea: Julia Creighton, 74, farmer, with her son Joseph, 44, and grandchildren William, 12, Ellen, 7, and Lizzie, 5 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Creighton&county=Westmeath
+1 SOUR
+2 TITL 1901 Irish census, Williamstown, Finnea: Julia Creighton, 60, widow and farmer, with Joseph, 33, his wife Kate, 31, and a grandson written as Michl, 4 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Creighton&county=Westmeath&townland=Williamstown
 1 FAMC @F1457@
 0 @I2634@ INDI
 1 NAME Ellen /Creighton/
@@ -36445,12 +36470,17 @@
 2 DATE 27 AUG 1903
 1 NOTE Child of Joseph Creighton and Catherine McCormick, baptised at Castlepollard in 1903; sponsors Richard Kelly and Bridget McCormick
 1 NOTE Named in July 1918 as an heir of an uncle, Barney McCormick of Genoa, Illinois
+1 NOTE In 1911, aged 7, she was at school and living with her father and grandmother Julia at Williamstown
+1 NOTE Searched for and not found after 1918: the Irish marriage and death indexes give only a name and district, too little to be sure of anyone
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Certificates from the Castlepollard baptism register for William (1897), Ellen (1903) and Elizabeth Creighton (1905), filed in Barney McCormick's estate (William's image read, the others from the transcript)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L995-LZ23
+1 SOUR
+2 TITL 1911 Irish census, Williamstown, Finnea: Julia Creighton, 74, farmer, with her son Joseph, 44, and grandchildren William, 12, Ellen, 7, and Lizzie, 5 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Creighton&county=Westmeath
 1 FAMC @F1457@
 0 @I2635@ INDI
 1 NAME Elizabeth /Creighton/
@@ -36459,12 +36489,17 @@
 2 DATE 2 SEP 1905
 1 NOTE Child of Joseph Creighton and Catherine McCormick, baptised at Castlepollard in 1905; sponsors Edward Kelly and Maria A. Kelly
 1 NOTE Named in July 1918 as an heir of an uncle, Barney McCormick of Genoa, Illinois
+1 NOTE In 1911, aged 5, she was living with her father and grandmother Julia at Williamstown, as Lizzie
+1 NOTE Searched for and not found after 1918: the Irish marriage and death indexes give only a name and district, too little to be sure of anyone
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Certificates from the Castlepollard baptism register for William (1897), Ellen (1903) and Elizabeth Creighton (1905), filed in Barney McCormick's estate (William's image read, the others from the transcript)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-L995-LZ23
+1 SOUR
+2 TITL 1911 Irish census, Williamstown, Finnea: Julia Creighton, 74, farmer, with her son Joseph, 44, and grandchildren William, 12, Ellen, 7, and Lizzie, 5 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Creighton&county=Westmeath
 1 FAMC @F1457@
 0 @I2636@ INDI
 1 NAME Bridget /McCormick/
@@ -36488,13 +36523,13 @@
 1 NAME Richard /Merriman/
 1 SEX M
 1 NOTE Married Bridget McCormack at Collinstown on 28 November 1845 (page read)
-1 NOTE The children found so far are James, William, John, Eliza, Mary, Richard, Anne and Delia. At least four went to Illinois
+1 NOTE The children found so far are James, William, John, Eliza, Mary, Richard, Anne and Delia, and probably Michael of Corbally. Four went to Illinois for certain: William, Richard, Anne and Delia
 1 NOTE Merrimans were neighbours of the McCormicks at Corbally: a Michael Merriman held a farm there in 1908
 1 SOUR
 2 TITL Collinstown RC register, marriage, 28 November 1845: Richard Merriman to Bridget McCormack; witnesses Patrick McCormack and Bridget Clarke (NLI microfilm 04169/02, page 15; image read)
 2 NOTE https://registers.nli.ie/pages/vtls000635117_015
 1 SOUR
-2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary, 25 October 1859 (page 41); Anne, 9 June 1868, sponsors James Fagan and Catherine Coyle (page 64). NLI microfilm 04169/03; images read
+2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary
 2 NOTE https://registers.nli.ie/pages/vtls000635118_013
 1 FAMS @F1458@
 0 @I2638@ INDI
@@ -36536,13 +36571,22 @@
 2 DATE 7 FEB 1947
 1 NOTE A farmer, born at Castlepollard, who died in Spring Township on 7 February 1947 and was buried at Genoa
 1 NOTE Very probably the cousin Richard Merriman in Barney McCormick's estate papers of 1918. That makes him a son of Richard and Bridget, though his own death record, as indexed, does not name his parents
+1 NOTE His marriage in Boone County in 1892 settles it. The index names his parents as Richard Merriman and Kate McCormick; the first name is a slip for Bridget
+1 NOTE In 1920 his brother William, 73, was living beside him
 1 SOUR
 2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: petition of 12 March 1918 naming his cousins Richard Merriman, Will Merriman and Annie Holsker, and his land in Polk County, Minnesota (page transcript read)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LC1R
 1 SOUR
 2 TITL Illinois, Deaths and Stillbirths: Richard Merriman senior, farmer, born at Castlepollard 29 January 1865, died in Spring Township, Boone County, 7 February 1947, buried at Genoa (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:NQ55-5RZ
+1 SOUR
+2 TITL Illinois, County Marriages: Richard Merriman and Mary A. McKeown, Boone County, 1892; his parents Richard Merriman and Kate McCormick (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X258-TBL
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
 1 FAMC @F1458@
+1 FAMS @F1479@
 0 @I2641@ INDI
 1 NAME Anna Mary /Merriman/
 1 SEX F
@@ -36553,8 +36597,9 @@
 1 NOTE Baptised Anne at Collinstown on 9 June 1868; sponsors James Fagan and Catherine Coyle (page read)
 1 NOTE Annie Holsker was one of the three cousins in Barney McCormick's estate papers of 1918
 1 NOTE Died in Genoa Township on 12 November 1930. The record gives her birth as 9 June 1868 in Westmeath, and her parents as Richard Merriman and a McCormick
+1 NOTE Married Henry Holsker in Kane County on 30 September 1891; the record names her parents as Richard Merriman and Bridget McCormick (index)
 1 SOUR
-2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary, 25 October 1859 (page 41); Anne, 9 June 1868, sponsors James Fagan and Catherine Coyle (page 64). NLI microfilm 04169/03; images read
+2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary
 2 NOTE https://registers.nli.ie/pages/vtls000635118_013
 1 SOUR
 2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: petition of 12 March 1918 naming his cousins Richard Merriman, Will Merriman and Annie Holsker, and his land in Polk County, Minnesota (page transcript read)
@@ -36562,17 +36607,29 @@
 1 SOUR
 2 TITL Illinois, Deaths and Stillbirths: Anna Mary Holsker, born 9 June 1868 in Westmeath, died in Genoa Township, 12 November 1930; father Richard Merriman, mother McCormick (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:N3ZN-H4V
+1 SOUR
+2 TITL Illinois, County Marriages: Anna Merriman, daughter of Richard Merriman and Bridget McCormick, and Henry Holsker, Kane County, 30 September 1891 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KF2W-48P
+1 SOUR
+2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MS7L-X1V
 1 FAMC @F1458@
+1 FAMS @F1483@
 0 @I2642@ INDI
 1 NAME Delia /Merriman/
 1 SEX F
 1 BIRT
 2 DATE ABT 1869
 1 NOTE Married Arthur Twitchen at Hampshire, Kane County, on 12 January 1898. The record names her parents as Richard Merriman and Bridget McCormick
+1 NOTE At Elgin, Illinois, in 1900 with her husband and their son Roy (index)
 1 SOUR
 2 TITL Illinois, County Marriages: Delia Merriman, born in Ireland about 1869, daughter of Richard Merriman and Bridget McCormick, married Arthur Twitchen at Hampshire, Kane County, 12 January 1898 (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:KFLP-6WT
+1 SOUR
+2 TITL 1900 US census, Elgin, Kane County, Illinois: Archie and Delia Twitchen and their son Roy, born November 1898 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSW2-3XV
 1 FAMC @F1458@
+1 FAMS @F1488@
 0 @I2643@ INDI
 1 NAME Finian /Gargan/
 1 SEX M
@@ -38010,6 +38067,831 @@
 2 TITL New York City Municipal Deaths (index): Bridget M. Donnelly, single, aged 90, born in Ireland, died in the Bronx 11 April 1927; parents Frank Donnelly and Bridget Hoten; certificate 2750
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WGW-Z3G
 1 FAMC @F736@
+0 @I2736@ INDI
+1 NAME John /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 1849
+2 PLAC Collinstown parish, Co. Westmeath
+1 NOTE Baptised at Collinstown in March 1849; sponsors James McCormick and Biddy Merryman (page read)
+1 SOUR
+2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary
+2 NOTE https://registers.nli.ie/pages/vtls000635118_013
+1 FAMC @F1458@
+0 @I2737@ INDI
+1 NAME Mary /Merriman/
+1 SEX F
+1 BIRT
+2 DATE 25 OCT 1859
+2 PLAC Collinstown parish, Co. Westmeath
+1 NOTE Baptised at Collinstown on 25 October 1859 (page read)
+1 SOUR
+2 TITL Collinstown RC register, baptisms of children of Richard Merriman and Bridget McCormick: James, November 1846, sponsors Patt McCormick and Ann Merryman (page 13); John, March 1849, sponsors James McCormick and Biddy Merryman (page 17); Mary
+2 NOTE https://registers.nli.ie/pages/vtls000635118_013
+1 FAMC @F1458@
+0 @I2738@ INDI
+1 NAME Michael /Merriman/
+1 SEX M
+1 BIRT
+2 DATE ABT 1853
+2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE 1916
+1 NOTE A farmer at Corbally, near Christopher McCormick. He was 47 in the 1901 census
+1 NOTE Probably a son of Richard Merriman and Bridget McCormick. He called his eldest son Richard and his eldest daughter Bridget. That son emigrated to Illinois and lived beside Richard and Bridget’s sons near Genoa
+1 NOTE Not proved. No baptism or marriage record naming his parents has been found. A second Michael Merriman, aged 70, farmed at Corbally in 1901, and could be of another branch
+1 NOTE Married twice. His first wife was Bessie Farnan, the mother of Richard. In 1911 he had been married to his second wife, Mary, for 12 years
+1 NOTE Probably the Michael Merriman whose death was registered in Delvin district in the summer of 1916 (index)
+1 SOUR
+2 TITL 1901 Irish census, Corbally, Hilltown: Michael Merriman, 47, farmer, with Mary, 31, Richard, 6, Bridget, 1, and John, under 1 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Merriman&county=Westmeath
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Rockford Register Star death notice, February 1985: Richard J. Merriman, born at Corbally 26 June 1894, son of Michael Merriman and Bessie Farnan; married Hannah Purcell (index)
+1 SOUR
+2 TITL Irish civil death index, Delvin, July to September 1916: Michael Merriman, born about 1852
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FRKP-KJH
+1 FAMC @F1458@
+1 FAMS @F1477@
+1 FAMS @F1478@
+0 @I2739@ INDI
+1 NAME Bessie /Farnan/
+1 SEX F
+1 BIRT
+2 PLAC Co. Westmeath
+1 DEAT
+2 DATE 1899
+1 NOTE Named as the mother of Richard J. Merriman, born at Corbally in 1894, in his death notice
+1 NOTE She had the same name as Bessie Farnan, the wife of John McCormick of Corbally, a generation older. The two were probably related, but no record found says how
+1 SOUR
+2 TITL Rockford Register Star death notice, February 1985: Richard J. Merriman, born at Corbally 26 June 1894, son of Michael Merriman and Bessie Farnan; married Hannah Purcell (index)
+1 FAMS @F1477@
+0 @I2740@ INDI
+1 NAME Mary //
+1 SEX F
+1 BIRT
+2 DATE ABT 1869
+2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE 1911
+1 NOTE In the 1901 census at Corbally, aged 31, and in 1911, aged 43. She had been married 12 years and had borne six children, five of them living (transcript read)
+1 SOUR
+2 TITL 1901 Irish census, Corbally, Hilltown: Michael Merriman, 47, farmer, with Mary, 31, Richard, 6, Bridget, 1, and John, under 1 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Merriman&county=Westmeath
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 FAMS @F1478@
+0 @I2741@ INDI
+1 NAME Richard J. /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1894
+2 PLAC Corbally, Fore, Co. Westmeath; later Belvidere, Illinois
+1 DEAT
+2 DATE 10 FEB 1985
+1 NOTE Born at Corbally on 26 June 1894, son of Michael Merriman and Bessie Farnan. He was at home in 1901 and 1911
+1 NOTE Emigrated to Illinois and married Hannah Purcell
+1 NOTE Died at Belvidere on 10 February 1985, aged 90, and was buried at Genoa
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1901 Irish census, Corbally, Hilltown: Michael Merriman, 47, farmer, with Mary, 31, Richard, 6, Bridget, 1, and John, under 1 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Merriman&county=Westmeath
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Rockford Register Star death notice, February 1985: Richard J. Merriman, born at Corbally 26 June 1894, son of Michael Merriman and Bessie Farnan; married Hannah Purcell (index)
+1 SOUR
+2 TITL Find a Grave index: Richard J. Merriman, 1894 to 1985, Saint Catherine Cemetery, Genoa, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGPY
+1 FAMC @F1477@
+1 FAMS @F1489@
+0 @I2742@ INDI
+1 NAME Hannah /Purcell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1888
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 29 MAY 1965
+1 NOTE Married Richard J. Merriman on 7 January 1931. Buried at Genoa, Illinois
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Find a Grave index: Hannah M. Merriman, 1888 to 29 May 1965, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGP5
+1 SOUR
+2 TITL Rockford Register Star death notice, February 1985: Richard J. Merriman, born at Corbally 26 June 1894, son of Michael Merriman and Bessie Farnan; married Hannah Purcell (index)
+1 FAMS @F1489@
+0 @I2743@ INDI
+1 NAME Bridget /Merriman/
+1 SEX F
+1 BIRT
+2 DATE ABT 1900
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE At home at Corbally in 1901, aged 1, and in 1911, aged 11 (transcript read)
+1 SOUR
+2 TITL 1901 Irish census, Corbally, Hilltown: Michael Merriman, 47, farmer, with Mary, 31, Richard, 6, Bridget, 1, and John, under 1 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Merriman&county=Westmeath
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 FAMC @F1478@
+0 @I2744@ INDI
+1 NAME John /Merriman/
+1 SEX M
+1 BIRT
+2 DATE ABT 1901
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE A baby at Corbally in the 1901 census, and at school in 1911 (transcript read)
+1 SOUR
+2 TITL 1901 Irish census, Corbally, Hilltown: Michael Merriman, 47, farmer, with Mary, 31, Richard, 6, Bridget, 1, and John, under 1 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Merriman&county=Westmeath
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 FAMC @F1478@
+0 @I2745@ INDI
+1 NAME Maggie Mary /Merriman/
+1 SEX F
+1 BIRT
+2 DATE ABT 1902
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE At home at Corbally in 1911, aged 9 (transcript read)
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 FAMC @F1478@
+0 @I2746@ INDI
+1 NAME James /Merriman/
+1 SEX M
+1 BIRT
+2 DATE ABT 1905
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE At home at Corbally in 1911, aged 6 (transcript read)
+1 SOUR
+2 TITL 1911 Irish census, Corbally, Hilltown: Michael Merriman, farmer, with Mary, 43, married 12 years, and Richard, 16, Bridget, 11, John, Maggie Mary, 9, and James, 6 (transcript read)
+2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Merriman&county=Westmeath&townland=Corbally
+1 FAMC @F1478@
+0 @I2747@ INDI
+1 NAME Mary Catherine /McKeown/
+1 SEX F
+1 BIRT
+2 DATE 20 MAR 1864
+2 PLAC Riley Township, McHenry County
+1 DEAT
+2 DATE 21 JAN 1939
+1 NOTE Married Richard Merriman in Boone County, Illinois, in 1892
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, County Marriages: Richard Merriman and Mary A. McKeown, Boone County, 1892; his parents Richard Merriman and Kate McCormick (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X258-TBL
+1 SOUR
+2 TITL Illinois, Deaths and Stillbirths: Mary Catherine Merriman, born 20 March 1864, died in Spring Township 21 January 1939 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:NQCH-N6V
+1 FAMS @F1479@
+0 @I2748@ INDI
+1 NAME Elizabeth /Merriman/
+1 SEX F
+1 BIRT
+2 DATE 28 OCT 1893
+2 PLAC Genoa
+1 DEAT
+2 DATE 12 SEP 2000
+1 NOTE Married Elmer Carlson. They were living in Spring Township in 1930
+1 NOTE She lived to be 106. She was buried at Genoa
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Elizabeth Bridget Merriman, born 28 October 1893, died 12 September 2000; parents Richard J. Merriman and Mary C. McKeown (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K3Y-9WDB
+1 SOUR
+2 TITL Find a Grave index: Elizabeth Merriman Carlson, 28 October 1893 to 12 September 2000, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVGZ-GVR4
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
+1 SOUR
+2 TITL 1930 US census, Spring, Boone County, Illinois: Elmer and Elizabeth B. Carlson and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XSR4-ZWS
+1 FAMC @F1479@
+1 FAMS @F1480@
+0 @I2749@ INDI
+1 NAME Richard John /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1897
+2 PLAC Spring Township, Boone County, Illinois
+1 DEAT
+2 DATE 11 MAR 1970
+1 NOTE Married Gertrude Kelley in Boone County in 1925. Buried at Genoa
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, County Marriages: Richard John Merriman, son of Richard Merriman and Mary McKeown, and Gertrude Mary, Boone County, 1925 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X252-H6P
+1 SOUR
+2 TITL Find a Grave index: Richard John Merriman junior, 6 April 1897 to 11 March 1970, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGPB
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
+1 FAMC @F1479@
+1 FAMS @F1481@
+0 @I2750@ INDI
+1 NAME Anne Rose /Merriman/
+1 SEX F
+1 BIRT
+2 DATE 26 APR 1899
+2 PLAC Spring Township, Boone County, Illinois
+1 DEAT
+2 DATE 29 JUN 1928
+1 NOTE Died aged 29 and was buried at Genoa under her married name, Stow
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Find a Grave index: Anne Rose Merriman Stow, 26 April 1899 to 29 June 1928, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KG52
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
+1 FAMC @F1479@
+0 @I2751@ INDI
+1 NAME James William /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1902
+2 PLAC Spring Township, Boone County, Illinois
+1 DEAT
+2 DATE 6 MAR 1969
+1 NOTE His birth record gives 14 October 1902; the grave index has the 13th. Buried at Genoa
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, Births: James W. Merriman, 14 October 1902, Spring Township; parents Richard Merriman and Mary Catherine McKeown (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:H9Y4-TDW2
+1 SOUR
+2 TITL Find a Grave index: James William Merriman, died 6 March 1969, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGPR
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
+1 FAMC @F1479@
+0 @I2752@ INDI
+1 NAME Francis Joseph /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 1904
+2 PLAC Spring Township, Boone County, Illinois; later Genoa
+1 DEAT
+2 DATE 13 MAY 1975
+1 NOTE Married Vera Johnson. Buried at Genoa
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, Births: Frank Joseph Merriman, 30 December 1904, Boone County; parents Richard Merriman and Mary McKeown (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:H9P1-WQZM
+1 SOUR
+2 TITL Find a Grave index: Frank J. Merriman, 30 December 1904 to 13 May 1975, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGPG
+1 SOUR
+2 TITL 1920 US census, Spring Township, Boone County, Illinois: Richard and Mary Merriman with Bessie, Richard, Anne, James and Francis; William Merriman, 73, beside them (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJS9-YF7
+1 FAMC @F1479@
+1 FAMS @F1482@
+0 @I2753@ INDI
+1 NAME Gertrude Mary /Kelley/
+1 SEX F
+1 BIRT
+2 DATE 13 AUG 1898
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 7 APR 1940
+1 NOTE Died at Belvidere four days after the birth of her daughter Irene
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, Deaths and Stillbirths: Mary Gertrude Merriman, born Kelley, 13 August 1898, died at Belvidere 7 April 1940; husband Richard Merriman junior (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:NQJL-TR2
+1 SOUR
+2 TITL Illinois, County Marriages: Richard John Merriman, son of Richard Merriman and Mary McKeown, and Gertrude Mary, Boone County, 1925 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X252-H6P
+1 FAMS @F1481@
+0 @I2754@ INDI
+1 NAME Vera /Johnson/
+1 SEX F
+1 BIRT
+2 DATE 15 MAR 1909
+2 PLAC Illinois
+1 DEAT
+2 DATE 25 JUN 1996
+1 NOTE Married Frank Merriman on 26 June 1935
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL US Social Security Death Index: Vera Merriman, born 15 March 1909, died 25 June 1996, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V3QM-S66
+1 FAMS @F1482@
+0 @I2755@ INDI
+1 NAME Joe Marion /Carlson/
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1923
+2 PLAC Spring Township, Boone County, Illinois
+1 DEAT
+2 DATE 9 JAN 1990
+1 NOTE His Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Joe Marion Carlson, born 19 February 1923, died 9 January 1990; parents Elizabeth Merriman and Elmer Carlson (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQQ-NQGK
+1 SOUR
+2 TITL 1930 US census, Spring, Boone County, Illinois: Elmer and Elizabeth B. Carlson and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XSR4-ZWS
+1 FAMC @F1480@
+0 @I2756@ INDI
+1 NAME Frances Eleanor /Carlson/
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1927
+2 PLAC Spring Township, Boone County, Illinois
+1 DEAT
+2 DATE 13 JUL 1998
+1 NOTE Her Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Frances Eleanor Carlson, born 6 February 1927, died 13 July 1998; parents Elizabeth B. Merriman and Carl E. Carlson (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQH-WWTF
+1 SOUR
+2 TITL 1930 US census, Spring, Boone County, Illinois: Elmer and Elizabeth B. Carlson and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:XSR4-ZWS
+1 FAMC @F1480@
+0 @I2757@ INDI
+1 NAME George Richard /Carlson/
+1 SEX M
+1 BIRT
+2 DATE 28 MAR 1934
+2 PLAC Boone County, Illinois
+1 DEAT
+2 DATE 30 NOV 1995
+1 NOTE His Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): George Richard Carlson, born 28 March 1934, died 30 November 1995; parents Elizabeth B. Merriman and Carl E. Carlson (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQ9-4SZH
+1 FAMC @F1480@
+0 @I2758@ INDI
+1 NAME William Michael /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1926
+2 PLAC Boone County, Illinois
+1 DEAT
+2 DATE 12 DEC 1986
+1 NOTE His Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): William Michael Merriman, born 23 January 1926, died 12 December 1986; parents Gertrude M. Kelley and Richard J. Merriman (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQH-7TXX
+1 FAMC @F1481@
+0 @I2759@ INDI
+1 NAME Donald Paul /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 31 DEC 1927
+2 PLAC Boone County, Illinois
+1 DEAT
+2 DATE 27 NOV 2000
+1 NOTE His Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Donald Paul Merriman, born 31 December 1927, died 27 November 2000; parents Richard J. Merriman and Gertrude Kelly (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQ9-LLNV
+1 FAMC @F1481@
+0 @I2760@ INDI
+1 NAME Irene Mary /Merriman/
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1940
+2 PLAC Boone County, Illinois
+1 DEAT
+2 DATE 15 APR 2001
+1 NOTE Her Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Irene Mary Merriman, born 3 April 1940, died 15 April 2001; parents Gertrude R. Kelley and Richard J. Merriman (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQS-WV33
+1 FAMC @F1481@
+0 @I2761@ INDI
+1 NAME Dr Joseph Francis /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1943
+2 PLAC Illinois
+1 DEAT
+2 DATE 27 DEC 1995
+1 NOTE Dates and parents from his death notice of December 1995
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Death notice of Dr Joseph Francis Merriman, December 1995, son of Frank and Vera Merriman (index)
+1 FAMC @F1482@
+0 @I2762@ INDI
+1 NAME Robert T. /Merriman/
+1 SEX M
+1 BIRT
+2 DATE 27 FEB 1945
+2 PLAC DeKalb, Illinois
+1 DEAT
+2 DATE 3 AUG 2020
+1 NOTE Dates and parents from his death notice of August 2020. Buried at DeKalb
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Death notice of Robert T. Merriman, August 2020, son of Frank and Vera Merriman; and Find a Grave index, Fairview Cemetery, DeKalb
+1 FAMC @F1482@
+0 @I2763@ INDI
+1 NAME Henry Thomas /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1864
+2 PLAC Genoa Township, DeKalb County, Illinois
+1 DEAT
+2 DATE 29 APR 1946
+1 NOTE Married Anna Merriman in Kane County on 30 September 1891
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, County Marriages: Anna Merriman, daughter of Richard Merriman and Bridget McCormick, and Henry Holsker, Kane County, 30 September 1891 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KF2W-48P
+1 SOUR
+2 TITL Illinois, Deaths and Stillbirths: Henry Thomas Holsker, born 3 March 1864, died in Genoa Township 29 April 1946; wife Anna (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:NQYW-C1X
+1 SOUR
+2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MS7L-X1V
+1 FAMS @F1483@
+0 @I2764@ INDI
+1 NAME John Patrick /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1893
+2 PLAC Genoa Township, DeKalb County, Illinois; later Spring Township
+1 DEAT
+2 DATE 19 JUN 1973
+1 NOTE Married Elizabeth McKeown on 28 November 1917
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MS7L-X1V
+1 SOUR
+2 TITL 1910 US census, Genoa, DeKalb County, Illinois: Henry and Anna Holsker with John, Agnes, Isabel and Casper (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MK85-5L2
+1 SOUR
+2 TITL Find a Grave index: John P. Holsker, 1893 to 19 June 1973, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGGH
+1 SOUR
+2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
+1 FAMC @F1483@
+1 FAMS @F1484@
+0 @I2765@ INDI
+1 NAME Elizabeth Ann /McKeown/
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1895
+2 PLAC Illinois
+1 DEAT
+2 DATE 6 APR 1973
+1 NOTE Buried at Genoa. Mary McKeown, who married Richard Merriman, may have been a relation; no record found says so
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Find a Grave index: Elizabeth Ann McKeown Holsker, 8 April 1895 to 6 April 1973, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVL4-KGGW
+1 SOUR
+2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
+1 FAMS @F1484@
+0 @I2766@ INDI
+1 NAME Agnes /Holsker/
+1 SEX F
+1 BIRT
+2 DATE 12 MAR 1895
+2 PLAC Genoa
+1 DEAT
+2 DATE 20 FEB 1970
+1 NOTE Married John Edward Dewane
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MS7L-X1V
+1 SOUR
+2 TITL 1910 US census, Genoa, DeKalb County, Illinois: Henry and Anna Holsker with John, Agnes, Isabel and Casper (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MK85-5L2
+1 SOUR
+2 TITL Find a Grave index: Agnes Holsker Dewane, 12 March 1895 to 20 February 1970, Belvidere, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV2L-CMVW
+1 SOUR
+2 TITL Social Security file (NUMIDENT): John Laurence Dewane, born 2 March 1921, died 11 January 1990; parents John E. Dewane and Agnes Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQM-DHLP
+1 FAMC @F1483@
+1 FAMS @F1485@
+0 @I2767@ INDI
+1 NAME Isabel /Holsker/
+1 SEX F
+1 BIRT
+2 DATE 26 SEP 1898
+2 PLAC Genoa
+1 DEAT
+2 DATE 15 AUG 1972
+1 NOTE Married Emmett Dewane; seven children
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Genoa, DeKalb County, Illinois: Henry T. Holsker with his wife and children John, Agnes and Isabel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MS7L-X1V
+1 SOUR
+2 TITL 1910 US census, Genoa, DeKalb County, Illinois: Henry and Anna Holsker with John, Agnes, Isabel and Casper (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MK85-5L2
+1 SOUR
+2 TITL Find a Grave index: Isabel Holsker Dewane, 1898 to 1972, Belvidere, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV2L-CMVJ
+1 SOUR
+2 TITL US Social Security Death Index: Isabel Dewane, born 26 September 1898, died August 1972
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:JLM9-ZZQ
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 FAMC @F1483@
+1 FAMS @F1486@
+0 @I2768@ INDI
+1 NAME Casper Joseph /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1904
+2 PLAC Genoa Township, DeKalb County, Illinois
+1 DEAT
+2 DATE 29 MAR 1987
+1 NOTE Married Cecilia Huddlestun
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1910 US census, Genoa, DeKalb County, Illinois: Henry and Anna Holsker with John, Agnes, Isabel and Casper (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MK85-5L2
+1 SOUR
+2 TITL Find a Grave index: Casper J. Holsker, 10 November 1904 to 29 March 1987, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q249-SCQ8
+1 SOUR
+2 TITL 1950 US census, Genoa Township, DeKalb County, Illinois: Casper, Cecilia and Marjorie Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6X1R-5H4X
+1 FAMC @F1483@
+1 FAMS @F1487@
+0 @I2769@ INDI
+1 NAME Cecilia /Huddlestun/
+1 SEX F
+1 BIRT
+2 DATE 17 OCT 1908
+2 PLAC Genoa Township, DeKalb County, Illinois
+1 DEAT
+2 DATE 17 NOV 1987
+1 NOTE At Genoa Township with her husband in 1950
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL US Social Security Death Index: Cecilia M. Holsker, born 17 October 1908, died 17 November 1987, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V338-SY9
+1 SOUR
+2 TITL 1950 US census, Genoa Township, DeKalb County, Illinois: Casper, Cecilia and Marjorie Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6X1R-5H4X
+1 FAMS @F1487@
+0 @I2770@ INDI
+1 NAME Alice R. /Holsker/
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1918
+2 PLAC DeKalb County
+1 DEAT
+2 DATE 24 MAY 1995
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
+1 SOUR
+2 TITL Find a Grave index: Alice R. Holsker Biderbost, 6 October 1918 to 24 May 1995, Belvidere, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV2L-CMHQ
+1 FAMC @F1484@
+0 @I2771@ INDI
+1 NAME John Everett /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1920
+2 PLAC Genoa
+1 DEAT
+2 DATE 20 DEC 2012
+1 NOTE Called Everett at home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
+1 SOUR
+2 TITL Elgin, Illinois, obituary index: John Everett Holsker, born 22 July 1920, died 20 December 2012, son of John P. and Elizabeth McKeown Holsker
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:WG9B-H52M
+1 FAMC @F1484@
+0 @I2772@ INDI
+1 NAME Margaret Mary /Holsker/
+1 SEX F
+1 BIRT
+2 DATE 16 MAR 1926
+2 PLAC DeKalb County, Illinois
+1 DEAT
+2 DATE 16 MAR 1926
+1 NOTE Died on the day she was born
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, Deaths and Stillbirths: Margaret Mary Holsker, 16 March 1926, Sycamore Township; parents John P. Holsker and Elizabeth A. McKeown (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:N3DB-NS6
+1 FAMC @F1484@
+0 @I2773@ INDI
+1 NAME Charles E. /Holsker/
+1 SEX M
+1 BIRT
+2 DATE 8 OCT 1930
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 22 MAR 2000
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Spring Township, Boone County, Illinois: John and Elizabeth Holsker with Alice, Everett and Charles (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWW7-QXP
+1 SOUR
+2 TITL Find a Grave index: Charles E. Holsker, 8 October 1930 to 22 March 2000, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:68JM-GXPZ
+1 FAMC @F1484@
+0 @I2774@ INDI
+1 NAME John Laurence /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 2 MAR 1921
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 11 JAN 1990
+1 NOTE His Social Security file names the parents. The grave index has 22 March as his birthday
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): John Laurence Dewane, born 2 March 1921, died 11 January 1990; parents John E. Dewane and Agnes Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQM-DHLP
+1 FAMC @F1485@
+0 @I2775@ INDI
+1 NAME Raymond Edward /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 23 JUN 1934
+2 PLAC Belvidere, Illinois
+1 DEAT
+2 DATE 28 MAY 2021
+1 NOTE Parents from his death notice of 2021
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Find a Grave index: Raymond Edward Dewane, 23 June 1934 to 28 May 2021, Belvidere, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:68JM-LY67
+1 FAMC @F1485@
+0 @I2776@ INDI
+1 NAME Emmet J. /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1919
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 19 JUN 2000
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 SOUR
+2 TITL Find a Grave index: Emmet J. Dewane, 1 March 1919 to 19 June 2000, Woodstock, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q249-QYNQ
+1 FAMC @F1486@
+0 @I2777@ INDI
+1 NAME Bernard T. /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 16 JUN 1921
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 20 FEB 2011
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 SOUR
+2 TITL Find a Grave index: Bernard T. Dewane, 16 June 1921 to 20 February 2011, Woodstock, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QV2L-NTNL
+1 FAMC @F1486@
+0 @I2778@ INDI
+1 NAME Leo M. /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 19 OCT 1922
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 19 NOV 1973
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 SOUR
+2 TITL Find a Grave index: Leo M. Dewane, 19 October 1922 to 19 November 1973, Woodstock, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVVV-KJCZ
+1 FAMC @F1486@
+0 @I2779@ INDI
+1 NAME Genevieve Ann /Dewane/
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1925
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 1 FEB 1991
+1 NOTE Her Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Genevieve Ann Dewane, born 19 January 1925, died 1 February 1991; parents Isabel A. Holsker and Emmit M. Dewane (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQ3-RY9F
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 FAMC @F1486@
+0 @I2780@ INDI
+1 NAME Donald /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 28 APR 1928
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 15 DEC 1998
+1 NOTE His Social Security file names the parents
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Social Security file (NUMIDENT): Donald Dewane, born 28 April 1928, died 15 December 1998; parents Emmett M. Dewane and Isabel A. Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KQS-FPSN
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 FAMC @F1486@
+0 @I2781@ INDI
+1 NAME John W. /Dewane/
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1930
+2 PLAC McHenry County, Illinois
+1 DEAT
+2 DATE 19 OCT 2016
+1 NOTE At home in 1940
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1940 US census, Chemung Township, McHenry County, Illinois: Emmet and Isabel Dewane and children (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KWRZ-3H6
+1 SOUR
+2 TITL Find a Grave index: John W. Dewane senior, 2 December 1930 to 19 October 2016, Woodstock, Illinois
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2DV-PWS6
+1 FAMC @F1486@
+0 @I2782@ INDI
+1 NAME Marjorie Ann /Holsker/
+1 SEX F
+1 BIRT
+2 DATE 24 JUN 1936
+2 PLAC Genoa Township, DeKalb County, Illinois
+1 DEAT
+2 DATE 7 OCT 2009
+1 NOTE At home in 1950
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1950 US census, Genoa Township, DeKalb County, Illinois: Casper, Cecilia and Marjorie Holsker (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6X1R-5H4X
+1 SOUR
+2 TITL Find a Grave index: Marjorie Ann Holsker Mrozek, 24 June 1936 to 7 October 2009, Genoa
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVK8-6S3R
+1 FAMC @F1487@
+0 @I2783@ INDI
+1 NAME Arthur /Twitchen/
+1 SEX M
+1 BIRT
+2 DATE ABT 1870
+2 PLAC England
+1 NOTE Born in England. Married Delia Merriman on 12 January 1898
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Illinois, County Marriages: Delia Merriman, born in Ireland about 1869, daughter of Richard Merriman and Bridget McCormick, married Arthur Twitchen at Hampshire, Kane County, 12 January 1898 (index only)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KFLP-6WT
+1 SOUR
+2 TITL 1900 US census, Elgin, Kane County, Illinois: Archie and Delia Twitchen and their son Roy, born November 1898 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSW2-3XV
+1 FAMS @F1488@
+0 @I2784@ INDI
+1 NAME John Roy /Twitchen/
+1 SEX M
+1 BIRT
+2 DATE 11 NOV 1898
+2 PLAC Elgin, Illinois
+1 NOTE Called Roy in the 1900 census, aged 1. His wartime draft card gives his birthday as 11 November
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL 1900 US census, Elgin, Kane County, Illinois: Archie and Delia Twitchen and their son Roy, born November 1898 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSW2-3XV
+1 FAMC @F1488@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -43717,6 +44599,9 @@
 1 CHIL @I2640@
 1 CHIL @I2641@
 1 CHIL @I2642@
+1 CHIL @I2736@
+1 CHIL @I2737@
+1 CHIL @I2738@
 0 @F1459@ FAM
 1 HUSB @I2643@
 1 WIFE @I2644@
@@ -43835,4 +44720,76 @@
 1 HUSB @I2721@
 1 WIFE @I2722@
 1 CHIL @I2723@
+0 @F1477@ FAM
+1 HUSB @I2738@
+1 WIFE @I2739@
+1 CHIL @I2741@
+0 @F1478@ FAM
+1 HUSB @I2738@
+1 WIFE @I2740@
+1 CHIL @I2743@
+1 CHIL @I2744@
+1 CHIL @I2745@
+1 CHIL @I2746@
+0 @F1479@ FAM
+1 HUSB @I2640@
+1 WIFE @I2747@
+1 CHIL @I2748@
+1 CHIL @I2749@
+1 CHIL @I2750@
+1 CHIL @I2751@
+1 CHIL @I2752@
+0 @F1480@ FAM
+1 HUSB @I2748@
+1 CHIL @I2755@
+1 CHIL @I2756@
+1 CHIL @I2757@
+0 @F1481@ FAM
+1 HUSB @I2749@
+1 WIFE @I2753@
+1 CHIL @I2758@
+1 CHIL @I2759@
+1 CHIL @I2760@
+0 @F1482@ FAM
+1 HUSB @I2752@
+1 WIFE @I2754@
+1 CHIL @I2761@
+1 CHIL @I2762@
+0 @F1483@ FAM
+1 HUSB @I2763@
+1 WIFE @I2641@
+1 CHIL @I2764@
+1 CHIL @I2766@
+1 CHIL @I2767@
+1 CHIL @I2768@
+0 @F1484@ FAM
+1 HUSB @I2764@
+1 WIFE @I2765@
+1 CHIL @I2770@
+1 CHIL @I2771@
+1 CHIL @I2772@
+1 CHIL @I2773@
+0 @F1485@ FAM
+1 HUSB @I2766@
+1 CHIL @I2774@
+1 CHIL @I2775@
+0 @F1486@ FAM
+1 HUSB @I2767@
+1 CHIL @I2776@
+1 CHIL @I2777@
+1 CHIL @I2778@
+1 CHIL @I2779@
+1 CHIL @I2780@
+1 CHIL @I2781@
+0 @F1487@ FAM
+1 HUSB @I2768@
+1 WIFE @I2769@
+1 CHIL @I2782@
+0 @F1488@ FAM
+1 HUSB @I2783@
+1 WIFE @I2642@
+1 CHIL @I2784@
+0 @F1489@ FAM
+1 HUSB @I2741@
+1 WIFE @I2742@
 0 TRLR
