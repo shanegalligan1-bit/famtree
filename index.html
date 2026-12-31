@@ -1309,6 +1309,7 @@ body.heroj #jn-open,body.hasme #br-open1,body.hasme #tell-open1{display:none}.dr
 .upday li.long .uptx{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.upday li .lk{padding:6px 0;min-height:32px}
 #ptable+*{margin-top:0}.pfind+.chips{margin:0 0 14px}
 @media(max-width:700px){#ptable,#ptable tbody{display:block}#ptable thead{display:none}#ptable tr{display:block;padding:12px 2px;border-bottom:1px solid var(--rule)}#ptable tr[hidden]{display:none}#ptable td{display:inline;padding:0;border:0;color:var(--muted);font-size:.92rem}#ptable td.n{display:block;color:var(--fg);font-size:1.05rem;font-weight:600;margin-bottom:2px}#ptable td:nth-child(2)::before{content:"Born "}#ptable td:nth-child(3)::before{content:"Died "}#ptable td:nth-child(2):not(.none)+td::before{content:" · Died "}#ptable td:nth-child(4){display:block}#ptable td:nth-child(n+5),#ptable td.none{display:none}}
+@media(max-width:700px){#hero .hp.r{display:none}}
 /* /VISITOR-CSS */
 
 </style>
@@ -7193,22 +7194,25 @@ for(const id in P){const r=REL[id]||{};P[id].par=r.par||[];P[id].sp=r.sp||[];P[i
 let BRANCH=null;try{BRANCH=JSON.parse(localStorage.getItem('gt-branch')||'null')}catch(e){}
 function slug(n){return 'u_'+n.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'')}
 function findByName(n){n=(n||'').trim().toLowerCase();if(!n)return null;for(const id in P){const pn=P[id].n.toLowerCase();if(pn===n||pn.replace(/\s*\(.*?\)\s*/g,' ').trim()===n)return id}return null}
-function applyBranch(b){if(!b||!b.name)return null;const by=b.name.trim();
-  const mk=(name,extra)=>{if(!name)return null;const ex=findByName(name);if(ex)return ex;const id=slug(name);if(!P[id])P[id]=Object.assign({n:name.trim(),b:'',d:'',pl:'',st:'hyp',line:'',role:'',facts:['Named by '+by+' — awaiting records'],src:[],gaps:['Not yet checked against records'],par:[],sp:[],g:'',ph:true},extra||{});return id};
-  const me=mk(by,{st:'liv',role:'Added by themselves',facts:['Added through Start your branch — awaiting confirmation'],gaps:[],ph:false});
-  const f=mk(b.f,{g:'m',pl:[b.fw,b.fy?'b. about '+b.fy:''].filter(Boolean).join(', '),b:b.fy?'c.'+b.fy:''});
-  const m=mk(b.m,{g:'f',pl:[b.mw,b.my?'b. about '+b.my:''].filter(Boolean).join(', '),b:b.my?'c.'+b.my:''});
-  const g1=mk(b.g1,{g:'m'}),g2=mk(b.g2,{g:'f'}),g3=mk(b.g3,{g:'m'}),g4=mk(b.g4,{g:'f'});
-  P[me].par=[f,m].filter(Boolean);if(f&&!P[f].par.length)P[f].par=[g1,g2].filter(Boolean);if(m&&!P[m].par.length)P[m].par=[g3,g4].filter(Boolean);
+// Someone already on the tree by this name, but only if the dates could fit: a newcomer's mother Mary Reilly is not the Mary Reilly born in 1810.
+function findFit(n,ok){n=(n||'').trim().toLowerCase();if(!n)return null;let hit=null;for(const id in P){const p=P[id],pn=p.n.toLowerCase();if((pn===n||pn.replace(/\s*\(.*?\)\s*/g,' ').replace(/\s+/g,' ').trim()===n)&&ok(id,p,+((String(p.b||'').match(/\d{4}/)||[0])[0]))){if(p.st==='liv')return id;hit=hit||id}}return hit}
+function applyBranch(b){if(!b||!b.name)return null;const by=b.name.trim(),yr=v=>+((String(v||'').match(/\d{4}/)||[0])[0]);
+  const parentOk=y=>(id,p,q)=>y?(q?Math.abs(q-y)<9:p.st==='liv'):p.st==='liv'||q>=1900,grandOk=y=>(id,p,q)=>y?(q?q<y-13&&q>y-60:p.st==='liv'):p.st==='liv'||q>=1870;
+  const mk=(name,extra,ok)=>{if(!name)return null;const ex=findFit(name,ok);if(ex)return ex;const id=slug(name);if(!P[id])P[id]=Object.assign({n:name.trim(),b:'',d:'',pl:'',st:'hyp',line:'',role:'',facts:['Named by '+by+' — awaiting records'],src:[],gaps:['Not yet checked against records'],par:[],sp:[],g:'',ph:true},extra||{});return id};
+  const me=mk(by,{st:'liv',role:'Added by themselves',facts:['Added through Start your branch — awaiting confirmation'],gaps:[],ph:false},(id,p)=>p.st==='liv');
+  const f=mk(b.f,{g:'m',pl:[b.fw,b.fy?'b. about '+b.fy:''].filter(Boolean).join(', '),b:b.fy?'c.'+b.fy:''},parentOk(yr(b.fy)));
+  const m=mk(b.m,{g:'f',pl:[b.mw,b.my?'b. about '+b.my:''].filter(Boolean).join(', '),b:b.my?'c.'+b.my:''},parentOk(yr(b.my)));
+  const g1=mk(b.g1,{g:'m'},grandOk(yr(b.fy))),g2=mk(b.g2,{g:'f'},grandOk(yr(b.fy))),g3=mk(b.g3,{g:'m'},grandOk(yr(b.my))),g4=mk(b.g4,{g:'f'},grandOk(yr(b.my)));
+  if(!P[me].par.length)P[me].par=[f,m].filter(Boolean);if(f&&!P[f].par.length)P[f].par=[g1,g2].filter(Boolean);if(m&&!P[m].par.length)P[m].par=[g3,g4].filter(Boolean);
   if(f&&m&&!P[f].sp.includes(m)){P[f].sp.push(m);P[m].sp.push(f)}
   if(b.rel==='spouse'&&b.link&&P[b.link]&&!P[me].sp.includes(b.link)){P[me].sp.push(b.link);P[b.link].sp.push(me)}
-  if(b.rel==='child'&&b.link&&P[b.link]&&!P[me].par.includes(b.link)){P[me].par.push(b.link);const sp=P[b.link].sp[0];if(sp&&!P[me].par.includes(sp)&&P[me].par.length<2)P[me].par.push(sp)}
+  if(b.rel==='child'&&b.link&&P[b.link]&&!P[me].par.includes(b.link)&&P[me].par.length<2){P[me].par.push(b.link);const sp=P[b.link].sp[0];if(sp&&!P[me].par.includes(sp)&&P[me].par.length<2)P[me].par.push(sp)}
   if(b.link&&P[b.link]&&!P[me].line)P[me].line=P[b.link].line;
   return me}
 const BRANCH_ME=applyBranch(BRANCH);
 // provisional people from "Tell us what you know" (kept in this browser until merged)
 function applyParsed(r,by){if(!r||!Array.isArray(r.people))return [];const made=[];const idOf={};
-  r.people.forEach(q=>{if(!q||!q.name)return;let id=q.id&&P[q.id]?q.id:findByName(q.name);if(!id){id=slug(q.name);if(!P[id])P[id]={n:q.name.trim(),b:q.born||'',d:q.died||'',pl:q.place||'',st:q.living?'liv':'hyp',line:'',role:'',facts:[(q.note?q.note+' — ':'')+'told to us by '+(by||'a family member')+'; awaiting records'],src:[],gaps:q.living?[]:['Not yet checked against records'],par:[],sp:[],g:q.gender==='m'||q.gender==='f'?q.gender:'',ph:true};made.push(id)}idOf[q.name]=id;if(q.key)idOf[q.key]=id});
+  r.people.forEach(q=>{if(!q||!q.name)return;const qy=+((String(q.born||'').match(/\d{4}/)||[0])[0]);let same=0;const nm=q.name.trim().toLowerCase();for(const x in P)if(P[x].n.toLowerCase().replace(/\s*\(.*?\)\s*/g,' ').trim()===nm)same++;let id=q.id&&P[q.id]?q.id:findFit(q.name,(i,p,y)=>qy?(y?Math.abs(y-qy)<7:p.st==='liv'):p.st==='liv'||same<2);if(!id){id=slug(q.name);if(!P[id])P[id]={n:q.name.trim(),b:q.born||'',d:q.died||'',pl:q.place||'',st:q.living?'liv':'hyp',line:'',role:'',facts:[(q.note?q.note+' — ':'')+'told to us by '+(by||'a family member')+'; awaiting records'],src:[],gaps:q.living?[]:['Not yet checked against records'],par:[],sp:[],g:q.gender==='m'||q.gender==='f'?q.gender:'',ph:true};made.push(id)}idOf[q.name]=id;if(q.key)idOf[q.key]=id});
   (r.links||[]).forEach(l=>{const a=idOf[l.a]||findByName(l.a)||(P[l.a]?l.a:null),b=idOf[l.b]||findByName(l.b)||(P[l.b]?l.b:null);if(!a||!b||a===b)return;
     if(l.rel==='parent'){if(!P[b].par.includes(a)&&P[b].par.length<2)P[b].par.push(a)}
     else if(l.rel==='child'){if(!P[a].par.includes(b)&&P[a].par.length<2)P[a].par.push(b)}
@@ -9167,7 +9171,7 @@ function show(){const s=S[at];card.textContent='';card.classList.remove('say-r',
   list.forEach(k=>{const j=JOURNEYS[k],b=el('button');b.type='button';b.setAttribute('aria-pressed',k===key);const o=rootOf(k,person);b.append(el('b',j.line),el('span',o?`${call(o)} to ${j.stops[j.stops.length-1].y}`:j.to));b.onclick=()=>{if(k===key)return;use(k);trip=null;hd='';show();kick();card.querySelector('[aria-pressed=true]').focus()};w.append(b)});
   if(!more&&fit.length&&fit.length<all.length){const b=el('button','Other lines','jn-more');b.type='button';b.onclick=()=>{more=true;show();card.querySelector('[aria-pressed=true]').focus()};cp.append(' ',b)}
   card.insertBefore(cp,h.nextSibling);if(list.length>1)card.insertBefore(w,cp.nextSibling)}
- if(s.intro||s.end){const g=el('div',null,'go'),a=el('button',s.intro?(none?`Start ${call(s.who[0])}’s journey instead`:'Start the journey'):'Travel home to today');a.type='button';a.onclick=()=>s.intro?(calm&&!(voice&&spoken())?go(1):play()):home();g.append(a);vb.hidden=!spoken();if(s.end){const b=el('button',`Open ${P[J.end].n.split(' ')[0]}’s page`);b.type='button';b.onclick=()=>leave(J.end);g.append(b)}card.append(g);const cp=card.querySelector('.jn-cap'),w=card.querySelector('.jn-pick.many');if(w)card.append(cp,w)}
+ if(s.intro||s.end){const g=el('div',null,'go'),a=el('button',s.intro?(none?`Start ${call(s.who[0])}’s journey instead`:'Start the journey'):'Travel home to today');a.type='button';a.onclick=()=>{if(!s.intro)return home();const w=calm&&!(voice&&spoken());begun=true;hush();w?go(1):play()};g.append(a);vb.hidden=!spoken();if(s.end){const b=el('button',`Open ${P[J.end].n.split(' ')[0]}’s page`);b.type='button';b.onclick=()=>leave(J.end);g.append(b)}card.append(g);const cp=card.querySelector('.jn-cap'),w=card.querySelector('.jn-pick.many');if(w)card.append(cp,w)}
  card.classList.remove('off');evb.classList.remove('on');bar();dwell=2200+(s.rec+s.times).split(' ').length*(s.img?235:205);speak()}
 function bar(){[...$('jn-dots').children].forEach((b,i)=>i===at?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));$('jn-b').disabled=at===0;$('jn-n').disabled=at===N-1;const p=$('jn-play');p.innerHTML=sv(auto?'s':'p');p.setAttribute('aria-label',auto?'Pause':'Play')}
 function go(i,quick){if(i===at&&!trip)return;hush();const a=Math.round(cam),fwd=i<at,near=Math.abs(i-at)===1&&!trip;card.classList.add('off');evb.classList.remove('on');
@@ -9701,6 +9705,11 @@ const moreBtn=(t,f)=>{const b=mk('button','btn ghost more3',t);b.type='button';b
    const rest=L.slice(i?2:KEEP);if(rest.length){rest.forEach(x=>x.hidden=true);d.append(moreBtn(`Show ${rest.length} more from ${d.querySelector('h3').textContent.replace(/ \d{4}$/,'')}`,e=>{rest.forEach(x=>x.hidden=false);e.target.remove()}))}})}
 {const pl=document.getElementById('plist');let b=null;const all=()=>{pl.classList.remove('few');if(b)b.remove()};
  document.querySelector('nav.tabs button[data-view="explore"]').addEventListener('click',()=>{if(b||pl.children.length<9)return;pl.classList.add('few');b=moreBtn(`Show all ${pl.children.length} places`,all);pl.after(b)});document.getElementById('mapMine').addEventListener('click',all)}
+// ---- a change of view shows the chart they asked for, and never an empty one ----
+let lent=null;document.querySelectorAll('.seg button[id^="lay-"]').forEach(b=>b.addEventListener('click',()=>{if(lent&&b.id!=='lay-desc'){const l=lent;lent=null;if(fanRoot===l.to){window.descMode=false;setFanRoot(l.from)}}},true));
+document.querySelectorAll('.seg button[id^="lay-"]').forEach(b=>b.addEventListener('click',()=>{
+  if(b.id==='lay-desc'&&!countDesc(fanRoot)){const A=ancestors(fanRoot),L=Object.keys(A).filter(x=>A[x]===2&&countDesc(x)>1),x=(L.length?L:Object.keys(A).filter(x=>A[x]===1)).sort((a,b)=>countDesc(b)-countDesc(a))[0];if(x){lent={from:fanRoot,to:x};setFanRoot(x)}}
+  if(innerWidth<700)requestAnimationFrame(()=>{const t=b.closest('.seg'),y=t.getBoundingClientRect().top+scrollY-70;if(scrollY<y)scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}));
 drawHero();drawAsk();
 window.VISITOR={findPeople,kin,wow,times,asks,placeText,WOW};
 }
