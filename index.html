@@ -6620,7 +6620,21 @@ function applyParsed(r,by){if(!r||!Array.isArray(r.people))return [];const made=
 let NOTES=[];try{NOTES=JSON.parse(localStorage.getItem('gt-notes')||'[]')}catch(e){}
 NOTES.forEach(n=>{try{applyParsed(n.parsed,n.by)}catch(e){}});
 // Fill the "I am" pickers first, so they work even if something further down fails on an older browser
-function fillPicker(w){if(!w)return;w.innerHTML='';const o=document.createElement('option');o.value='';o.textContent='just visiting';w.appendChild(o);Object.entries(P).filter(([,p])=>p.st==='liv').sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const op=document.createElement('option');op.value=id;op.textContent=p.n+(id.startsWith('u_')?' (you added)':'');w.appendChild(op)})}
+// Who the "I am" pickers offer: the family, not the distant relatives the research has turned up.
+// Anyone who shares a great-grandparent or nearer with the household, plus husbands, wives and their close people.
+const HOME=['shane','kelley'];let FAMSET=null;
+function nearestShared(root,id,A){A=A||ancestors(root);const B=ancestors(id);let best=null;
+  for(const c in A)if(c in B||c===id){const d=A[c]+(c===id?0:B[c]);if(!best||d<best.d||(d===best.d&&A[c]<A[best.c]))best={c,d,up:A[c]}}
+  if(!best&&id in A)best={c:id,d:A[id],up:A[id]};return best}
+function isFamily(id){if(HOME.includes(id))return true;if(!P[id])return false;
+  if(!FAMSET){FAMSET=new Set();const kids={};for(const k in P)(P[k].par||[]).forEach(q=>(kids[q]=kids[q]||[]).push(k));
+    const q=[];HOME.forEach(h=>{if(P[h]){FAMSET.add(h);q.push([h,0])}});
+    while(q.length){const [x,d]=q.shift();if(d>=6)continue;[...(P[x].par||[]),...(P[x].sp||[]),...(kids[x]||[])].forEach(y=>{if(P[y]&&!FAMSET.has(y)){FAMSET.add(y);q.push([y,d+1])}})}}
+  if(FAMSET.has(id))return true;
+  for(const h of HOME){if(!P[h])continue;const A=ancestors(h);
+    for(const x of [id,...(P[id].sp||[])]){if(ancestors(x)[h]!==undefined)return true;const n=nearestShared(h,x,A);if(n&&n.up<=3)return true}}
+  return false}
+function fillPicker(w){if(!w)return;w.innerHTML='';const o=document.createElement('option');o.value='';o.textContent='just visiting';w.appendChild(o);(()=>{const L=Object.entries(P).filter(([,p])=>p.st==='liv');const F=L.filter(([i])=>{try{return isFamily(i)}catch(e){return true}});return F.length?F:L})().sort((a,b)=>a[1].n.localeCompare(b[1].n)).forEach(([id,p])=>{const op=document.createElement('option');op.value=id;op.textContent=p.n+(id.startsWith('u_')?' (you added)':'');w.appendChild(op)})}
 try{fillPicker(document.getElementById('whoami'));fillPicker(document.getElementById('whoami0'));fillPicker(document.getElementById('whoami1'))}catch(e){console.error(e)}
 for(const id in P){P[id].sp.forEach(s=>{if(P[s]&&!P[s].sp.includes(id))P[s].sp.push(id)});}
 
