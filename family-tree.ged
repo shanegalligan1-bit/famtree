@@ -15224,8 +15224,25 @@
 1 BIRT
 2 DATE 26 SEP 1866
 2 PLAC Tooreenagrena, Newmarket, Co. Cork
+1 DEAT
+2 DATE 9 NOV 1942
 1 NOTE Born 26 September 1866 at Tooreenagrena to Patrick Shine, labourer, and Margaret formerly McAuliffe
-1 NOTE Likely this family, on the same reasoning as Daniel
+1 NOTE His parents were still at Tooreenagrena when their son Patrick was born in 1868, and at Tourbeg, where the later children were born, when he died in 1870. That ties Timothy to this household
+1 NOTE He went to New York, where he married Hannah Sullivan on 22 August 1897. The record names his parents as Patrick and Margaret McAuliffe (index)
+1 NOTE Their daughter Margaret was born in Manhattan on 27 April 1899 and died that July, ten weeks old
+1 NOTE He was in the citizenship records in 1919 and 1922, giving his birth as 20 September 1866 in Co. Cork. He died in Brooklyn on 9 November 1942, aged 76, in the care of the Little Sisters of the Poor. The death record again names Patrick Shine and Margaret McAuliffe (indexes)
+1 SOUR
+2 TITL New York City marriage index, 22 August 1897: Timothy Shine, born Ireland about 1866, son of Patrick and Margaret McAuliffe, to Hannah Sullivan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24C5-G71
+1 SOUR
+2 TITL New York City birth and death indexes: Margaret Shine, daughter of Timothy Shine and Hannah Sullivan, born Manhattan, 27 April 1899, died there 8 July 1899
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WWZ-FRW
+1 SOUR
+2 TITL New York naturalization index, 1922: Timothy Shine, born Cork, 20 September 1866; wife Hannah
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:WDVJ-123Z
+1 SOUR
+2 TITL New York City death index: Timothy Shine, 76, single, died Brooklyn, 9 November 1942, in the care of the Little Sisters of the Poor; parents Patrick Shine and Margaret McAuliffe
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WY5-7XD
 1 FAMC @F739@
 0 @I1305@ INDI
 1 NAME Patrick /Shine/
@@ -15250,11 +15267,25 @@
 1 BIRT
 2 DATE 8 SEP 1872
 2 PLAC Tourbeg, Newmarket, Co. Cork
+1 DEAT
+2 DATE 11 APR 1923
 1 NOTE Born 8 September 1872 at Tourbeg to Patrick Shine and Margaret formerly McAuliffe
+1 NOTE She married Lawrence Shine in Manhattan on 7 June 1900. He was a Shine from the same part of Cork, so her surname did not change. The record names her parents as Patrick and Margaret McAuliffe (index)
+1 NOTE They lived in Brooklyn and had six children by 1915. She died there on 11 April 1923, aged 50 (indexes)
 1 SOUR
 2 TITL Civil birth: Margaret Shine, 8 Sep 1872, Tourbeg (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-10085706
+1 SOUR
+2 TITL New York City marriage index, 7 June 1900: Lawrence Shine, 27, son of Dan and Ellen Nolan, to Maggie Shine, 27, daughter of Patrick and Margaret 'McCauliff', both born Ireland
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SC-FTM
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 SOUR
+2 TITL New York City death index: Margaret Shine, 50, wife of Lawrence, died Brooklyn, 11 April 1923; parents Patrick Shine and Margaret 'McAnloff'
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WBK-774
 1 FAMC @F739@
+1 FAMS @F1514@
 0 @I1307@ INDI
 1 NAME Julia /Shine/
 1 SEX F
@@ -15850,9 +15881,29 @@
 1 NOTE Very probably the wife of William McCarthy senior of Rowel. The baptism year matches her son's age in the 1901 census exactly, and of eight William McCarthys baptised in north and east Cork in those years to a father William, this is the on
 1 NOTE Her son named his daughter Johanna in 1891, the usual pattern for a father's mother
 1 NOTE Amber because the baptism gives no townland, and McCarthy is a common name in the parish
+1 NOTE Seven children of William McCarthy and Johanna Brown are now found at Newmarket, from Mary in 1845 to a second Eliza in 1865 (indexes). A Johanna was baptised on 2 June 1849, which fits Johannah McCarthy of Rowel, who married in 1878
+1 NOTE Eliza's civil birth entry of 7 June 1865 gives the townland. If it says Rowel, it proves this link
 1 SOUR
 2 TITL Church baptism record: William McCarthy, 9 Jun 1847, Newmarket; father William McCarthy, mother Johanna Brown; sponsors Jeremiah Connill and Catherine Sullivan (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 14 December 1845: Mary, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X399-KGMV
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 2 June 1849: Johanna, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X3MT-9968
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 17 February 1851: Catharine, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39W-WHF1
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 8 January 1853: Julia, daughter of William McCarthy and Johanna Browne
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39C-6K4C
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 11 November 1858: Eliza, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39W-QP6N
+1 SOUR
+2 TITL Civil birth index, Newmarket, Co. Cork, 7 June 1865: Eliza, daughter of William McCarthy and Johanna Brown (index only; the entry itself will give the townland)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPR1-39FN
 1 FAMS @F814@
 0 @I1350@ INDI
 1 NAME Honora /Gear/
@@ -20302,6 +20353,7 @@
 1 NOTE We first gave him a death on 25 February 1916, but that Patrick was a retired farmer and fits a different man, Patrick Shine of Taur Beg. Patsy was a labourer, and his wife was still described as a wife, not a widow, when she died that Apri
 1 NOTE He very probably had a brother John, a dairyman, who died on 12 July 1886 aged 64. The informant was 'Patrick Shine, his mark, Brother, Inchintotane'
 1 NOTE New on 30 December 2026: Daniel Shine and Johanna Galvin are now his probable parents. They were living at Inchantotane when they baptised a daughter Johanna in June 1823. No record names his parents, so they stay in amber
+1 NOTE Three of his children made their lives in New York: Timothy, Margaret and Patrick. Their marriage and death records there name their parents as Patrick Shine and Margaret McAuliffe (indexes)
 1 SOUR
 2 TITL 1901 census, Inchantotane, Clonfert East DED, Co. Cork — Shine households (house 8: Patrick 74, Margaret 64, James 29, Patrick 21; house 13: Humphrey 50, Hannah 46)
 2 NOTE https://www.census.nationalarchives.ie/pages/1901/Cork/Clonfert_East/Inchantotane/
@@ -20332,6 +20384,15 @@
 1 SOUR
 2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
 2 NOTE https://registers.nli.ie/pages/vtls000634910_015
+1 SOUR
+2 TITL New York City marriage index, 22 August 1897: Timothy Shine, born Ireland about 1866, son of Patrick and Margaret McAuliffe, to Hannah Sullivan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24C5-G71
+1 SOUR
+2 TITL New York City marriage index, 7 June 1900: Lawrence Shine, 27, son of Dan and Ellen Nolan, to Maggie Shine, 27, daughter of Patrick and Margaret 'McCauliff', both born Ireland
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SC-FTM
+1 SOUR
+2 TITL New York City marriage index, 31 October 1901: Patrick Shine, born Ireland about 1879, son of Patrick and Margaret 'McAudiff', to Annie Kelleher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SL-T6T
 1 FAMS @F739@
 1 FAMC @F1448@
 0 @I1559@ INDI
@@ -20352,6 +20413,7 @@
 1 NOTE The wedding was six years before civil registration began, which accounts for the three children born before the first registered birth in 1864
 1 NOTE Baptised at Newmarket on 31 January 1838, daughter of James McAuliffe and Johanna Curtin. Her godfather was a Jeremiah Shine, twenty years before she married Patsy Shine, so the two families were already close
 1 NOTE Background, not a record of this family: a hedge school ran in Inchintotane from 1850 to 1894 under a Mr John Sullivan, in a farmhouse later owned by Eugene Nunan. Children paid a small sum each quarter and made their own slates. The Shine children, born from about 1859 to 1881, very probably went there
+1 NOTE New York records of three of her children, from 1897 to 1942, all name her as Margaret McAuliffe, in one spelling or another (indexes)
 1 SOUR
 2 TITL 1901 census, Inchantotane, Clonfert East DED, Co. Cork — Shine households (house 8: Patrick 74, Margaret 64, James 29, Patrick 21; house 13: Humphrey 50, Hannah 46)
 2 NOTE https://www.census.nationalarchives.ie/pages/1901/Cork/Clonfert_East/Inchantotane/
@@ -20381,6 +20443,15 @@
 1 SOUR
 2 TITL Schools' Collection (Dúchas): 'Inchintotane Hedge School', collected by John McAuliffe, 1937-38
 2 NOTE https://www.duchas.ie/en/cbes/4921733/4901418/5180559
+1 SOUR
+2 TITL New York City marriage index, 22 August 1897: Timothy Shine, born Ireland about 1866, son of Patrick and Margaret McAuliffe, to Hannah Sullivan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24C5-G71
+1 SOUR
+2 TITL New York City death index: Margaret Shine, 50, wife of Lawrence, died Brooklyn, 11 April 1923; parents Patrick Shine and Margaret 'McAnloff'
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WBK-774
+1 SOUR
+2 TITL US Social Security file (index): Patrick Shine, born Co. Cork, 30 May 1880; parents Patrick Shine and Margaret McAuliffe; applied February 1937
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4J-6D6L
 1 FAMS @F739@
 1 FAMC @F816@
 0 @I1560@ INDI
@@ -36447,12 +36518,17 @@
 1 NAME Johannah /McCarthy/
 1 SEX F
 1 BIRT
+2 DATE 2 JUN 1849
 2 PLAC Rowel, Meelin, Newmarket, Co. Cork
 1 NOTE Of Rowel when she married Humphrey Shine of Inchantotane at Meelin on 17 February 1878. Her father was William McCarthy, farmer, already dead
 1 NOTE Probably a daughter of the William McCarthy who died at Rowel in January 1872, and so a sister of William McCarthy of Rowls: the father's name, the townland and the date all fit. No record states it
+1 NOTE Probably the Johanna baptised at Newmarket on 2 June 1849, daughter of William McCarthy and Johanna Brown (index). That entry gives no townland
 1 SOUR
 2 TITL Civil marriage: Humphrey Shine of Inchintotane, farmer, and Johannah McCarthy of Rowel, 17 Feb 1878, Meelin; fathers Patrick Shine, farmer, living, and William McCarthy, farmer, deceased; witnesses William McCarthy and Roger D. Sullivan (register image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1878/11096/8061285.pdf
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 2 June 1849: Johanna, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X3MT-9968
 1 FAMC @F814@
 1 FAMS @F1446@
 0 @I2600@ INDI
@@ -41332,6 +41408,281 @@
 2 TITL Beatrice Daily Sun, Beatrice, Nebraska, 26 June 1920: death of Mrs Sarah Phelan (copied on Find a Grave)
 2 NOTE https://www.findagrave.com/memorial/55518244
 1 FAMC @F843@
+0 @I2915@ INDI
+1 NAME Patrick /Shine/
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1879
+1 DEAT
+2 DATE 7 AUG 1937
+1 NOTE Born 2 May 1879 at Toorbeg to Patrick Shine and Margaret formerly McAuliffe (register image read). He was at home at Inchantotane in the 1901 census
+1 NOTE He went to New York that year and married Annie Kelleher there on 31 October 1901. The record names his parents as Patrick and Margaret McAuliffe (index)
+1 NOTE They lived in Manhattan and lost three of their children young: Daniel at five months in 1909, a baby girl in March 1913, and Patrick, a schoolboy of ten, four months later
+1 NOTE By 1920 he had married again, to a widow, Mary Nulty, and had four stepchildren. He worked as a longshoreman and died in Manhattan on 7 August 1937, aged 58 (indexes)
+1 NOTE In later life he gave his birthday as 30 May, in 1879 or 1880, not 2 May
+1 SOUR
+2 TITL Civil birth, Patrick Shine, 2 May 1879, 'Tour' — father Patrick Shine, quarryman; mother Margaret formerly McAuliffe (Kanturk district, Newmarket registrar, entry 116)
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-9826575
+1 SOUR
+2 TITL 1901 census, Inchantotane, Clonfert East DED, Co. Cork — Shine households (house 8: Patrick 74, Margaret 64, James 29, Patrick 21; house 13: Humphrey 50, Hannah 46)
+2 NOTE https://www.census.nationalarchives.ie/pages/1901/Cork/Clonfert_East/Inchantotane/
+1 SOUR
+2 TITL New York City marriage index, 31 October 1901: Patrick Shine, born Ireland about 1879, son of Patrick and Margaret 'McAudiff', to Annie Kelleher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SL-T6T
+1 SOUR
+2 TITL US census 1910, Manhattan (index): Patrick Shine, 29, Annie, 26, Patrick, 6, Elizabeth, 5, Margaret, 4
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M5QP-TK1
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 SOUR
+2 TITL US Social Security file (index): Patrick Shine, born Co. Cork, 30 May 1880; parents Patrick Shine and Margaret McAuliffe; applied February 1937
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6K4J-6D6L
+1 SOUR
+2 TITL New York City birth and death indexes: Daniel Shine, son of Patrick Shine and Anna Kelleher, born Manhattan, 6 October 1908, died there 30 March 1909
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WC2-M7Y
+1 SOUR
+2 TITL New York City death index: a baby girl of Patrick Shine and Annie Kelleher, born 9 May 1912, died Manhattan, 7 March 1913
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WMH-YCL
+1 SOUR
+2 TITL New York City death index: Patrick Shine, 58, longshoreman, 35 years in the city, died Manhattan, 7 August 1937; wife Mary
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WK1-F5D
+1 FAMC @F739@
+1 FAMS @F1515@
+0 @I2916@ INDI
+1 NAME Annie /Kelleher/
+1 SEX F
+1 BIRT
+2 DATE ABT 1884
+1 NOTE Married Patrick Shine in Manhattan on 31 October 1901. She was 26 in the 1910 census. Her last child was born about 1914, and by 1920 her husband had married again, so she died between those years (indexes)
+1 SOUR
+2 TITL New York City marriage index, 31 October 1901: Patrick Shine, born Ireland about 1879, son of Patrick and Margaret 'McAudiff', to Annie Kelleher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SL-T6T
+1 SOUR
+2 TITL US census 1910, Manhattan (index): Patrick Shine, 29, Annie, 26, Patrick, 6, Elizabeth, 5, Margaret, 4
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M5QP-TK1
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 FAMS @F1515@
+0 @I2917@ INDI
+1 NAME Patrick /Shine/
+1 SEX M
+1 BIRT
+2 DATE ABT 1903
+1 DEAT
+2 DATE 8 JUL 1913
+1 NOTE A schoolboy of ten when he died in Manhattan on 8 July 1913, four months after his baby sister (index)
+1 SOUR
+2 TITL US census 1910, Manhattan (index): Patrick Shine, 29, Annie, 26, Patrick, 6, Elizabeth, 5, Margaret, 4
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M5QP-TK1
+1 SOUR
+2 TITL New York City death index: Patrick Shine, schoolboy, 10, died Manhattan, 8 July 1913; parents Patrick Shine and Annie Kelleher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WM8-R1V
+1 FAMC @F1515@
+0 @I2918@ INDI
+1 NAME Elizabeth /Shine/
+1 SEX F
+1 BIRT
+2 DATE ABT 1905
+1 NOTE Aged 5 with her parents in 1910, and 15 with her father and stepmother in 1920. The 1920 index gives her surname as Collins, which may be a misreading
+1 SOUR
+2 TITL US census 1910, Manhattan (index): Patrick Shine, 29, Annie, 26, Patrick, 6, Elizabeth, 5, Margaret, 4
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M5QP-TK1
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 FAMC @F1515@
+0 @I2919@ INDI
+1 NAME Margaret /Shine/
+1 SEX F
+1 BIRT
+2 DATE 8 FEB 1906
+1 NOTE Born in Manhattan on 8 February 1906. She was with her father and stepmother in 1920 (indexes)
+1 SOUR
+2 TITL New York City birth index: Margaret Shine, born Manhattan, 8 February 1906, daughter of Patrick Shine and Anna Kelleher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WH9-7W3
+1 SOUR
+2 TITL US census 1910, Manhattan (index): Patrick Shine, 29, Annie, 26, Patrick, 6, Elizabeth, 5, Margaret, 4
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M5QP-TK1
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 FAMC @F1515@
+0 @I2920@ INDI
+1 NAME Daniel /Shine/
+1 SEX M
+1 BIRT
+2 DATE ABT 1910
+1 NOTE Aged 9 with his father and stepmother in 1920. He was given the name of the brother who died in 1909 (index)
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 SOUR
+2 TITL New York City birth and death indexes: Daniel Shine, son of Patrick Shine and Anna Kelleher, born Manhattan, 6 October 1908, died there 30 March 1909
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WC2-M7Y
+1 FAMC @F1515@
+0 @I2921@ INDI
+1 NAME Anna Marie /Shine/
+1 SEX F
+1 BIRT
+2 DATE ABT 1914
+1 NOTE Aged 6 with her father and stepmother in 1920. She married Robert Schleicher in Manhattan on 24 April 1937. The record names her parents as Patrick and Anna Kelleher (indexes)
+1 SOUR
+2 TITL US census 1920, Manhattan (index): Patrick Shine, 40, second wife Mary, 48, Elizabeth, 15 (surname indexed Collins), Margaret, 13, Daniel, 9, Annie, 6, and four Nulty stepchildren
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:MJYQ-N93
+1 SOUR
+2 TITL New York City marriage index, 24 April 1937: Anna Marie Shine, born New York about 1914, daughter of Patrick and Anna Kelleher, to Robert Schleicher
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:248R-TRB
+1 FAMC @F1515@
+0 @I2922@ INDI
+1 NAME Lawrence /Shine/
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1874
+1 NOTE Married Margaret Shine in Manhattan on 7 June 1900. The record names his parents as Dan Shine and Ellen Nolan (index)
+1 NOTE He gave his birthplace as 'Glounakeel' when he became a citizen, which is probably Glennakeel, near Rockchapel. How his Shines were related to his wife's is not known
+1 NOTE He was still living in 1940, in Queens, with his daughters Helen and Margaret (index)
+1 SOUR
+2 TITL New York City marriage index, 7 June 1900: Lawrence Shine, 27, son of Dan and Ellen Nolan, to Maggie Shine, 27, daughter of Patrick and Margaret 'McCauliff', both born Ireland
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:24SC-FTM
+1 SOUR
+2 TITL New York naturalization indexes, 1907 and 1913: Lawrence Shine, born 'Glounakeel', Ireland, 25 March 1874
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:7V3C-MKMM
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 SOUR
+2 TITL US census 1940, Queens, New York (index): Lawrence Shine with his daughters Helen and Margaret
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K797-KFD
+1 FAMS @F1514@
+0 @I2923@ INDI
+1 NAME Patrick Henry /Shine/
+1 SEX M
+1 BIRT
+2 DATE 12 MAY 1901
+1 DEAT
+2 DATE FEB 1976
+1 NOTE Born in Manhattan on 12 May 1901, the eldest of the six. He died in February 1976 and is buried at Saint Charles Cemetery, East Farmingdale (indexes)
+1 SOUR
+2 TITL New York City birth index: Patrick Henry Shine, born Manhattan, 12 May 1901, son of Lawrence and Margaret Shine
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WWL-MNW
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 SOUR
+2 TITL Find a Grave index: Patrick Henry Shine, 12 May 1901 to February 1976, Saint Charles Cemetery, East Farmingdale, New York
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:Q2DK-T58Y
+1 FAMC @F1514@
+0 @I2924@ INDI
+1 NAME Donald /Shine/
+1 SEX M
+1 BIRT
+2 DATE ABT 1903
+1 NOTE Aged 12 in the 1915 state census, where the index has his name as Donald. It could be a misreading of Daniel, his grandfather's name
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 FAMC @F1514@
+0 @I2925@ INDI
+1 NAME Ellen Elizabeth /Shine/
+1 SEX F
+1 BIRT
+2 DATE 28 DEC 1904
+1 NOTE Born in Brooklyn on 28 December 1904. She was living with her father and sister Margaret in Queens in 1940 (indexes)
+1 SOUR
+2 TITL New York City birth index: Ellen Elizabeth Shine, born Brooklyn, 28 December 1904, daughter of Lawrence and Margaret Shine
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WC3-LCN
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 SOUR
+2 TITL US census 1940, Queens, New York (index): Lawrence Shine with his daughters Helen and Margaret
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K797-KFD
+1 FAMC @F1514@
+0 @I2926@ INDI
+1 NAME Margaret /Shine/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1906
+1 NOTE Born in Brooklyn on 5 September 1906. She was living with her father and sister Helen in Queens in 1940 (indexes)
+1 SOUR
+2 TITL New York City birth index: Margaret Shine, born Brooklyn, 5 September 1906, daughter of Lawrence and Margaret Shine
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:2WDM-L1V
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 SOUR
+2 TITL US census 1940, Queens, New York (index): Lawrence Shine with his daughters Helen and Margaret
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K797-KFD
+1 FAMC @F1514@
+0 @I2927@ INDI
+1 NAME Elizabeth /Shine/
+1 SEX F
+1 BIRT
+2 DATE ABT 1910
+1 NOTE Aged 5 with her parents in the 1915 state census (index)
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 FAMC @F1514@
+0 @I2928@ INDI
+1 NAME Anna /Shine/
+1 SEX F
+1 BIRT
+2 DATE ABT 1912
+1 NOTE Aged 3 with her parents in the 1915 state census (index)
+1 SOUR
+2 TITL New York state census 1915, New York City (index): Lawrence Shine, 41, Margaret, 41, and children Patrick, 14, Donald, 12, Helen, 10, Margaret, 8, Elizabeth, 5, Anna, 3
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:K9RM-QVS
+1 FAMC @F1514@
+0 @I2929@ INDI
+1 NAME Mary /McCarthy/
+1 SEX F
+1 BIRT
+2 DATE 14 DEC 1845
+1 NOTE Baptised at Newmarket on 14 December 1845, daughter of William McCarthy and Johanna Brown (index)
+1 NOTE Placed here because the parents' names match William's own baptism in the same parish. The entry gives no townland
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 14 December 1845: Mary, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X399-KGMV
+1 FAMC @F814@
+0 @I2930@ INDI
+1 NAME Catharine /McCarthy/
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1851
+1 NOTE Baptised at Newmarket on 17 February 1851, daughter of William McCarthy and Johanna Brown (index)
+1 NOTE Placed here because the parents' names match William's own baptism in the same parish. The entry gives no townland
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 17 February 1851: Catharine, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39W-WHF1
+1 FAMC @F814@
+0 @I2931@ INDI
+1 NAME Julia /McCarthy/
+1 SEX F
+1 BIRT
+2 DATE 8 JAN 1853
+1 NOTE Baptised at Newmarket on 8 January 1853, daughter of William McCarthy and Johanna Browne (index)
+1 NOTE Placed here because the parents' names match William's own baptism in the same parish. The entry gives no townland
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 8 January 1853: Julia, daughter of William McCarthy and Johanna Browne
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39C-6K4C
+1 FAMC @F814@
+0 @I2932@ INDI
+1 NAME Eliza /McCarthy/
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1865
+1 NOTE Born on 7 June 1865, daughter of William McCarthy and Johanna Brown (index). An older sister Eliza, baptised on 11 November 1858, had probably died
+1 NOTE Her civil birth entry has not been read. It will give the townland, and so could prove whether Johanna Brown was the wife of William McCarthy of Rowel
+1 SOUR
+2 TITL Civil birth index, Newmarket, Co. Cork, 7 June 1865: Eliza, daughter of William McCarthy and Johanna Brown (index only; the entry itself will give the townland)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPR1-39FN
+1 SOUR
+2 TITL Catholic baptism index, Newmarket, Co. Cork, 11 November 1858: Eliza, daughter of William McCarthy and Johanna Brown
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39W-QP6N
+1 FAMC @F814@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -44224,6 +44575,7 @@
 1 CHIL @I1308@
 1 CHIL @I1555@
 1 CHIL @I1560@
+1 CHIL @I2915@
 0 @F740@ FAM
 1 HUSB @I1730@
 1 WIFE @I1731@
@@ -44610,6 +44962,10 @@
 1 WIFE @I1349@
 1 CHIL @I1557@
 1 CHIL @I2599@
+1 CHIL @I2929@
+1 CHIL @I2930@
+1 CHIL @I2931@
+1 CHIL @I2932@
 0 @F815@ FAM
 1 HUSB @I1561@
 1 WIFE @I1562@
@@ -47414,4 +47770,25 @@
 1 WIFE @I2892@
 1 CHIL @I2899@
 1 CHIL @I2900@
+0 @F1514@ FAM
+1 HUSB @I2922@
+1 WIFE @I1306@
+1 MARR
+2 DATE 7 JUN 1900
+1 CHIL @I2923@
+1 CHIL @I2924@
+1 CHIL @I2925@
+1 CHIL @I2926@
+1 CHIL @I2927@
+1 CHIL @I2928@
+0 @F1515@ FAM
+1 HUSB @I2915@
+1 WIFE @I2916@
+1 MARR
+2 DATE 31 OCT 1901
+1 CHIL @I2917@
+1 CHIL @I2918@
+1 CHIL @I2919@
+1 CHIL @I2920@
+1 CHIL @I2921@
 0 TRLR
