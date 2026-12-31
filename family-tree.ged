@@ -40099,12 +40099,16 @@
 2 DATE ABT 1905
 1 NOTE Born in Co. Leitrim, by his wife's citizenship papers. In 1950 he managed a bar and grill and was living in Queens, New York, aged 44 (index)
 1 NOTE A family tree on FamilySearch gives his years as 1904 to 1969, with no source
+1 NOTE He and Lizzie had two children, John and Patricia, both born in New York
 1 SOUR
 2 TITL New York naturalization, Brooklyn, 10 May 1944 (index): Elizabeth Mary or Lizzie Mary Wrynn or Donnelly, born 3 June 1909 at Mullagh, Westmeath; husband Patrick
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:657S-R1RM
 1 SOUR
 2 TITL US census 1950, Queens Village, Queens, New York (index): Patrick Wrynn, 44, manager, bar and grill, born in Ireland; Elizabeth A., wife, 40, born in Ireland; son John F.; daughter Patricia A.
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XT2-J4XJ
+1 SOUR
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
 1 FAMS @F1505@
 0 @I2835@ INDI
 1 NAME John /Donnelly/
@@ -40829,6 +40833,41 @@
 1 SOUR
 2 TITL The Herald and News, Klamath Falls, 20 November 2005: the death notice of Jane Elizabeth Verling, indexed by GenealogyBank, which names her surviving children. The index runs sons-in-law and daughters-in-law together with the children, so o
 1 FAMC @F1510@
+0 @I2885@ INDI
+1 NAME Rev. John F. Wrynn /SJ/
+1 SEX M
+1 BIRT
+2 DATE 4 FEB 1940
+2 PLAC Jackson Heights, New York
+1 DEAT
+2 DATE 22 JAN 2018
+1 NOTE Born at Jackson Heights on 4 February 1940, son of Patrick Wrynn and Elizabeth Donnelly of Mullagh. He was 10 and his sister Patricia 1 when the 1950 census found them at Queens Village
+1 NOTE He entered the Jesuits, studied at Bellarmine College, Plattsburgh, and Loyola Seminary, Shrub Oak, read theology at Amsterdam and was ordained at Fordham in 1970
+1 NOTE He took a doctorate in history in the Netherlands in 1976, and taught history at Saint Peter’s in Jersey City for thirty-six years. In 2012 he held the Donald I. MacLean Chair at Saint Joseph’s University, Philadelphia
+1 NOTE He is the second priest in this family within two generations: his mother’s uncle was the Rev. Michael Donnelly of Staten Island
+1 NOTE Died 22 January 2018 at Murray-Weigel Hall in the Bronx and buried in the Jesuit Cemetery at Auriesville
+1 SOUR
+2 TITL Jesuits West, in memoriam: Fr John F. Wrynn SJ, born 4 February 1940 in Jackson Heights, New York City, to Patrick Wrynn and Elizabeth Donnelly; died 22 January 2018 at Murray-Weigel Hall, the Bronx
+2 NOTE https://www.jesuitswest.org/in-memoriam/wrynn-john-f-father/
+1 SOUR
+2 TITL Find a Grave index: Rev. Fr. John F. Wrynn (4 Feb 1940 - 20 Jan 2018), Jesuit Cemetery, Auriesville, Montgomery County, New York
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.givenName=John&q.birthLikeDate.from=1938&q.birthLikeDate.to=1942
+1 SOUR
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
+1 FAMC @F1505@
+0 @I2886@ INDI
+1 NAME Patricia A. /Wrynn/
+1 SEX F
+1 BIRT
+2 PLAC Queens, New York
+1 NOTE Living — details held by the family
+1 NOTE The younger child of Patrick Wrynn and Lizzie Donnelly, with them at Queens Village in the 1950 census
+1 NOTE No later record has been found under that name, and no death record, so she is very probably living. She would have married under another surname
+1 SOUR
+2 TITL 1950 census, Queens Village, Queens, New York: Patrick Wrynn and Elizabeth A. Wrynn with their children John F., 10, and Patricia A., 1, both born in New York
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Wrynn&q.fatherGivenName=Patrick&q.motherGivenName=Elizabeth
+1 FAMC @F1505@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -46843,6 +46882,8 @@
 0 @F1505@ FAM
 1 HUSB @I2834@
 1 WIFE @I2833@
+1 CHIL @I2885@
+1 CHIL @I2886@
 0 @F1506@ FAM
 1 HUSB @I1565@
 1 WIFE @I2839@
