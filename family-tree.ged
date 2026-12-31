@@ -19977,12 +19977,13 @@
 2 DATE 6 JAN 1893
 1 NOTE Naval surgeon; lived to 96
 1 NOTE A landlord in the Land War years: on the other side of the rent book from the Galligans, McCormacks and Gilsenans, who appear in Griffith's Valuation as tenants of a few acres each
-1 NOTE Married first Mary Walsh of Youghal (d. 1844, aged 30) — children Bartholomew and Catherine died young; Mary married Francis Power of Roskeen, near Mallow
+1 NOTE Married first Mary Walsh of Youghal (d. 1844, aged 30) — children Bartholomew and Catherine died young; Margaret married Francis Hodder Power of Roskeen, near Mallow, in 1877 (her marriage settlement corrects the pedigree, which calls her Mary)
 1 NOTE Married second Sabina, daughter of Walter Hervey Kavanagh of Ballyhale, Co. Kilkenny — children Walter Kavanagh Verling MD and Arabella, who died young
 1 NOTE In the 1870s landowners' return he held 883 acres in Co. Limerick and 110 in Co. Cork from Springfield Lodge (Oxclose), Newmarket
 1 NOTE Surgeon, Royal Navy: the Navy List of January 1840 gives his seniority as 21 December 1829, serving in HMS Volage on the East Indies station
 1 NOTE His parents were very probably Edward Verling and Anne Ronayne. On 21 November 1831 Edward, a master in the Royal Navy, made over his house and plots in Cove to Bartholomew Verling of the same place, surgeon in the Royal Navy (image read). No record found yet calls him Edward's son
 1 NOTE His marriage settlement with Mary Walsh, registered in February 1836, uses the same plot in Cove: 37 feet 9 inches in front, leased to Anne Verling in June 1808 (transcript)
+1 NOTE He married Sabina Kavanagh at Cobh on 5 July 1847, when he was surgeon of HMS Vengeance (register read; ship from the newspaper notice)
 1 SOUR
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
@@ -20007,6 +20008,15 @@
 1 SOUR
 2 TITL Marriage settlement registered Feb 1836: Bartholomew Verling and Mary Walsh (computer transcript)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-BVQM
+1 SOUR
+2 TITL Cobh Catholic register, 5 Jul 1847: Bartholomew Virling and Sabina Cavanagh, witnessed by John Cormac (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000633020_068
+1 SOUR
+2 TITL Marriage notices, July 1847: Dublin Weekly Nation (24 July, page 15), Clare Journal (15 July, page 4) and others, British Newspaper Archive (free search text; page images not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1847-08-31&keywords=%23verling+%23sabina&startdate=1847-07-01
+1 SOUR
+2 TITL Marriage settlement, 11 Jun 1877: Margaret Verling and Francis Hodder Power (computer transcript)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-W9BT
 1 FAMC @F819@
 1 FAMS @F820@
 0 @I1566@ INDI
@@ -20033,9 +20043,10 @@
 1 NOTE Birth year is an estimate, worked back from her son Walter's birth about 1850, not from a record
 1 NOTE Daughter of Walter Hervey Kavanagh of Ballyhale, Co. Kilkenny (d. 1853); the published pedigree traces her line to Morgan Kavanagh of Ballyhale and Lady Frances Butler
 1 NOTE Her son carried both names: Walter Kavanagh Verling
-1 NOTE The weak link on this line: Burke gives Walter five daughters but names none, and only the 1916 Verling article names Sabina as his
-1 NOTE Married after 18 January 1844, when Dr Verling's first wife died
+1 NOTE Her father is now confirmed. The Dublin Weekly Nation of 24 July 1847 calls her daughter of W. H. Kavanagh, Esq., of Kilkenny, and the Clare Journal calls her the youngest daughter of Walter Kavanagh, Esq., of the city of Kilkenny (search text only)
+1 NOTE Married Dr Bartholomew Verling at Cobh on 5 July 1847. A witness was John Cormac, and her sister Mary had married a Cormack in 1838 (register read)
 1 NOTE Died at Oxclose on 19 January 1887, aged 67
+1 NOTE Her baptism has not been found. Her age at death points to 1819 or 1820, but the youngest daughter should have been born after Catherine, who was baptised in June 1822
 1 SOUR
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
@@ -20048,6 +20059,12 @@
 1 SOUR
 2 TITL Civil death: Sabina Verling, 19 Jan 1887, Oxclose
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-6085698
+1 SOUR
+2 TITL Cobh Catholic register, 5 Jul 1847: Bartholomew Virling and Sabina Cavanagh, witnessed by John Cormac (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000633020_068
+1 SOUR
+2 TITL Marriage notices, July 1847: Dublin Weekly Nation (24 July, page 15), Clare Journal (15 July, page 4) and others, British Newspaper Archive (free search text; page images not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1847-08-31&keywords=%23verling+%23sabina&startdate=1847-07-01
 1 FAMS @F820@
 1 FAMC @F821@
 0 @I1568@ INDI
@@ -20151,13 +20168,16 @@
 1 NAME Walter Hervey /Kavanagh/
 1 SEX M
 1 BIRT
-2 DATE ABT 1790
+2 DATE ABT 1766
 2 PLAC Ballyhale, Co. Kilkenny
 1 DEAT
-2 DATE 1853
-1 NOTE Birth year is an estimate, not from a record
-1 NOTE Of Ballyhale, Co. Kilkenny; died 1853 according to the Verling pedigree
+2 DATE 12 OCT 1853
+2 PLAC Dublin
+1 NOTE Died in Dublin on 12 October 1853, in his 88th year, so born about 1766. The notice calls him cousin-german, meaning first cousin, to the late Marquis of Ormonde, which fits a son of Lady Frances Butler (search text only)
+1 NOTE Of Ballyhale, Co. Kilkenny, and later of Kilkenny city, where four of his children were baptised at St Mary's between 1817 and 1822
 1 NOTE The 1916 Verling chart prints his name as Walter Henry; Burke has Walter Hervey
+1 NOTE Sir William Betham's manuscript pedigree calls him 'now of Ballyhale' and makes him a son of Morgan Kavanagh and Lady Frances Butler (image read)
+1 NOTE In March 1845 he was listed as an insolvent debtor, late of the city of Kilkenny and formerly of Wicklow town (search text only)
 1 SOUR
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
@@ -20167,6 +20187,18 @@
 1 SOUR
 2 TITL Gabriel O'Connell Redmond, 'Dr James Roche Verling', with a pedigree of the Verlings of Cove, Journal of the Cork Historical and Archaeological Society, 2nd ser. vol. XXII (1916), pp. 64–71 — the family of Napoleon's doctor on St Helena, wi
 2 NOTE https://corkhist.ie/wp-content/uploads/jfiles/1916/b1916-013.pdf
+1 SOUR
+2 TITL Death notice of Walter Hervey Kavanagh, Dublin Evening Mail, 17 Oct 1853, page 3, British Newspaper Archive (free search text; page image not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1853-12-31&keywords=%22Hervey+Kavanagh%22&startdate=1853-10-01
+1 SOUR
+2 TITL Marriage notices, July 1847: Dublin Weekly Nation (24 July, page 15), Clare Journal (15 July, page 4) and others, British Newspaper Archive (free search text; page images not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1847-08-31&keywords=%23verling+%23sabina&startdate=1847-07-01
+1 SOUR
+2 TITL Sir William Betham's manuscript pedigree of the Kavanaghs of Ballyhale (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH9-L1TG
+1 SOUR
+2 TITL St Mary's, Kilkenny, 28 Aug 1817: baptism of Morgan William Ryves de Montmorency Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_083
 1 FAMS @F821@
 1 FAMC @F824@
 0 @I1573@ INDI
@@ -22826,6 +22858,7 @@
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Tree dates: 1786–1867
 1 NOTE Burke makes her father Edward Newland of St James' Square, London; the shared online tree spells her Nowlan
+1 NOTE Named as Mary Newlan or Newland, wife of Walter Kavanagh, at four baptisms at St Mary's, Kilkenny, between 1817 and 1822 (registers read)
 1 SOUR
 2 TITL 'Dr Bartholomew Verling 1797–1893', Forgotten Victorians (compiled from Landed Estates records, the 1870s landowners return and the family tomb at North Abbey, Gneeves) — a secondary source; primary records still to be pulled
 2 NOTE https://forgottenvictorians.com/dr-bartholomew-verling-1797-1893-2
@@ -22835,6 +22868,12 @@
 1 SOUR
 2 TITL Burke's Landed Gentry, 1879, vol. 1, 'Kavanagh of Borris'
 2 NOTE https://archive.org/stream/genealogicalhera01byuburk/genealogicalhera01byuburk_djvu.txt
+1 SOUR
+2 TITL St Mary's, Kilkenny, 28 Aug 1817: baptism of Morgan William Ryves de Montmorency Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_083
+1 SOUR
+2 TITL St Mary's, Kilkenny, 26 Jun 1822: baptism of Catherine Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_115
 1 FAMS @F821@
 1 FAMC @F925@
 0 @I1713@ INDI
@@ -22923,6 +22962,7 @@
 1 NOTE From the FamilySearch shared family tree, compiled by other researchers — a lead, not yet checked against records
 1 NOTE Named as Morgan's wife in two separate Burke pedigrees, Kavanagh and Lidwill
 1 NOTE Lodge's Peerage, printed in 1789 while Morgan was alive, says Walter Butler's younger daughter married a Cavanagh of the Borris family
+1 NOTE Walter Hervey Kavanagh's death notice of 1853 calls him first cousin to the late Marquis of Ormonde, and Sir William Betham's manuscript pedigree names her as his mother. Both support her marriage to Morgan Kavanagh
 1 SOUR
 2 TITL Wikipedia, Walter Butler, 16th Earl of Ormonde, citing Cracroft's Peerage — viewed 26 Dec 2026
 2 NOTE https://en.wikipedia.org/wiki/Walter_Butler,_16th_Earl_of_Ormonde
@@ -22935,6 +22975,12 @@
 1 SOUR
 2 TITL Burke's Landed Gentry, 1879, vol. 2, 'Lidwill of Dromard'
 2 NOTE https://archive.org/stream/genealogicalhera02byuburk/genealogicalhera02byuburk_djvu.txt
+1 SOUR
+2 TITL Death notice of Walter Hervey Kavanagh, Dublin Evening Mail, 17 Oct 1853, page 3, British Newspaper Archive (free search text; page image not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1853-12-31&keywords=%22Hervey+Kavanagh%22&startdate=1853-10-01
+1 SOUR
+2 TITL Sir William Betham's manuscript pedigree of the Kavanaghs of Ballyhale (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH9-L1TG
 1 FAMS @F824@
 1 FAMC @F928@
 0 @I1719@ INDI
@@ -35612,6 +35658,101 @@
 2 TITL Will of Joseph Hinds, proved Aug 1772, Guilford County, North Carolina: wife Susanna; sons Joseph, Simeon, Levi and John (image read)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:939L-V1SV-41
 1 FAMS @F1451@
+0 @I2610@ INDI
+1 NAME Mary /Kavanagh/
+1 SEX F
+1 NOTE Eldest daughter of Walter Kavanagh of the city of Kilkenny. She married Denis Cormack of Ballybeagh in Dublin in the summer of 1838 (search text only)
+1 NOTE Burke's Peerage of 1904 calls a Margaret Sabina Cormac of Ballybeagh a great-granddaughter of Lady Frances Kavanagh of Ballyhale. She was very probably Mary's daughter, though Burke gives her father as T. Cormac, not Denis
+1 SOUR
+2 TITL Marriage notice, Dublin Evening Mail, 2 Jul 1838, page 4: Denis Cormack and Mary Kavanagh, British Newspaper Archive (free search text; page image not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1838-07-31&keywords=%23ballybeagh+%23kavanagh&startdate=1838-07-01
+1 SOUR
+2 TITL Burke's Peerage, 1904, page 1697: Margaret Sabina, daughter of T. Cormac of Ballybeagh (image read)
+2 NOTE https://books.google.com/books?id=DH5QAQAAMAAJ&pg=PA1697
+1 FAMS @F1452@
+1 FAMC @F821@
+0 @I2611@ INDI
+1 NAME Denis /Cormack/
+1 SEX M
+1 NOTE Of Ballybeagh, Co. Kilkenny, when he married Mary Kavanagh in 1838 (search text only)
+1 SOUR
+2 TITL Marriage notice, Dublin Evening Mail, 2 Jul 1838, page 4: Denis Cormack and Mary Kavanagh, British Newspaper Archive (free search text; page image not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1838-07-31&keywords=%23ballybeagh+%23kavanagh&startdate=1838-07-01
+1 FAMS @F1452@
+0 @I2612@ INDI
+1 NAME Morgan William Ryves de Montmorency /Kavanagh/
+1 SEX M
+1 BAPM
+2 DATE 28 AUG 1817
+2 PLAC St Mary's, Kilkenny
+1 NOTE Baptised at St Mary's, Kilkenny, on 28 August 1817, son of Walter Hervey Kavanagh and Mary Newlan (register read)
+1 SOUR
+2 TITL St Mary's, Kilkenny, 28 Aug 1817: baptism of Morgan William Ryves de Montmorency Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_083
+1 FAMC @F821@
+0 @I2613@ INDI
+1 NAME Fanny /Kavanagh/
+1 SEX F
+1 BAPM
+2 DATE 7 APR 1819
+2 PLAC St Mary's, Kilkenny
+1 NOTE Baptised at St Mary's, Kilkenny, on 7 April 1819, daughter of Walter Kavanagh and Mary Newland (register read)
+1 SOUR
+2 TITL St Mary's, Kilkenny, 7 Apr 1819: baptism of Fanny Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_095
+1 FAMC @F821@
+0 @I2614@ INDI
+1 NAME James /Kavanagh/
+1 SEX M
+1 BAPM
+2 DATE 27 FEB 1821
+2 PLAC St Mary's, Kilkenny
+1 NOTE Baptised at St Mary's, Kilkenny, on 27 February 1821, son of Walter Kavanagh and Mary Newland (register read)
+1 SOUR
+2 TITL St Mary's, Kilkenny, 27 Feb 1821: baptism of James Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_107
+1 FAMC @F821@
+0 @I2615@ INDI
+1 NAME Catherine /Kavanagh/
+1 SEX F
+1 BAPM
+2 DATE 26 JUN 1822
+2 PLAC St Mary's, Kilkenny
+1 NOTE Baptised at St Mary's, Kilkenny, on 26 June 1822, daughter of Walter Kavanagh and Mary Newland. A sponsor was Hervey Devereux (register read)
+1 SOUR
+2 TITL St Mary's, Kilkenny, 26 Jun 1822: baptism of Catherine Kavanagh (image read)
+2 NOTE https://registers.nli.ie/pages/vtls000635366_115
+1 FAMC @F821@
+0 @I2616@ INDI
+1 NAME Jane /Verling/
+1 SEX F
+1 NOTE Daughter of Edward Verling and Anne Ronayne. A deed registered in May 1823 gives her a yearly income as she entered the North Presentation Convent in Cork
+1 SOUR
+2 TITL Deed registered May 1823: Edward Verling and Anne, formerly Ronayne, reciting their marriage settlement of 9 Jan 1794 (image seen, details from the computer transcript)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ7-3TBX
+1 FAMC @F819@
+0 @I2617@ INDI
+1 NAME Mary /Verling/
+1 SEX F
+1 NOTE Youngest daughter of Edward Verling, R.N. She married Lieutenant George Alexander O'Leary, R.N., at Cove, reported in November 1822 (search text only)
+1 NOTE Edward's deed of November 1831 keeps a yearly charge for Mary Leary, formerly Verling
+1 SOUR
+2 TITL Newspaper notices of Edward Verling, R.N., 1822 to 1830, British Newspaper Archive (free search text; page images not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1850-12-31&keywords=%22Edward+Verling%22&startdate=1790-01-01
+1 SOUR
+2 TITL Deed, 21 Nov 1831: Edward Verling of Cove, master in the Royal Navy, to Bartholomew Verling of the same place, surgeon in the Royal Navy (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-64Q3
+1 FAMS @F1453@
+1 FAMC @F819@
+0 @I2618@ INDI
+1 NAME George Alexander /O'Leary/
+1 SEX M
+1 NOTE A lieutenant in the Royal Navy when he married Mary Verling at Cove, reported in November 1822 (search text only)
+1 NOTE The 1916 pedigree calls him Captain Leary, R.N.
+1 SOUR
+2 TITL Newspaper notices of Edward Verling, R.N., 1822 to 1830, British Newspaper Archive (free search text; page images not read)
+2 NOTE https://www.britishnewspaperarchive.com/search-newspapers/results?enddate=1850-12-31&keywords=%22Edward+Verling%22&startdate=1790-01-01
+1 FAMS @F1453@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -38890,15 +39031,25 @@
 1 HUSB @I1568@
 1 WIFE @I1571@
 1 CHIL @I1565@
+1 CHIL @I2616@
+1 CHIL @I2617@
 0 @F820@ FAM
 1 HUSB @I1565@
 1 WIFE @I1567@
 1 CHIL @I1566@
 1 CHIL @I1573@
+1 MARR
+2 DATE 5 JUL 1847
+2 PLAC Cobh, Co. Cork
 0 @F821@ FAM
 1 HUSB @I1572@
 1 WIFE @I1712@
 1 CHIL @I1567@
+1 CHIL @I2610@
+1 CHIL @I2612@
+1 CHIL @I2613@
+1 CHIL @I2614@
+1 CHIL @I2615@
 0 @F822@ FAM
 1 HUSB @I1808@
 1 WIFE @I1811@
@@ -41247,4 +41398,14 @@
 0 @F1451@ FAM
 1 HUSB @I1823@
 1 WIFE @I2609@
+0 @F1452@ FAM
+1 HUSB @I2611@
+1 WIFE @I2610@
+1 MARR
+2 DATE 1838
+0 @F1453@ FAM
+1 HUSB @I2618@
+1 WIFE @I2617@
+1 MARR
+2 DATE 1822
 0 TRLR
