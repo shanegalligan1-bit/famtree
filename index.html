@@ -964,7 +964,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);marg
 .ev.hist::before{background:var(--rule)}
 .ev .yr{font-family:var(--display);font-size:1.15rem;margin-right:8px}
 .ev .who{color:var(--accent);cursor:pointer}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.tlmore{margin:10px 0}.frow[hidden]{display:none!important}
 .chips button{font:inherit;font-size:.85rem;background:var(--panel);border:1px solid var(--rule);color:var(--fg);padding:4px 12px;border-radius:999px;cursor:pointer}
 .chips button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 .gb{display:grid;gap:10px;margin-top:10px;max-width:760px}
@@ -1172,6 +1172,7 @@ body.cous .drawer.dl{right:auto;left:12px}
 @media (max-width:520px){.mbox .two{grid-template-columns:1fr}}
 .mbox .nav{display:flex;gap:10px;align-items:center;margin-top:18px}
 .mbox .nav .sp{flex:1}
+.sentbox{margin-top:10px;padding:12px 14px;border:1px solid var(--accent);border-radius:10px;color:var(--fg);line-height:1.45}
 .toolbar{position:relative}
 #search-list{position:absolute;z-index:40;width:min(380px,calc(100% - 4px));max-height:min(60vh,460px);overflow:auto;background:var(--panel);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);padding:6px}#search-list[hidden]{display:none}
 #search-list button{display:block;width:100%;min-height:44px;text-align:left;font:inherit;color:var(--fg);background:none;border:0;border-radius:10px;padding:8px 10px;cursor:pointer}#search-list button:hover,#search-list button:focus-visible{background:var(--bg)}
@@ -1242,7 +1243,10 @@ h2{font-size:1.5rem}
   .taphint{top:74px;font-size:.85rem}
   .rings span{min-width:64px}
   .canvas{height:calc(100svh - 250px);min-height:380px}
-  .fanwrap{height:calc(100svh - 250px);min-height:380px;touch-action:none}
+  body.fan:not(.bigfan) .fanwrap{height:auto!important;min-height:0;padding:58px 0 8px!important;touch-action:pan-y}body.fan:not(.bigfan) #fan{touch-action:pan-y}body.fan.fanzoom:not(.bigfan) .fanwrap,body.fan.fanzoom:not(.bigfan) #fan{touch-action:none}
+  .taphint{top:10px!important}.crumb:not([hidden]) ~ .taphint{display:none}body:not(.hasme) .taphint{display:none}
+  .toolbar:not(.more) .rings,.toolbar:not(.more) #ring-all,.toolbar:not(.more) #wm-chip{display:none!important}
+  .toolbar .seg{width:100%;display:flex}.toolbar .seg button{flex:1 1 auto;padding:10px 3px;font-size:13.5px!important;white-space:nowrap}
   .crumb{top:8px;left:8px;font-size:.8rem;padding:5px 10px;max-width:calc(100% - 16px)}
   /* bottom sheet */
   .drawer{position:fixed;top:auto;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom,0px));width:auto;max-height:62svh;border-radius:16px 16px 0 0;padding-top:26px;box-shadow:0 -12px 40px rgba(29,51,40,.25);z-index:35}
@@ -1357,7 +1361,7 @@ h2{font-size:1.5rem}
   <p class="sub" id="mapWho" hidden style="margin:.4rem 0 .8rem"></p>
   <div class="plist" id="plist"></div>
   <h2 style="margin-top:36px">Timeline</h2>
-  <p class="sub">Every dated event we have, with a little of what was happening in Ireland at the time.</p>
+  <p class="sub">Births, marriages and deaths since 1800, with a little of what was happening in Ireland at the time.</p>
   <div class="chips" id="tlchips"></div>
   <div class="tl" id="tl"></div>
 </section>
@@ -7061,8 +7065,9 @@ function shortName(n){return n.replace(/\s*\((née|nee)[^)]*\)/i,'').replace(/\s
 function arcPath(r1,r2,a0,a1){const rad=d=>d*Math.PI/180;const large=(a1-a0)>180?1:0;const pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];const [x1,y1]=pt(r2,a0),[x2,y2]=pt(r2,a1),[x3,y3]=pt(r1,a1),[x4,y4]=pt(r1,a0);return `M${x1.toFixed(1)} ${y1.toFixed(1)}A${r2} ${r2} 0 ${large} 1 ${x2.toFixed(1)} ${y2.toFixed(1)}L${x3.toFixed(1)} ${y3.toFixed(1)}A${r1} ${r1} 0 ${large} 0 ${x4.toFixed(1)} ${y4.toFixed(1)}Z`}
 function fitText(t,max){return t.length>max?t.slice(0,Math.max(3,max-1))+'…':t}
 function yearsOf(p){const b=yearOf(p.b),d=yearOf(p.d);if(p.st==='liv')return '';if(!b&&!d)return '';return (b?(p.b.includes('c.')?'c.':'')+b:'?')+'–'+(d?d:(p.d?'?':''))}
+if(window.innerWidth<700&&!window.fanRings)window.fanRings=4;
 function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(root)>6)return buildBig(root,Math.min(window.fanRings,pedDepth(root)));leaveBig();if(window.descMode)return buildDesc(root);fanRoot=root;fan.innerHTML='';const R=540,r0=window.innerWidth<700?110:84,margin=14;const mob=window.innerWidth<700;const n=Math.min(window.fanRings||6,6,Math.max(1,pedDepth(root)));window.fanMaxN=pedDepth(root);const WT=[0,1,1,1,1,1,1].slice(0,n+1);const tot=WT.reduce((a,b)=>a+b,0);const RW=WT.map(w=>w/tot*(R-r0-margin));const rIn=g=>r0+RW.slice(1,g).reduce((a,b)=>a+b,0);const rw0=(R-r0-margin)/n;
-  const rad=d=>d*Math.PI/180;const FU=mob?13:11.5;const FS=[0,FU,FU,FU,FU,FU,FU];const GAP=mob?3.2:2.6; // degrees either side of the top seam, where the generation labels sit
+  const rad=d=>d*Math.PI/180;const few=mob&&n<=4;const FU=few?(n<=3?25:21):mob?13:11.5;const FS=[0,FU,FU,FU,FU,FU,FU];const GAP=mob?3.2:2.6; // degrees either side of the top seam, where the generation labels sit
   const g=el('g',{});fan.appendChild(g);
   function wedge(id,gen,a0,a1,side){const p=P[id];const r1=rIn(gen),r2=r1+RW[gen],rw=RW[gen];const w=el('g',{class:'wedge node '+p.st+' '+side+(id===myPerson?' me':''),'data-id':id,tabindex:0,role:'button','aria-label':p.n});
     w.appendChild(el('path',{d:arcPath(r1,r2,a0,a1)}));
@@ -7072,9 +7077,9 @@ function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(ro
     const span=a1-a0,sa=Math.abs(Math.sin(rad(ac))),ca=Math.abs(Math.cos(rad(ac)));
     const room=Math.min(rw/Math.max(ca,.18),2*rc*Math.sin(rad(span/2))/Math.max(sa,.18),2*rc*Math.sin(rad(Math.min(span,180)/2))+rw)-8;
     const maxC=Math.max(4,Math.floor(room/(fs*.5)));
-    const full=gen===1?shortName(p.n):shortName(p.n);let lines;
+    const full=few?shortName(p.n).replace(/\s*\(.*?\)/g,''):shortName(p.n);let lines;
     if(full.length<=maxC&&gen>1)lines=[full];else{const parts=full.split(' ');const sur=parts.pop();lines=[parts.join(' ')||sur,parts.length?sur:''].filter(Boolean)}
-    lines=lines.map(l=>fitText(l,maxC));const yfs=Math.max(8,fs-5);const pl=p.st!=='liv'?(p.pl||'').split(';')[0].split('→')[0].split(',').slice(0,gen<=3?2:1).join(',').trim():'';const sub=[yr,pl].filter(Boolean);const lh=fs*1.05;const total=(lines.length-1)*lh+sub.length*(yfs+3);let ty=y-total/2+fs*.35;
+    lines=lines.map(l=>fitText(l,maxC));const yfs=Math.max(8,fs-5);const pl=p.st!=='liv'?(p.pl||'').split(';')[0].split('→')[0].split(',').slice(0,gen<=3?2:1).join(',').trim():'';const sub=(few?[yr]:[yr,pl]).filter(Boolean);const lh=fs*1.05;const total=(lines.length-1)*lh+sub.length*(yfs+3);let ty=y-total/2+fs*.35;
     const t=el('text',{'text-anchor':'middle','font-size':fs});lines.forEach((l,k)=>{t.appendChild(el('tspan',{x:x.toFixed(1),y:(ty+k*lh).toFixed(1)},l))});sub.forEach((l,k)=>t.appendChild(el('tspan',{x:x.toFixed(1),y:(ty+(lines.length-1)*lh+(k+1)*(yfs+3)).toFixed(1),class:'yr','font-size':yfs},fitText(l,maxC+6))));w.appendChild(t);
     if(p.st!=='liv'&&(p.gaps||[]).length){const qr=r2-10,qa=a1-(Math.asin(10/qr)*180/Math.PI)-1,qx=qr*Math.cos(rad(qa)),qy=qr*Math.sin(rad(qa));const qb=el('g',{class:'qb'});qb.appendChild(el('circle',{cx:qx,cy:qy,r:7}));qb.appendChild(el('text',{x:qx,y:qy+3.8,'text-anchor':'middle'},'?'));qb.addEventListener('click',e=>{e.stopPropagation();goTab('questions')});w.appendChild(qb)}
     w.addEventListener('click',()=>select(id,'tree'));w.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(id,'tree')}});
@@ -7091,7 +7096,7 @@ function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(ro
     const t=document.createElementNS(NS,'title');t.textContent=`Who was ${first(P[childId].n)}'s ${which}? Tap to tell us.`;w.appendChild(t);
     w.addEventListener('click',()=>{openContribute(childId,'person');setTimeout(()=>{const r=document.getElementById('crel');if(r)r.value='parent';const d=document.getElementById('cdetails');if(d)d.placeholder=`${first(P[childId].n)}'s ${which}: name, and anything you know about where and when they were born.`},250)});g.appendChild(w)}
   // ring labels (top)
-  const labs=['','Parents','Grandparents','Great-grand','2× great','3× great','4× great'];for(let i=1;i<=n;i++){const r=rIn(i)+RW[i]/2;fan.appendChild(el('text',{transform:`translate(0 ${(-r).toFixed(1)}) rotate(-90)`,class:'fanlab','text-anchor':'middle','font-size':mob?11.5:10.5},labs[i]));fan.appendChild(el('text',{transform:`translate(0 ${r.toFixed(1)}) rotate(90)`,class:'fanlab','text-anchor':'middle','font-size':mob?11.5:10.5},labs[i]))}
+  const labs=['','Parents','Grandparents','Great-grand','2× great','3× great','4× great'];for(let i=1;i<=n;i++){const r=rIn(i)+RW[i]/2;fan.appendChild(el('text',{transform:`translate(0 ${(-r).toFixed(1)}) rotate(-90)`,class:'fanlab','text-anchor':'middle','font-size':few?17:mob?11.5:10.5},labs[i]));fan.appendChild(el('text',{transform:`translate(0 ${r.toFixed(1)}) rotate(90)`,class:'fanlab','text-anchor':'middle','font-size':few?17:mob?11.5:10.5},labs[i]))}
   // halves
   const rp=P[fanRoot];const ps=rp.par;const fa=ps.find(q=>P[q].g==='m')||ps.find(q=>P[q].g!=='f'),mo=ps.find(q=>P[q].g==='f'&&q!==fa)||ps.find(q=>q!==fa);
   if(n>=1){if(fa)wedge(fa,1,90+GAP,270-GAP,'fs');else gap(fanRoot,1,90+GAP,270-GAP,'father');if(mo)wedge(mo,1,-90+GAP,90-GAP,'ms');else gap(fanRoot,1,-90+GAP,90-GAP,'mother')}
@@ -7156,7 +7161,7 @@ function buildBig(root,n){
 }
 // pinch to zoom / drag to pan the fan (phones mostly; mouse wheel on desktop)
 try{const VB0={x:-560,y:-560,w:1120,h:1120};let vb={...VB0};const ptrs=new Map();let pinch=null,moved=false;
- function apply(){fan.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)}
+ function apply(){fan.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);document.body.classList.toggle('fanzoom',vb.w<1119)}
  function zoomAt(cx,cy,f){const nw=Math.max(220,Math.min(1120,vb.w*f));const k=nw/vb.w;vb={x:cx-(cx-vb.x)*k,y:cy-(cy-vb.y)*k,w:nw,h:nw};clamp();apply()}
  function clamp(){const lim=560;vb.x=Math.max(-lim,Math.min(lim-vb.w,vb.x));vb.y=Math.max(-lim,Math.min(lim-vb.h,vb.y))}
  function toSvg(e){const r=fan.getBoundingClientRect();const sc=Math.min(r.width,r.height);const ox=(r.width-sc)/2,oy=(r.height-sc)/2;return [vb.x+(e.clientX-r.left-ox)/sc*vb.w,vb.y+(e.clientY-r.top-oy)/sc*vb.h]}
@@ -7675,11 +7680,13 @@ charlemagne:["img/1eee0849c49f.jpg","Silver coin with the head of Charlemagne","
   [['Family today',p=>p.st==='liv'],['Earlier generations',p=>p.st==='rec']].forEach(([t,ok])=>{const g=document.createElement('optgroup');g.label=t;Object.keys(P).filter(k=>ok(P[k])).sort((a,b)=>P[a].n.localeCompare(P[b].n)).forEach(k=>{const y=P[k].st==='rec'?yearsOf(P[k]):'';add(g,k,P[k].n+(y?', '+y:''))});w.appendChild(g)});w.value=v}
  function draw(){const L=list();if(cur&&!L.some(f=>f.id===cur))cur=null;$('fm-who').value=who;
   const own=L.filter(f=>!end(f).nums&&f.id!=='story'),n=who&&first(P[who].n);
-  $('fm-note').innerHTML=!who?'<b>'+(FAMOUS.length-1)+' famous names so far, all through Kelley’s side,</b> plus one family story on Shane’s. Pick a person to see only theirs.':own.length?(end(own[0]).via?'Most of these come through '+first(P[end(own[0]).id].n)+', by marriage.':''):'<b>No famous link has been found on '+poss(n)+' side yet.</b> The search is still on, and any new find will appear here.';
+  $('fm-note').innerHTML=!who?'<b>'+(FAMOUS.length-1)+' famous names so far, all through Kelley’s side,</b> plus one family story on Shane’s. Pick a person to see only theirs.':own.length?(end(own[0]).via?'Most of these come through '+first(P[end(own[0]).id].n)+', by marriage.':''):'<b>No famous link has been found on '+poss(n)+' side yet.</b> The search is still on, and any new find will appear here. <button type="button" class="btn ghost sm" id="fm-everyone">See everyone’s famous names</button>';
   $('fm-all').hidden=!!cur;$('fm-one').hidden=!cur;
   if(!cur){$('fm-all').innerHTML=L.map(f=>'<button type="button" id="fm-c-'+f.id+'" data-f="'+f.id+'">'+(FAMPIC[f.id]?'<img src="'+FAMPIC[f.id][0]+'" alt="">':'')+'<b>'+f.name+'</b><i>'+f.tag+(f.yrs?', '+f.yrs:'')+'</i><u>'+line(f)+'</u><span class="fm-g '+grade(f)+'">'+G[grade(f)]+'</span></button>').join('');return}
   $('fm-list').innerHTML=L.map(f=>'<button type="button" id="fm-'+f.id+'" data-f="'+f.id+'" aria-pressed="'+(f.id===cur)+'"><b>'+f.name+'</b><span class="fm-g '+grade(f)+'">'+G[grade(f)]+'</span><i>'+line(f)+'</i></button>').join('');card()}
  const show=id=>{const was=cur;cur=id;open=false;draw();if(!was||innerWidth<=820)$('fm-note').parentNode.querySelector('.fm-top').scrollIntoView();$('fm-'+id).focus({preventScroll:true})};
+ window.famFor=id=>{who=id&&P[id]&&/^(liv|rec)$/.test(P[id].st)&&!id.startsWith('u_')?id:'';cur=null;open=false;draw()};
+ $('fm-note').addEventListener('click',e=>{if(e.target.id==='fm-everyone')famFor('')});
  $('fm-who').addEventListener('change',e=>{who=e.target.value;open=false;draw()});
  $('view-famous').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b)return show(b.dataset.f);if(e.target.closest('.more')){open=true;card()}else if(e.target.id==='fm-about')$('fm-bio').scrollIntoView();else if(e.target.id==='fm-back'){const c=cur;cur=null;draw();const x=$('fm-c-'+c);x.focus({preventScroll:true});x.scrollIntoView({block:'nearest'})}
   else{const l=e.target.closest('a[href^="#p-"]');if(l){e.preventDefault();goTo(l.getAttribute('href').slice(3).replace(/-/g,'_'))}}});
@@ -7761,6 +7768,7 @@ function setMe(id,save){myPerson=id||null;setTimeout(()=>{try{placeMine=true;app
   if(myPerson){const me=P[myPerson];greet.hidden=false;greet.innerHTML=`<b>Hello, ${first(me.n)}.</b> The chart starts with you. Not you? Change the name above.`}
   else{greet.hidden=true}
   try{buildPedigree(myPerson||'shane')}catch(e){console.error('pedigree',e)} try{drawFamilyNodes()}catch(e){console.error('family',e)}
+  try{famFor(myPerson)}catch(e){console.error('famous',e)} try{tlFor()}catch(e){console.error('timeline',e)}
   const ra=document.getElementById('relA');if(ra){ra.value=myPerson||'shane';if(typeof relate==='function')relate()}
   document.querySelectorAll('nav.tabs button[data-view="tree"] .l').forEach(b=>b.textContent=myPerson?'Your ancestors':'Ancestors');
   if(Z.family&&!document.getElementById('view-family').hidden)Z.family.fit();}
@@ -7840,10 +7848,17 @@ function initMap(){if(map||!window.L)return;map=L.map('map',{scrollWheelZoom:fal
  [[1901,'Census: James and Rose Galligan at Cuttragh with James (15); Andrew and Maria McCormick at Ballynacree','Galligan'],[1911,'Census: James Galligan (25) still single at Cuttragh; Andrew McCormick a widower at Ballynacree','Galligan'],[1926,'Census: James McCormack with seven children at Hammondstown, Jimmy aged 11','McCormack']].forEach(([y,t,l])=>evs.push({y,line:l,t,census:true}));
  HISTORY.forEach(([y,t])=>evs.push({y,t,hist:true}));
  evs.sort((a,b)=>a.y-b.y);
- const chips=document.getElementById('tlchips');let filt='All';['All','Galligan','McCormack'].forEach(c=>{const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',c===filt);b.addEventListener('click',()=>{filt=c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});chips.appendChild(b)});
- const tl=document.getElementById('tl');
- function render(){tl.innerHTML='';evs.filter(e=>e.hist||filt==='All'||(e.line||'').includes(filt)||(filt==='Galligan'&&/Smith|Brady/.test(e.line||''))||(filt==='McCormack'&&/Gilsenan/.test(e.line||''))).forEach(e=>{const d=document.createElement('div');d.className='ev'+(e.hist?' hist':'');d.innerHTML=`<span class="yr">${e.y}</span>`;const s=document.createElement('span');if(e.id){s.className='who';s.textContent=e.t;s.addEventListener('click',()=>goTo(e.id))}else s.textContent=e.t;d.appendChild(s);tl.appendChild(d)})}
- render();}
+ const chips=document.getElementById('tlchips'),tl=document.getElementById('tl');let filt='mine',early=false,shown=80;
+ const btn=(t,fn,cls)=>{const b=document.createElement('button');b.type='button';b.textContent=t;if(cls)b.className=cls;b.addEventListener('click',fn);return b};
+ function mine(){const s=new Set(),q=[myPerson||'shane'];while(q.length){const k=q.pop();if(s.has(k)||!P[k])continue;s.add(k);P[k].par.forEach(x=>q.push(x))}return s}
+ function render(){chips.innerHTML='';[['mine',myPerson?'Your line':'Shane’s line'],['Galligan','Galligan'],['McCormack','McCormack'],['All','Everyone']].forEach(([k,t])=>{const b=btn(t,()=>{filt=k;shown=80;early=false;render()});b.setAttribute('aria-pressed',k===filt);chips.appendChild(b)});
+  const own=filt==='mine'?mine():null,ok=e=>filt==='All'||(own?!!e.id&&own.has(e.id):(e.line||'').includes(filt)||(filt==='Galligan'&&/Smith|Brady/.test(e.line||''))||(filt==='McCormack'&&/Gilsenan/.test(e.line||'')));
+  const fam=evs.filter(e=>!e.hist&&ok(e)),old=fam.filter(e=>e.y<1800).length,from=early?-9999:1800;
+  const L=evs.filter(e=>e.y>=from&&(e.hist||ok(e)));tl.innerHTML='';
+  if(old)tl.appendChild(btn(early?'Start from 1800 again':`Show ${old} earlier event${old===1?'':'s'}, before 1800`,()=>{early=!early;shown=80;render()},'btn ghost sm tlmore'));
+  L.slice(0,shown).forEach(e=>{const d=document.createElement('div');d.className='ev'+(e.hist?' hist':'');d.innerHTML=`<span class="yr">${e.y}</span>`;const s=document.createElement('span');if(e.id){s.className='who';s.textContent=e.t;s.addEventListener('click',()=>goTo(e.id))}else s.textContent=e.t;d.appendChild(s);tl.appendChild(d)});
+  if(L.length>shown)tl.appendChild(btn(`Show more (${L.length-shown} left)`,()=>{shown+=80;render()},'btn ghost sm tlmore'))}
+ window.tlFor=()=>{shown=80;early=false;render()};render();}
 
 // ---------- MYSTERIES (headline open problems) ----------
 const MYST=[
@@ -7869,13 +7884,13 @@ async function comment(elm,label){
   if(!commentsTried){commentsTried=true;try{commentsNS=await window.claude?.use?.('comments')}catch(e){commentsNS=null}}
   if(commentsNS&&commentsNS.openComposer){try{await commentsNS.openComposer({element:elm});return}catch(e){}}
   // Fallback: a plain note box with copy-out, for viewers without commenting.
-  const old=elm.parentElement.querySelector('.fallback');if(old){old.remove();return}
+  const old=elm.parentElement.querySelector('.fallback');if(old){old.querySelector('textarea').focus();return}
   const box=document.createElement('div');box.className='fallback';box.style.marginTop='10px';
   const ta=document.createElement('textarea');ta.id='ta-'+Math.random().toString(36).slice(2,8);ta.rows=3;ta.style.cssText='width:100%;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)';ta.placeholder='Type what you know. A guess with a reason is welcome too.';
   const row=document.createElement('div');row.style.cssText='display:flex;gap:8px;margin-top:6px;align-items:center';
   const cp=document.createElement('button');cp.className='btn';cp.textContent='Send';const st=document.createElement('div');
   cp.addEventListener('click',()=>{if(!ta.value.trim()){ta.focus();return}sendOut(st,'Re: '+label+'\n'+ta.value.trim(),'',myPerson?P[myPerson].n:'')});
-  const hint=document.createElement('div');hint.className='why';hint.textContent='No account needed. Type your answer and press Send.';
+  const hint=document.createElement('div');hint.className='why';hint.textContent='No account needed. Type your answer, press Send, and it goes straight to Shane.';
   row.append(cp);box.append(hint,ta,row,st);elm.parentElement.appendChild(box);
 }
 
@@ -7899,7 +7914,7 @@ async function initContrib(){
   canWrite=!!(DBN&&edit);
   cform.hidden=false;shapeForm();
   if(canWrite){gate.hidden=true;if(!ASSETS)document.getElementById('file-hint').textContent='Uploads are not available for your login; describe the document instead.';}
-  else{gate.textContent='Anyone can send details, with no account. When you press Send, a short form opens with your words filled in; press Submit there and they reach Shane, who adds them to the tree with you credited.';{const d=ctype.querySelector('option[value=doc]');if(d)d.remove()}document.getElementById('add-sub').textContent='Add a person we have missed, correct something that is wrong, or tell a story about someone.';document.getElementById('sug-h').hidden=document.getElementById('sug-hint').hidden=!DBN;document.getElementById('file-row').hidden=true;document.getElementById('csubmit').textContent='Send';}
+  else{gate.textContent='Anyone can send details, with no account. Press Send and your words go straight to Shane, who adds them to the tree with you credited.';{const d=ctype.querySelector('option[value=doc]');if(d)d.remove()}document.getElementById('add-sub').textContent='Add a person we have missed, correct something that is wrong, or tell a story about someone.';document.getElementById('sug-h').hidden=document.getElementById('sug-hint').hidden=!DBN;document.getElementById('file-row').hidden=true;document.getElementById('csubmit').textContent='Send';}
   if(DBN){watchSuggestions();watchClaims();}
   initGuest();
 }
@@ -8792,7 +8807,7 @@ document.getElementById('qcount').textContent=String(MYST.filter(m=>!m.solved).l
 {const modal=document.getElementById('branch'),form=document.getElementById('br-form');let step=1;
  const link=document.getElementById('br-link');{const o=document.createElement('option');o.value='';o.textContent="I'm not sure who";link.appendChild(o);const yr=p=>+((String(p.b||'').match(/\d{4}/)||[0])[0]),dy=p=>+((String(p.d||'').match(/\d{4}/)||[0])[0]),all=Object.entries(P).filter(([id])=>!id.startsWith('u_')).sort((a,b)=>a[1].n.localeCompare(b[1].n));
  [['Family today',([id,p])=>p.st==='liv'&&isFamily(id)],['Other living relatives',([id,p])=>p.st==='liv'&&!isFamily(id)],['Earlier generations, born since 1850',([,p])=>p.st!=='liv'&&(yr(p)>=1850||(!yr(p)&&dy(p)>=1900))]].forEach(([t,ok])=>{const og=document.createElement('optgroup');og.label=t;all.filter(ok).forEach(([id,p])=>{const op=document.createElement('option');op.value=id;const y=yearsOf(p);op.textContent=p.n+(y?' · '+y:'');og.appendChild(op)});link.appendChild(og)})}
- const copy={1:['Question 1 of 3','Who are you?',"Your name, and the person already on the tree you're closest to. If you're not sure, say so — we'll work it out."],2:['Question 2 of 3','Who are your parents?',"Your mother's maiden name is the single most useful thing you can give us — it's how most of this tree was found. Rough places and years are fine."],3:['Question 3 of 3','Anything about your grandparents?',"Every name you know saves a search. Leave blanks; the records fill them in."]};
+ const copy={1:['Question 1 of 3','Who are you?',"Your name, and the person already on the tree you're closest to. If you're not sure, say so — we'll work it out."],2:['Question 2 of 3','Who are your parents?',"Your mother's maiden name is the single most useful thing you can give us — it's how most of this tree was found. Rough places and years are fine."],3:['Question 3 of 3','Anything about your grandparents?',"Every name you know saves a search. Leave blanks if you like. When you press the button, this goes to Shane."]};
  function show(n){step=n;document.querySelector('#br-form .nav').style.display='';document.querySelectorAll('#br-form .bs').forEach(b=>b.hidden=+b.dataset.step!==n);const c=copy[n];document.getElementById('br-step').textContent=c[0];document.getElementById('br-title').textContent=c[1];document.getElementById('br-why').textContent=c[2];document.getElementById('br-back').style.visibility=n===1?'hidden':'visible';document.getElementById('br-next').textContent=n===3?'Add me to the tree':'Next';document.querySelectorAll('#br-dots i').forEach((d,i)=>d.classList.toggle('on',i<n));const first=document.querySelector(`#br-form .bs[data-step="${n}"] input`);if(first)first.focus()}
  function open(){modal.hidden=false;show(1);document.getElementById('br-status').textContent=''}
  ['br-open0','br-open1','br-open2','br-open3'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',e=>{e.preventDefault();open()})});
@@ -8814,7 +8829,7 @@ document.getElementById('qcount').textContent=String(MYST.filter(m=>!m.solved).l
   if(!sent){try{await navigator.clipboard.writeText(txt)}catch(e){}}
   if(sent==='db')st.textContent='You\'re on the tree. The records search is queued — your boxes turn green as each person is confirmed.';
   else if(sent==='comment')st.innerHTML='You\'re on the tree. <b>One more step:</b> your answers are copied — paste them into the comment box that just opened and post, so the records search can start.';
-  else{document.querySelectorAll('#br-form .bs').forEach(x=>x.hidden=true);document.querySelector('#br-form .nav').style.display='none';document.getElementById('br-step').textContent='Nearly done';document.getElementById('br-title').textContent='Send it to Shane';document.getElementById('br-why').textContent='';sendOut(st,txt,'You are on the tree in this browser.',b.name);setMe(me)}
+  else{document.querySelectorAll('#br-form .bs').forEach(x=>x.hidden=true);document.querySelector('#br-form .nav').style.display='none';const lab=(a,c)=>{document.getElementById('br-step').textContent=a;document.getElementById('br-title').textContent=c;document.getElementById('br-why').textContent=''};lab('Nearly done','Sending it to Shane');sendOut(st,txt,'Close this to see your branch, which shows on this device for now.',b.name).then(ok=>lab(ok?'Done':'Nearly done',ok?'You are on the tree':'Send it to Shane'));setMe(me)}
   if(sent)setTimeout(()=>{modal.hidden=true;setMe(me);if(document.body.classList.contains('landed')&&window.enterTree)enterTree();goTab('tree')},sent==='comment'?6000:2500);
  });
 }
@@ -8824,9 +8839,15 @@ const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSdjohEuVrWcBxkW-A8iKUrX
 function formLink(txt,by){return FORM_URL+'?usp=pp_url&entry.1683641775='+encodeURIComponent((by||'').slice(0,80))+'&entry.458462296='+encodeURIComponent((txt||'').slice(0,3800))}
 function unsentGet(){try{return JSON.parse(localStorage.getItem('gt-unsent')||'[]')}catch(e){return[]}}
 function unsentSet(a){try{localStorage.setItem('gt-unsent',JSON.stringify(a))}catch(e){}}
-function sendOut(st,txt,lead,by){const at=new Date().toISOString();const u=unsentGet();u.push({txt,by:by||'',at});unsentSet(u.slice(-20));st.innerHTML='';const b=document.createElement('div');b.style.cssText='margin-top:10px;padding:12px;border:2px solid #c9871f;border-radius:10px;text-align:left';const h=document.createElement('div');h.style.cssText='margin-bottom:10px;line-height:1.4';const s1=document.createElement('b');s1.textContent='One more step. ';h.append(s1,document.createTextNode((lead?lead+' ':'')+'Press Submit below. A short form opens with your notes already filled in; press Submit there too and they are saved for Shane.'));const a=document.createElement('a');a.href=formLink(txt,by);a.target='_blank';a.rel='noopener';a.textContent='Submit';a.style.cssText='display:inline-block;background:#1f9d55;color:#fff;font-weight:700;font-size:1.05em;padding:11px 26px;border-radius:8px;text-decoration:none;margin-right:10px';a.addEventListener('click',()=>{unsentSet(unsentGet().filter(x=>x.at!==at));s1.textContent='Thank you. ';h.lastChild.textContent='If the form opened, press Submit on it and you are done.'});const c=document.createElement('button');c.type='button';c.textContent='Copy the text instead';c.style.cssText='padding:9px 12px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:inherit;cursor:pointer';const ta=document.createElement('textarea');ta.readOnly=true;ta.rows=4;ta.value=txt;ta.style.cssText='display:block;width:100%;box-sizing:border-box;margin-top:10px;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)';c.onclick=async()=>{try{await navigator.clipboard.writeText(txt);c.textContent='Copied'}catch(e){ta.focus();ta.select()}};b.append(h,a,c,ta);st.appendChild(b);try{b.scrollIntoView({block:'nearest'})}catch(e){}}
+// one press: the words go straight into Shane's form. The old two-press box is the fallback when that can't connect.
+const FORM_SENT=new Set();
+function formPost(txt,by){return fetch(FORM_URL.replace('viewform','formResponse'),{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.1683641775':(by||'').slice(0,80),'entry.458462296':(txt||'').slice(0,20000)})})}
+async function sendOut(st,txt,lead,by){const box=document.createElement('div');box.className='sentbox';box.setAttribute('role','status');st.innerHTML='';st.appendChild(box);box.textContent='Sending…';
+  try{if(!FORM_SENT.has(txt)){await formPost(txt,by);FORM_SENT.add(txt)}}catch(e){sendByForm(st,txt,lead,by);return false}
+  box.textContent='';const b=document.createElement('b');b.textContent='Sent to Shane. Thank you.';box.append(b,document.createTextNode((lead?' '+lead:'')+' He adds it to the tree once it is checked.'));return true}
+function sendByForm(st,txt,lead,by){const at=new Date().toISOString();const u=unsentGet();u.push({txt,by:by||'',at});unsentSet(u.slice(-20));st.innerHTML='';const b=document.createElement('div');b.style.cssText='margin-top:10px;padding:12px;border:2px solid #c9871f;border-radius:10px;text-align:left';const h=document.createElement('div');h.style.cssText='margin-bottom:10px;line-height:1.4';const s1=document.createElement('b');s1.textContent='One more step. ';h.append(s1,document.createTextNode((lead?lead+' ':'')+'We could not send it from here. Press Submit below: a short form opens with your notes already filled in; press Submit there too and they are saved for Shane.'));const a=document.createElement('a');a.href=formLink(txt,by);a.target='_blank';a.rel='noopener';a.textContent='Submit';a.style.cssText='display:inline-block;background:#1f9d55;color:#fff;font-weight:700;font-size:1.05em;padding:11px 26px;border-radius:8px;text-decoration:none;margin-right:10px';a.addEventListener('click',()=>{unsentSet(unsentGet().filter(x=>x.at!==at));s1.textContent='Thank you. ';h.lastChild.textContent='If the form opened, press Submit on it and you are done.'});const c=document.createElement('button');c.type='button';c.textContent='Copy the text instead';c.style.cssText='padding:9px 12px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:inherit;cursor:pointer';const ta=document.createElement('textarea');ta.readOnly=true;ta.rows=4;ta.value=txt;ta.style.cssText='display:block;width:100%;box-sizing:border-box;margin-top:10px;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)';c.onclick=async()=>{try{await navigator.clipboard.writeText(txt);c.textContent='Copied'}catch(e){ta.focus();ta.select()}};b.append(h,a,c,ta);st.appendChild(b);try{b.scrollIntoView({block:'nearest'})}catch(e){}}
 function notesText(){try{return (NOTES||[]).filter(n=>!n.ged).map(n=>{const p=n.parsed||{};const ppl=(p.people||[]).map(q=>[q.name,q.born?'b. '+q.born:'',q.died?'d. '+q.died:'',q.place||'',q.note||''].filter(Boolean).join(', ')).join('; ');const lk=(p.links||[]).map(l=>l.a+' '+l.rel+' of '+l.b).join('; ');return [(n.at||'').slice(0,10)+(n.by?' from '+n.by:''),n.text||p.summary||'',ppl?'People: '+ppl:'',lk?'Links: '+lk:''].filter(Boolean).join('\n')}).join('\n\n')}catch(e){return''}}
-function unsentBanner(){try{if(canWrite)return;const u=unsentGet();let txt=u.map(x=>x.txt).join('\n\n');let by=(u[u.length-1]||{}).by||'';let done=0;try{done=+localStorage.getItem('gt-notes-sent')||0}catch(e){}const nn=(NOTES||[]).filter(n=>!n.ged).length;if(!txt&&nn>done){txt=notesText();by=((NOTES||[]).filter(n=>!n.ged).pop()||{}).by||''}if(!txt||document.getElementById('unsent-bar'))return;const bar=document.createElement('div');bar.id='unsent-bar';bar.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#fff8e6;color:#3a2a00;border-top:2px solid #c9871f;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px';const s=document.createElement('span');s.style.cssText='flex:1 1 220px';s.textContent='Notes you added earlier on this device were not saved for Shane. Press Submit to send them now.';const a=document.createElement('a');a.href=formLink(txt,by);a.target='_blank';a.rel='noopener';a.textContent='Submit';a.style.cssText='background:#1f9d55;color:#fff;font-weight:700;padding:9px 22px;border-radius:8px;text-decoration:none';a.addEventListener('click',()=>{unsentSet([]);try{localStorage.setItem('gt-notes-sent',String(nn))}catch(e){}setTimeout(()=>bar.remove(),800)});const x=document.createElement('button');x.type='button';x.textContent='Not now';x.style.cssText='background:transparent;border:1px solid #c9871f;border-radius:8px;padding:8px 10px;color:inherit;cursor:pointer';x.onclick=()=>bar.remove();bar.append(s,a,x);document.body.appendChild(bar)}catch(e){}}
+function unsentBanner(){try{if(canWrite)return;const u=unsentGet();let txt=u.map(x=>x.txt).join('\n\n');let by=(u[u.length-1]||{}).by||'';let done=0;try{done=+localStorage.getItem('gt-notes-sent')||0}catch(e){}const nn=(NOTES||[]).filter(n=>!n.ged).length;if(!txt&&nn>done){txt=notesText();by=((NOTES||[]).filter(n=>!n.ged).pop()||{}).by||''}if(!txt||document.getElementById('unsent-bar'))return;const bar=document.createElement('div');bar.id='unsent-bar';bar.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#fff8e6;color:#3a2a00;border-top:2px solid #c9871f;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px';const s=document.createElement('span');s.style.cssText='flex:1 1 220px';s.textContent='Notes you added earlier on this device have not reached Shane. Press Send to send them now.';const a=document.createElement('a');a.href=formLink(txt,by);a.target='_blank';a.rel='noopener';a.textContent='Send';a.style.cssText='background:#1f9d55;color:#fff;font-weight:700;padding:9px 22px;border-radius:8px;text-decoration:none';a.addEventListener('click',async e=>{e.preventDefault();a.textContent='Sending…';try{await formPost(txt,by)}catch(x){location.href=a.href;return}s.textContent='Sent to Shane. Thank you.';unsentSet([]);try{localStorage.setItem('gt-notes-sent',String(nn))}catch(e){}a.remove();setTimeout(()=>bar.remove(),2500)});const x=document.createElement('button');x.type='button';x.textContent='Not now';x.style.cssText='background:transparent;border:1px solid #c9871f;border-radius:8px;padding:8px 10px;color:inherit;cursor:pointer';x.onclick=()=>bar.remove();bar.append(s,a,x);document.body.appendChild(bar)}catch(e){}}
 setTimeout(unsentBanner,12000);
 // ---------- TELL US WHAT YOU KNOW (speech / free text → structured people) ----------
 {const modal=document.getElementById('tell'),ta=document.getElementById('tell-text'),out=document.getElementById('tell-out'),st=document.getElementById('tell-status');let parsed=null;
