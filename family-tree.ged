@@ -36686,7 +36686,8 @@
 1 NOTE Probably Finian's father. In the 1926 census his was the only Gargan household in the whole Newcastle district. His youngest child then was a year old, Finian was born the next year, and Finian lived in the next townland
 1 NOTE Not yet proved, because no record found so far names Finian's parents
 1 NOTE A farmer at Tullyattin. The 1926 census form says he was 55, was born at Agheragh, and had been married a little over seven years, with children Alice, Mary, Rose and Thomas
-1 NOTE In 1911 he was at home in Agheragh with his widowed mother Alice
+1 NOTE He was at home in Agheragh with his widowed mother Alice in 1901 and 1911, and was granted her estate in March 1920
+1 NOTE In October 1914 he was registered as owner of just over 33 acres at Agheragh. In September 1921, by then of Tullyattin, he was registered for more land at Agheragh and Teevurcher, so he kept a farm in his home townland after he moved
 1 NOTE Died on 27 June 1964 and is buried in Moynalty with his wife, their son Thomas and their daughter Mollie
 1 SOUR
 2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
@@ -36700,6 +36701,21 @@
 1 SOUR
 2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
+1 SOUR
+2 TITL Census of Ireland 1901, Agheragh, Co. Meath, house 7: Alice Gargan, 60, widow, born in Co. Cavan, with her son James, 26. Six of the houses in the townland had Gargans (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Ireland, will index 1920: Alice Gargan, widow, late of Agheragh, Co. Meath, administration granted 1 March 1920 to James Gargan, farmer (card image read). The same sheet has a Mary Gargan of "Agheragh (or Newtown)"
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-K85
+1 SOUR
+2 TITL Land Registry memorial, October 1914, folio 4713: James Gargan of Agheragh, Bailieborough, farmer, just over 33 acres at Agheragh (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-L9DV-V
+1 SOUR
+2 TITL Land Registry memorial, 22 September 1921, folio 6693: James Gargan of Tullyattin, Newcastle, Co. Meath, farmer, land at Agheragh and Teevurcher (image read)
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKS-YT1Y
+1 SOUR
+2 TITL Civil marriage index, Kells district, January to March 1919: James Gargan (the index does not name the bride)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYX1-CP5
 1 FAMS @F1460@
 1 FAMC @F1461@
 0 @I2647@ INDI
@@ -36712,7 +36728,7 @@
 1 RESI
 2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
 1 NOTE Not yet proved
-1 NOTE Wife of James Gargan of Tullyattin, and probably Finian's mother
+1 NOTE Wife of James Gargan of Tullyattin, and probably Finian's mother. Very probably a daughter of Philip and Margaret Carolan of Newcastle
 1 NOTE The 1926 census form gives her age as 30 and her birthplace as Newcastle, the next townland
 1 NOTE Died on 5 September 1974 and is buried in Moynalty with her husband
 1 SOUR
@@ -36721,7 +36737,14 @@
 1 SOUR
 2 TITL Headstone at Moynalty: James Gargan, Tullyatten, died 27 June 1964, his wife Mary Ann, died 5 September 1974, their son Thomas and their daughter Mary (Mollie) (Find a Grave memorial 287066665, photograph read)
 2 NOTE https://www.findagrave.com/memorial/287066665
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
 1 FAMS @F1460@
+1 FAMC @F1490@
 0 @I2648@ INDI
 1 NAME Mary (Mollie) /Gargan/
 1 SEX F
@@ -36762,36 +36785,65 @@
 1 NAME Thomas /Gargan/
 1 SEX M
 1 DEAT
-2 DATE BEF 1911
+2 DATE BEF APR 1901
 1 RESI
 2 PLAC Agheragh, near Moynalty, Co. Meath
 1 NOTE Not yet proved
 1 NOTE Named as the father when James Gargan was baptised in the parish of Moybologue and Kilmainham on 5 April 1871
 1 NOTE Five children are indexed to Thomas Gargan and Alice Lynch: Peter in 1865, Thomas in 1868, James in 1871, John in 1874 and Alice in 1879
-1 NOTE His widow Alice was living at Agheragh with their son James in 1911. Several Gargan families lived in that townland
+1 NOTE A Thomas Gargan was already farming at Agheragh in the land valuation of about 1854. That could be him or an older relative
+1 NOTE His widow Alice was living at Agheragh with their son James in 1901 and 1911. Six houses in that townland had Gargans in 1901
 1 SOUR
 2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
 1 SOUR
 2 TITL Census of Ireland 1911, Agheragh, Trohanny, Co. Meath, house 2: Alice Gargan, 78, widow, born in Co. Cavan, eight children born and five living, with her son James, 42 (index)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1901, Agheragh, Co. Meath, house 7: Alice Gargan, 60, widow, born in Co. Cavan, with her son James, 26. Six of the houses in the townland had Gargans (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Griffith's Valuation, about 1854, Agheragh, parish of Moybolgue, Co. Meath: Thomas Gargan among the Gargan occupiers, landlord Thomas Bligh (index)
+2 NOTE https://griffiths.librariesireland.ie/record/993044
+1 SOUR
+2 TITL Civil birth index: Peter Gargan, born 26 May 1865 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPZV-JLK1
+1 SOUR
+2 TITL Civil birth index: Thomas Gargan, born 30 April 1868 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QL3W-FVKW
+1 SOUR
+2 TITL Civil birth index: John Gargan, born 21 March 1874 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch. He was baptised in Moybologue and Kilmainham parish
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QGVQ-Z6FP
+1 SOUR
+2 TITL Civil birth index: Alice Gargan, born 17 April 1879, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPRZ-P3XH
 1 FAMS @F1461@
 0 @I2651@ INDI
 1 NAME Alice /Lynch/
 1 SEX F
 1 BIRT
-2 DATE ABT 1833
+2 DATE BET 1833 AND 1841
 1 DEAT
-2 DATE AFT APR 1911
+2 DATE BET APR 1911 AND MAR 1920
 1 NOTE Not yet proved
 1 NOTE Named as the mother when James Gargan was baptised on 5 April 1871
-1 NOTE A widow of 78 at Agheragh in the 1911 census, with her son James. The return says she was born in Co. Cavan and had eight children, five of them living
+1 NOTE A widow at Agheragh with her son James in both censuses, given as 60 in 1901 and 78 in 1911. The 1911 return says she was born in Co. Cavan and had eight children, five of them living
+1 NOTE She left a will. On 1 March 1920 her estate was granted to James Gargan, farmer, so she had died by then. The civil index has an Alice Gargan of about 73 dying in the Kells district in spring 1914, probably her
 1 SOUR
 2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
 1 SOUR
 2 TITL Census of Ireland 1911, Agheragh, Trohanny, Co. Meath, house 2: Alice Gargan, 78, widow, born in Co. Cavan, eight children born and five living, with her son James, 42 (index)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1901, Agheragh, Co. Meath, house 7: Alice Gargan, 60, widow, born in Co. Cavan, with her son James, 26. Six of the houses in the townland had Gargans (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Ireland, will index 1920: Alice Gargan, widow, late of Agheragh, Co. Meath, administration granted 1 March 1920 to James Gargan, farmer (card image read). The same sheet has a Mary Gargan of "Agheragh (or Newtown)"
+2 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-K85
+1 SOUR
+2 TITL Civil death index, Kells district, April to June 1914: Alice Gargan, aged about 73
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FRVL-244
 1 FAMS @F1461@
 0 @I2652@ INDI
 1 NAME Michael /Droney/
@@ -38892,6 +38944,218 @@
 2 TITL 1900 US census, Elgin, Kane County, Illinois: Archie and Delia Twitchen and their son Roy, born November 1898 (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MSW2-3XV
 1 FAMC @F1488@
+0 @I2785@ INDI
+1 NAME Peter /Gargan/
+1 SEX M
+1 BIRT
+2 DATE 26 MAY 1865
+1 RESI
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 NOTE The first of the family found so far. His civil birth entry gives the place as Newtown, another name for Agheragh
+1 SOUR
+2 TITL Civil birth index: Peter Gargan, born 26 May 1865 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPZV-JLK1
+1 FAMC @F1461@
+0 @I2786@ INDI
+1 NAME Thomas /Gargan/
+1 SEX M
+1 BIRT
+2 DATE 30 APR 1868
+1 RESI
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 NOTE Son of Thomas Gargan and Alice Lynch, born at Newtown, another name for Agheragh
+1 SOUR
+2 TITL Civil birth index: Thomas Gargan, born 30 April 1868 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QL3W-FVKW
+1 FAMC @F1461@
+0 @I2787@ INDI
+1 NAME John /Gargan/
+1 SEX M
+1 BIRT
+2 DATE 21 MAR 1874
+1 RESI
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 NOTE Son of Thomas Gargan and Alice Lynch, born at Newtown, another name for Agheragh
+1 SOUR
+2 TITL Civil birth index: John Gargan, born 21 March 1874 at Newtown, Kells district, parents Thomas Gargan and Alice Lynch. He was baptised in Moybologue and Kilmainham parish
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QGVQ-Z6FP
+1 FAMC @F1461@
+0 @I2788@ INDI
+1 NAME Alice /Gargan/
+1 SEX F
+1 BIRT
+2 DATE 17 APR 1879
+1 RESI
+2 PLAC Agheragh, near Moynalty, Co. Meath
+1 NOTE Daughter of Thomas Gargan and Alice Lynch, and named after her mother
+1 SOUR
+2 TITL Civil birth index: Alice Gargan, born 17 April 1879, Kells district, parents Thomas Gargan and Alice Lynch
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QPRZ-P3XH
+1 FAMC @F1461@
+0 @I2789@ INDI
+1 NAME Alice /Gargan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1919
+1 RESI
+2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
+1 NOTE Daughter of James and Mary Ann Gargan of Tullyattin. She was 6 in the 1926 census, the eldest of the four children
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 FAMC @F1460@
+0 @I2790@ INDI
+1 NAME Rose /Gargan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1923
+1 RESI
+2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
+1 NOTE Daughter of James and Mary Ann Gargan of Tullyattin, listed between Mary and Thomas in the 1926 census
+1 SOUR
+2 TITL Census of Ireland 1926, Tullyattin, Newcastle, Co. Meath: James Gargan, 55, farmer, born at Agheragh, his wife Mary A., 30, born at Newcastle, and children Alice, Mary, Rose and Thomas (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1431074
+1 FAMC @F1460@
+0 @I2791@ INDI
+1 NAME Philip /Carolan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1849
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Very probably Mary Ann Carolan's father. She was born at Newcastle about 1896, and in the 1901 census the only Mary Carolan of that age in the whole Newcastle district was his daughter, aged 5
+1 NOTE Not marked as proved because no record found so far names Mary Ann's parents
+1 NOTE A farm labourer. The 1926 census form says he was 77 and born at Newcastle, and had been married a little over 30 years, with seven children, all living
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
+1 SOUR
+2 TITL Civil marriage index, Kells district, January to March 1893: Philip Carolan (the index does not name the bride)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYC4-J6Y
+1 SOUR
+2 TITL Baptism, Moynalty, 26 October 1848: Philip Carolan, parents Michael Carolan and Betty Reilly (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YL8-W8WL
+1 FAMS @F1490@
+0 @I2792@ INDI
+1 NAME Margaret //
+1 SEX F
+1 BIRT
+2 DATE ABT 1866
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Wife of Philip Carolan of Newcastle, and very probably Mary Ann Carolan's mother. The 1926 census form calls her Maggie, aged 60 and born at Newcastle
+1 NOTE The 1911 census says she had seven children, all living
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
+1 SOUR
+2 TITL Civil marriage index, Kells district, January to March 1893: Philip Carolan (the index does not name the bride)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYC4-J6Y
+1 FAMS @F1490@
+0 @I2793@ INDI
+1 NAME Michael /Carolan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1894
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE The eldest child, 7 in the 1901 census. In 1926 he was at home at Newcastle, working as a farm labourer
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
+1 FAMC @F1490@
+0 @I2794@ INDI
+1 NAME James /Carolan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1897
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Aged 3 in the 1901 census and 14 in 1911, at home at Newcastle
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 FAMC @F1490@
+0 @I2795@ INDI
+1 NAME Elizabeth (Lizzie) /Carolan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1899
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Aged 2 in the 1901 census and 12 in 1911, at home at Newcastle
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 FAMC @F1490@
+0 @I2796@ INDI
+1 NAME Philip /Carolan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1900
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE A baby in the 1901 census and 10 in 1911, at home at Newcastle
+1 SOUR
+2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 FAMC @F1490@
+0 @I2797@ INDI
+1 NAME Patrick /Carolan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1901
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Aged 8 in the 1911 census. In 1926 he was at home at Newcastle, working as a farm labourer
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
+1 FAMC @F1490@
+0 @I2798@ INDI
+1 NAME Bridget /Carolan/
+1 SEX F
+1 BIRT
+2 DATE ABT 1906
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE The youngest, 5 in the 1911 census. In 1926 she was 19 and at home at Newcastle
+1 SOUR
+2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
+1 FAMC @F1490@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -44610,6 +44874,8 @@
 0 @F1460@ FAM
 1 HUSB @I2646@
 1 WIFE @I2647@
+1 CHIL @I2789@
+1 CHIL @I2790@
 1 CHIL @I2648@
 1 CHIL @I2649@
 1 CHIL @I2643@
@@ -44617,6 +44883,10 @@
 1 HUSB @I2650@
 1 WIFE @I2651@
 1 CHIL @I2646@
+1 CHIL @I2785@
+1 CHIL @I2786@
+1 CHIL @I2787@
+1 CHIL @I2788@
 0 @F1462@ FAM
 1 HUSB @I2652@
 1 WIFE @I2653@
@@ -44792,4 +45062,14 @@
 0 @F1489@ FAM
 1 HUSB @I2741@
 1 WIFE @I2742@
+0 @F1490@ FAM
+1 HUSB @I2791@
+1 WIFE @I2792@
+1 CHIL @I2647@
+1 CHIL @I2793@
+1 CHIL @I2794@
+1 CHIL @I2795@
+1 CHIL @I2796@
+1 CHIL @I2797@
+1 CHIL @I2798@
 0 TRLR
