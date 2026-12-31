@@ -40896,14 +40896,19 @@
 2 PLAC Newmarket, Co. Cork
 1 NOTE At home in 1901, aged 9
 1 NOTE Probably the brother John of Mallow, Co. Cork, who was one of the two brothers still alive in Ireland in 1955
-1 NOTE From indexes; the original page images have not been read
+1 NOTE He married Madeline Barry of Midleton. Their son Walter, born at New Ross in 1930, became a well known Irish painter, and his 2023 Irish Times obituary names his father as St John Verling, from Newmarket, Co. Cork — this family, since there was only the one Verling household in the town
+1 NOTE From indexes for his own years at home; the original page images have not been read
 1 SOUR
 2 TITL 1901 census, Garraunawarrig Upper, Newmarket: Walter K Verling, 51, physician and surgeon, his wife Mary, 47, born in England, and Isabella 20, Morgan 16, St John 9, Doren 6, Thomas 4 and Eva K 2 (transcript read)
 2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1901&surname=Verling&county=Cork
 1 SOUR
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
+1 SOUR
+2 TITL The Irish Times obituary of the painter Walter Verling, 15 July 2023: born at New Ross on 18 August 1930, son of St John Verling, from Newmarket, Co. Cork, and Madeline Barry of Midleton
+2 NOTE https://www.irishtimes.com/obituaries/2023/07/15/walter-verling-obituary-painter-in-the-european-plein-air-tradition
 1 FAMC @F826@
+1 FAMS @F1519@
 0 @I2854@ INDI
 1 NAME Doreen Patricia /Verling/
 1 SEX F
@@ -42607,6 +42612,105 @@
 2 TITL Catholic baptism index, Dromtariff, Co. Cork, 26 February 1837: Catherine, daughter of Jeremiah O'Keeffe and Julia Lane
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6GKP-B3ZS
 1 FAMC @F13@
+0 @I2979@ INDI
+1 NAME Madeline /Barry/
+1 SEX F
+1 BIRT
+2 PLAC Midleton, Co. Cork
+1 NOTE Named as the mother of the painter Walter Verling in his 2023 Irish Times obituary, as Madeline Verling née Barry, from Midleton, Co. Cork
+1 SOUR
+2 TITL The Irish Times obituary of the painter Walter Verling, 15 July 2023: born at New Ross on 18 August 1930, son of St John Verling, from Newmarket, Co. Cork, and Madeline Barry of Midleton
+2 NOTE https://www.irishtimes.com/obituaries/2023/07/15/walter-verling-obituary-painter-in-the-european-plein-air-tradition
+1 FAMS @F1519@
+0 @I2980@ INDI
+1 NAME Walter Kavanagh /Verling/
+1 SEX M
+1 BIRT
+2 DATE 18 AUG 1930
+2 PLAC Born at New Ross, Co. Wexford; Limerick, Carraroe and Youghal, Co. Cork
+1 DEAT
+2 DATE 21 MAY 2023
+1 NOTE The painter Walter Verling, an honorary member of the Royal Hibernian Academy, who worked in the European plein air tradition and taught art in Limerick for many years
+1 NOTE Born at New Ross on 18 August 1930, son of St John Verling of Newmarket, Co. Cork, and Madeline Barry of Midleton
+1 NOTE He carried the family’s own middle name, Kavanagh, down from his great-grandfather Dr Bartholomew Kavanagh Verling, and signed himself Walter K Verling
+1 NOTE He lived at Limerick, then Carraroe in Connemara, and died at home at Youghal on 21 May 2023, aged 92. His wife Louise and his son Luke had died before him
+1 SOUR
+2 TITL The Irish Times obituary of the painter Walter Verling, 15 July 2023: born at New Ross on 18 August 1930, son of St John Verling, from Newmarket, Co. Cork, and Madeline Barry of Midleton
+2 NOTE https://www.irishtimes.com/obituaries/2023/07/15/walter-verling-obituary-painter-in-the-european-plein-air-tradition
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 FAMC @F1519@
+1 FAMS @F1520@
+0 @I2981@ INDI
+1 NAME Louise /Reidy/
+1 SEX F
+1 DEAT
+2 DATE 2017
+1 NOTE Named as Louise (Reidy) in her husband’s 2023 death notice, and as his late wife in their son Luc’s in 2017
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 FAMS @F1520@
+0 @I2982@ INDI
+1 NAME Luc /Verling/
+1 SEX M
+1 BIRT
+2 PLAC An Ceathrú Rua, Co. Galway, and Dolphin’s Barn, Dublin
+1 DEAT
+2 DATE 24 DEC 2017
+1 NOTE A writer and broadcaster. He died at University Hospital Galway on 24 December 2017 and is buried at Knock cemetery, An Spidéal
+1 NOTE His father’s notice calls him Luke; his own calls him Luc
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 FAMC @F1520@
+0 @I2983@ INDI
+1 NAME Katie /Verling/
+1 SEX F
+1 NOTE Living — details held by the family
+1 NOTE Named in the 2017 death notice of her brother Luc Verling and in her father’s in 2023
+1 NOTE One of the two sisters married Tom Prendergast and the other John Crumlish; the notices do not say which
+1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 FAMC @F1520@
+0 @I2984@ INDI
+1 NAME Eithne /Verling/
+1 SEX F
+1 NOTE Living — details held by the family
+1 NOTE Named in the 2017 death notice of her brother Luc Verling and in her father’s in 2023
+1 NOTE One of the two sisters married Tom Prendergast and the other John Crumlish; the notices do not say which
+1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 FAMC @F1520@
+0 @I2985@ INDI
+1 NAME Francis /Verling/
+1 SEX M
+1 NOTE Living — details held by the family
+1 NOTE Named in the 2017 death notice of his brother Luc Verling and in his father’s in 2023
+1 NOTE His wife is Sarah Daly, named as Luc’s sister-in-law in 2017
+1 NOTE The notices give no towns, though one of the sisters lives at An Spidéal, Co. Galway
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 SOUR
+2 TITL The death notice of Walter K Verling HRHA of Youghal, Co. Cork, formerly of Limerick and Carraroe, who died at home on 21 May 2023 aged 92. It names his late wife Louise (Reidy), his late son Luke, and his three other children
+1 FAMC @F1520@
+1 FAMS @F1521@
+0 @I2986@ INDI
+1 NAME Sarah /Daly/
+1 SEX F
+1 NOTE Living — details held by the family
+1 NOTE Named as Luc Verling’s sister-in-law in 2017. Luc’s only brother was Francis, so she is his wife
+1 SOUR
+2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
+1 FAMS @F1521@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -48767,4 +48871,18 @@
 0 @F1518@ FAM
 1 HUSB @I2966@
 1 CHIL @I1602@
+0 @F1519@ FAM
+1 HUSB @I2853@
+1 WIFE @I2979@
+1 CHIL @I2980@
+0 @F1520@ FAM
+1 HUSB @I2980@
+1 WIFE @I2981@
+1 CHIL @I2982@
+1 CHIL @I2983@
+1 CHIL @I2984@
+1 CHIL @I2985@
+0 @F1521@ FAM
+1 HUSB @I2985@
+1 WIFE @I2986@
 0 TRLR
