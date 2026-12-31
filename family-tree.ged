@@ -952,14 +952,21 @@
 2 TITL Family account: Christopher Brendan McCormack (Uncle Brendan), WhatsApp message to Shane, 28 Dec 2026, drawing on papers sent to him in 2002 by a cousin in America. Two first cousins, Christopher McCormack and James McCormack (born 17 Janua
 1 FAMC @F9@
 0 @I49@ INDI
-1 NAME Martha /Shemanske/
+1 NAME Martha /Szymanski/
 1 SEX F
 1 BIRT
-2 DATE ABT 1896
-2 PLAC Wisconsin; Milwaukee
+2 DATE 20 SEP 1895
+2 PLAC Menasha, Wisconsin
+1 DEAT
+2 DATE 2 AUG 1990
+2 PLAC Milwaukee, Wisconsin
 1 NOTE Married Arthur T. Donnelly at Menominee, Michigan, on 5 June 1920
 1 NOTE Aged 34 and born in Wisconsin in the 1930 census of Milwaukee; widowed in 1935 with three young children
 1 NOTE Still at Milwaukee with all three of them in the 1940 census
+1 NOTE Her own papers give her born at Menasha, Wisconsin, on 20 September 1895, daughter of Constantin Szymanski and Mary Urban. Shemanske, the spelling on the marriage, is the anglicised form of Szymanski
+1 NOTE She died on 2 August 1990, aged 94, and is buried at Calvary Cemetery, Milwaukee, in the same plot as Arthur, who had died fifty-five years before her
+1 NOTE She never remarried: she is a Donnelly on her own death and in her grave. So the family vanishing from the Donnelly name after 1940 is a gap in the indexes, not a second marriage
+1 NOTE Her death notice would name the three children and give their married names, but it is in no obituary index that can be searched here
 1 SOUR
 2 TITL FamilySearch index, searched 28 Dec 2026: Wisconsin death index, Thomas Donnelly, died Milwaukee 29 June 1901 (Find a Grave: Calvary Cemetery, born 1832, died July 1901); Frank Donnelly m. Anna C. Fox, Milwaukee, 19 Dec 1890, parents Thos. 
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.fatherGivenName=Thomas&q.motherSurname=Dempsey
@@ -972,6 +979,11 @@
 1 SOUR
 2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
+1 SOUR
+2 TITL United States, Social Security Death Index and NUMIDENT: Martha Donnelly, born 20 September 1895 at Menasha, Wisconsin, to Constantin Szymanski and Mary Urban, died 2 August 1990
+1 SOUR
+2 TITL Find a Grave: Martha Donnelly, 1895 to August 1990, Calvary Cemetery and Mausoleum, Milwaukee, block 13 row 100n, buried with her husband Arthur T. Donnelly (memorial 159994901)
+2 NOTE https://www.findagrave.com/memorial/159994901/martha-donnelly
 1 FAMS @F1443@
 0 @I50@ INDI
 1 NAME Lucille /Bruneau/
