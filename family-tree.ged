@@ -36957,34 +36957,65 @@
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5RDD
 1 FAMS @F1463@
 0 @I2658@ INDI
-1 NAME Rebecca E /Passmore/
+1 NAME Rebecca Emma /Passmore/
 1 SEX F
 1 BIRT
-2 DATE 1857
+2 DATE 8 NOV 1857
 2 PLAC Jennings County, Indiana
-1 NOTE Rebecca Passmore, 12, is with George and Sarah in 1870
-1 NOTE Rebecca E, wife of William Ransdell, born in Indiana in November 1857, lived near the Passmores in Harlan County in 1900
-1 NOTE The two are very probably the same woman, but no record found yet gives Mrs Ransdell's maiden name
+1 DEAT
+2 DATE 23 MAR 1930
+1 NOTE Her maiden name is now proved. On 25 December 1879, at Otoe, Nebraska, Emma Passmore, 22, married W.F. Ransdell, 32, born in Missouri about 1847 — the age, birth year and birthplace of William F. Ransdell of Antelope Township
+1 NOTE She went by both of her names. She is Rebecca, 12, with George and Sarah in 1870, Emma in the 1880 census and in the 1879 marriage, Rebecca E in 1900 and Emma R in 1910. Her gravestone reads Emma F
+1 NOTE The 1900 census clinches the parents: it gives her father as born in Pennsylvania and her mother in Ohio, which is George Passmore, born in Pennsylvania, and Sarah, born in Ohio, and her own birth as November 1857 in Indiana
+1 NOTE Married about twenty years by 1900, with four children, all living
 1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska, Marriages: Emma Passmore, 22, married W.F. Ransdell, 32, born in Missouri about 1847, at Otoe, Nebraska, on 25 December 1879. His parents are given as Isaac Ransdell and Mary Ann McDowell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-JT7
 1 SOUR
 2 TITL 1870 US census, Bigger Township, Jennings County, Indiana: George and Sarah Passmore (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MXF9-1SD
 1 SOUR
 2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: William Ransdell with his wife Emma, born in Indiana about 1858 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQ9
+1 SOUR
+2 TITL 1910 US census, Antelope, Harlan County, Nebraska: William Ransdell with his wife Emma R, born in Indiana, and their children Cora, Wilmer and Ethel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:ML4N-XX7
+1 SOUR
+2 TITL Find a Grave index: Emma F. Ransdell, 8 November 1857 to 23 March 1930, Freewater Cemetery, Ragan, Harlan County, Nebraska
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5R6P
 1 FAMC @F1463@
 1 FAMS @F1464@
 0 @I2659@ INDI
 1 NAME William F /Ransdell/
 1 SEX M
 1 BIRT
+2 DATE 20 APR 1847
 2 PLAC Harlan County, Nebraska
-1 NOTE Farming family in Antelope Township, Harlan County, in 1900 and 1910
+1 DEAT
+2 DATE 19 FEB 1936
+1 NOTE Born in Missouri. He married Emma Passmore at Otoe, Nebraska, on 25 December 1879 and farmed in Antelope Township, Harlan County
+1 NOTE His parents are named in the marriage entry as Isaac Ransdell and Mary Ann McDowell, who are buried at Huntley in the same county
 1 NOTE He has the same surname as Ann Eliza’s husband Benjamin. How the two were related is not proved
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
+2 TITL Nebraska, Marriages: Emma Passmore, 22, married W.F. Ransdell, 32, born in Missouri about 1847, at Otoe, Nebraska, on 25 December 1879. His parents are given as Isaac Ransdell and Mary Ann McDowell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-JT7
+1 SOUR
 2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL 1880 US census, Antelope Township, Harlan County, Nebraska: William Ransdell with his wife Emma, born in Indiana about 1858 (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M8Y6-GQ9
+1 SOUR
+2 TITL 1910 US census, Antelope, Harlan County, Nebraska: William Ransdell with his wife Emma R, born in Indiana, and their children Cora, Wilmer and Ethel (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:ML4N-XX7
+1 SOUR
+2 TITL Find a Grave index: William F. Ransdell, 20 April 1847 to 19 February 1936, Freewater Cemetery, Ragan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5R6T
 1 FAMS @F1464@
 0 @I2660@ INDI
 1 NAME Cora /Ransdell/
@@ -37002,15 +37033,21 @@
 1 NAME Wilmer /Ransdell/
 1 SEX M
 1 BIRT
-2 DATE ABT 1884
+2 DATE 6 NOV 1883
 2 PLAC Ragan, Harlan County, Nebraska
+1 DEAT
+2 DATE 9 MAR 1959
 1 NOTE At home in 1900 and 1910
+1 NOTE Buried at Freewater Cemetery, Ragan
 1 NOTE Farmed in Scandinavia Township, Harlan County, with his wife Florence Perkins; there in 1920, 1930 and 1950
 1 NOTE He and Florence had eight children. Their death notices name them all: Clinton, Grace, Cora Mae, Alice, Vivian, George, Harvey and Mary Jane
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
 2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL Find a Grave index: Wilmer Ransdell, 6 November 1883 to 9 March 1959, Freewater Cemetery, Ragan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5R6Y
 1 SOUR
 2 TITL 1930 US census, Scandinavia Township, Harlan County, Nebraska: Wilmer and Florence Ransdell (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:XQKG-VDX
@@ -37038,27 +37075,40 @@
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KWC-ZB8F
 1 FAMS @F1465@
 0 @I2663@ INDI
-1 NAME Lula /Ransdell/
+1 NAME Lula P /Ransdell/
 1 SEX F
 1 BIRT
-2 DATE ABT 1886
+2 DATE 25 JAN 1886
 2 PLAC Ragan, Harlan County, Nebraska
-1 NOTE Lola in the 1900 census; the birth year is from the shared tree, not yet checked
+1 DEAT
+2 DATE 29 MAR 1927
+1 NOTE Lola in the 1900 census
+1 NOTE Her gravestone at Ragan gives her married name, Johnson
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
 2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL Find a Grave index: Lula P. Ransdell Johnson, 25 January 1886 to 29 March 1927, Freewater Cemetery, Ragan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5R8Q
 1 FAMC @F1464@
 0 @I2664@ INDI
 1 NAME Ethel /Ransdell/
 1 SEX F
 1 BIRT
+2 DATE 1882
 2 PLAC Ragan, Harlan County, Nebraska
+1 DEAT
+2 DATE 1925
 1 NOTE At home in 1900 and 1910
+1 NOTE Buried at Freewater Cemetery, Ragan
 1 NOTE From indexes; the original page images have not been read
 1 SOUR
 2 TITL 1900 US census, Antelope Township, Harlan County, Nebraska: William and Rebecca E Ransdall (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:M3B7-PW8
+1 SOUR
+2 TITL Find a Grave index: Ethel Ransdell, 1882 to 1925, Freewater Cemetery, Ragan
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLJ-5R6G
 1 FAMC @F1464@
 0 @I2665@ INDI
 1 NAME Clinton Harold /Ransdell/
@@ -39368,6 +39418,41 @@
 1 SOUR
 2 TITL Nelson-Bauer Funeral Home: death notice of Dale A. Holm, November 2010, naming his wife Mary Jane Ransdell and her brothers and sisters, with their towns. Not linked here, because it names living people
 1 FAMS @F1500@
+0 @I2816@ INDI
+1 NAME Isaac Elton “Geno” /Ransdell/
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1819
+2 PLAC Bainbridge Cemetery, Huntley, Harlan County, Nebraska
+1 DEAT
+2 DATE 7 SEP 1901
+1 NOTE Named with his wife as the groom’s parents in the 1879 marriage entry of William F. Ransdell
+1 NOTE Buried at Huntley, a few miles from his son’s farm
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska, Marriages: Emma Passmore, 22, married W.F. Ransdell, 32, born in Missouri about 1847, at Otoe, Nebraska, on 25 December 1879. His parents are given as Isaac Ransdell and Mary Ann McDowell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-JT7
+1 SOUR
+2 TITL Find a Grave index: Isaac Elton “Geno” Ransdell, 30 June 1819 to 7 September 1901, Bainbridge Cemetery, Huntley, Harlan County, Nebraska
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLZ-MD5P
+1 FAMS @F1501@
+0 @I2817@ INDI
+1 NAME Mary Ann /McDowell/
+1 SEX F
+1 BIRT
+2 DATE 13 NOV 1824
+2 PLAC Bainbridge Cemetery, Huntley, Harlan County, Nebraska
+1 DEAT
+2 DATE 28 MAY 1918
+1 NOTE Named with her husband as the groom’s parents in the 1879 marriage entry of William F. Ransdell
+1 NOTE From indexes; the original page images have not been read
+1 SOUR
+2 TITL Nebraska, Marriages: Emma Passmore, 22, married W.F. Ransdell, 32, born in Missouri about 1847, at Otoe, Nebraska, on 25 December 1879. His parents are given as Isaac Ransdell and Mary Ann McDowell (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:X5ZY-JT7
+1 SOUR
+2 TITL Find a Grave index: Mary Ann McDowell Ransdell, 13 November 1824 to 28 May 1918, Bainbridge Cemetery, Huntley
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVLZ-MD5R
+1 FAMS @F1501@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -45321,4 +45406,7 @@
 0 @F1500@ FAM
 1 HUSB @I2815@
 1 WIFE @I2668@
+0 @F1501@ FAM
+1 HUSB @I2816@
+1 WIFE @I2817@
 0 TRLR
