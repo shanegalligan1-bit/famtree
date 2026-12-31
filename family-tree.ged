@@ -37636,16 +37636,21 @@
 1 NAME Mary Ann /Carolan/
 1 SEX F
 1 BIRT
-2 DATE ABT 1896
+2 DATE 16 AUG 1895
+2 PLAC Tullyattin, Moynalty, Co. Meath
 1 DEAT
 2 DATE 5 SEP 1974
 1 RESI
 2 PLAC Tullyattin, Newcastle, Moynalty, Co. Meath
 1 NOTE Not yet proved
 1 NOTE Wife of James Gargan of Tullyattin, and probably Finian's mother
+1 NOTE Born on 16 August 1895 at Tullyattin, the townland where she later lived with James. The entry names her parents as Philip Carolan, a labourer, and Margaret Monaghan
 1 NOTE She married James in Moynalty Catholic church on 27 February 1919. The entry names her father as Philip Carolan, a labourer, and gives her home as Newcastle and her work as a servant. Lizzie Carolan was a witness, very probably her sister
-1 NOTE The 1926 census form gives her age as 30 and her birthplace as Newcastle, the next townland
+1 NOTE The 1926 census form gives her age as 30 and says she was born at Newcastle, the next townland
 1 NOTE Died on 5 September 1974 and is buried in Moynalty with her husband
+1 SOUR
+2 TITL Civil birth entry: Mary Anne Carolan, born 16 August 1895 at Tullyattin, parents Philip Carolan, labourer, and Margaret, formerly Monaghan. Bridget Monaghan of Tullyattin was present at the birth (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1895/02207/1833508.pdf
 1 SOUR
 2 TITL Civil marriage entry, Moynalty Catholic church, 27 February 1919: James Gargan, farmer, son of Thomas Gargan, farmer, and Mary Anne Carolan, servant, daughter of Philip Carolan, labourer, both of Newcastle. Witnesses James Gargan and Lizzie Carolan (register page read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1919/09666/5505118.pdf
@@ -37702,15 +37707,21 @@
 0 @I2650@ INDI
 1 NAME Thomas /Gargan/
 1 SEX M
+1 BIRT
+2 DATE ABT 1814
 1 DEAT
-2 DATE BEF APR 1901
+2 DATE 1 AUG 1884
 1 RESI
 2 PLAC Agheragh, near Moynalty, Co. Meath
 1 NOTE Not yet proved
 1 NOTE Named as the father when James Gargan was baptised in the parish of Moybologue and Kilmainham on 5 April 1871
 1 NOTE Five children are indexed to Thomas Gargan and Alice Lynch: Peter in 1865, Thomas in 1868, James in 1871, John in 1874 and Alice in 1879
-1 NOTE A Thomas Gargan was already farming at Agheragh in the land valuation of about 1854. That could be him or an older relative
+1 NOTE A Thomas Gargan was already farming at Agheragh in the land valuation of about 1854. He would have been about 40 then, so it could be him
+1 NOTE Died on 1 August 1884 at Newtown, another name for Agheragh. The entry gives his age as 70 and says his wife Alice was with him
 1 NOTE His widow Alice was living at Agheragh with their son James in 1901 and 1911. Six houses in that townland had Gargans in 1901
+1 SOUR
+2 TITL Civil death entry: Thomas Gargan, farmer, married, aged 70, died 1 August 1884 at Newtown, his wife Alice present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1884/06316/4811408.pdf
 1 SOUR
 2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
@@ -37746,7 +37757,11 @@
 1 NOTE Not yet proved
 1 NOTE Named as the mother when James Gargan was baptised on 5 April 1871
 1 NOTE A widow at Agheragh with her son James in both censuses, given as 60 in 1901 and 78 in 1911. The 1911 return says she was born in Co. Cavan and had eight children, five of them living
-1 NOTE She left a will. On 1 March 1920 her estate was granted to James Gargan, farmer, so she had died by then. The civil index has an Alice Gargan of about 73 dying in the Kells district in spring 1914, probably her
+1 NOTE She was with Thomas when he died at Newtown on 1 August 1884. The entry gives his age as 70, so he was about 20 years older than she was
+1 NOTE Administration of her estate was granted to James Gargan, farmer, on 1 March 1920, so she had died by then. An Alice Gargan who died in March 1914 at Carnaville was somebody else, a married woman with a son Michael
+1 SOUR
+2 TITL Civil death entry: Thomas Gargan, farmer, married, aged 70, died 1 August 1884 at Newtown, his wife Alice present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1884/06316/4811408.pdf
 1 SOUR
 2 TITL Baptism, Moybologue and Kilmainham, 5 April 1871: James Gargan, parents Thomas Gargan and Alice Lynch (index only)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6TQ6-KSF9
@@ -37759,9 +37774,6 @@
 1 SOUR
 2 TITL Ireland, will index 1920: Alice Gargan, widow, late of Agheragh, Co. Meath, administration granted 1 March 1920 to James Gargan, farmer (card image read). The same sheet has a Mary Gargan of "Agheragh (or Newtown)"
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-9TMC-K85
-1 SOUR
-2 TITL Civil death index, Kells district, April to June 1914: Alice Gargan, aged about 73
-2 NOTE https://www.familysearch.org/ark:/61903/1:1:FRVL-244
 1 FAMS @F1461@
 0 @I2652@ INDI
 1 NAME Michael /Droney/
@@ -40042,12 +40054,24 @@
 1 NAME Philip /Carolan/
 1 SEX M
 1 BIRT
-2 DATE ABT 1849
+2 DATE 1848
+1 DEAT
+2 DATE 8 DEC 1934
 1 RESI
 2 PLAC Newcastle, Moynalty, Co. Meath
 1 NOTE Mary Ann Carolan's father. Her marriage entry of 27 February 1919 names him: Philip Carolan, a labourer, of Newcastle
-1 NOTE In the 1901 census his daughter Mary, aged 5, was the only Mary Carolan of that age in the whole Newcastle district
+1 NOTE He married Maggie Monaghan in Newcastle chapel on 12 February 1893. Both were living at Newcastle. The entry names his father as Michael Carolan, a labourer, already dead
 1 NOTE A farm labourer. The 1926 census form says he was 77 and born at Newcastle, and had been married a little over 30 years, with seven children, all living
+1 NOTE Died at Newcastle on 8 December 1934. The entry gives his age as 90, which looks a few years too high. His daughter Agnes was with him
+1 SOUR
+2 TITL Civil marriage entry, Newcastle Catholic chapel, 12 February 1893: Philip Carolan, labourer, son of Michael Carolan, labourer, dead, and Maggie Monaghan, servant, daughter of James Monaghan, labourer, dead, both of Newcastle. Witnesses Philip Carolan and Mary Monaghan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1893/10588/5857636.pdf
+1 SOUR
+2 TITL Civil birth entry: Mary Anne Carolan, born 16 August 1895 at Tullyattin, parents Philip Carolan, labourer, and Margaret, formerly Monaghan. Bridget Monaghan of Tullyattin was present at the birth (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1895/02207/1833508.pdf
+1 SOUR
+2 TITL Civil death entry: Philip Carolan, labourer, aged 90, died 8 December 1934 at Newcastle, his daughter Agnes present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04835/4303905.pdf
 1 SOUR
 2 TITL Civil marriage entry, Moynalty Catholic church, 27 February 1919: James Gargan, farmer, son of Thomas Gargan, farmer, and Mary Anne Carolan, servant, daughter of Philip Carolan, labourer, both of Newcastle. Witnesses James Gargan and Lizzie Carolan (register page read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1919/09666/5505118.pdf
@@ -40060,22 +40084,37 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
-1 SOUR
-2 TITL Civil marriage index, Kells district, January to March 1893: Philip Carolan (the index does not name the bride)
-2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYC4-J6Y
 1 SOUR
 2 TITL Baptism, Moynalty, 26 October 1848: Philip Carolan, parents Michael Carolan and Betty Reilly (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YL8-W8WL
 1 FAMS @F1490@
+1 FAMC @F1522@
 0 @I2792@ INDI
-1 NAME Margaret //
+1 NAME Margaret (Maggie) /Monaghan/
 1 SEX F
 1 BIRT
-2 DATE ABT 1866
+2 DATE 15 SEP 1867
+1 DEAT
+2 DATE 15 MAR 1949
 1 RESI
 2 PLAC Newcastle, Moynalty, Co. Meath
-1 NOTE Wife of Philip Carolan of Newcastle, and Mary Ann's mother. The 1901 census lists Mary, aged 5, as a child of the house. The 1926 census form calls her Maggie, aged 60 and born at Newcastle
+1 NOTE Wife of Philip Carolan of Newcastle, and Mary Ann's mother. Mary Ann's birth entry of August 1895 gives her maiden name as Monaghan
+1 NOTE She married Philip in Newcastle chapel on 12 February 1893. The entry calls her a servant and names her father as James Monaghan, a labourer, already dead
+1 NOTE Very probably the Margaret born at Newcastle on 15 September 1867 to James Monaghan, a labourer, and Bridget Coldrick. The place, her father's name and work, and her age all fit
 1 NOTE The 1911 census says she had seven children, all living
+1 NOTE Died at Newcastle on 15 March 1949, aged 81. Her daughter Agnes was with her. No child called Agnes is in the census, so that may be another name for Bridget, the youngest
+1 SOUR
+2 TITL Civil birth entry: Mary Anne Carolan, born 16 August 1895 at Tullyattin, parents Philip Carolan, labourer, and Margaret, formerly Monaghan. Bridget Monaghan of Tullyattin was present at the birth (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1895/02207/1833508.pdf
+1 SOUR
+2 TITL Civil marriage entry, Newcastle Catholic chapel, 12 February 1893: Philip Carolan, labourer, son of Michael Carolan, labourer, dead, and Maggie Monaghan, servant, daughter of James Monaghan, labourer, dead, both of Newcastle. Witnesses Philip Carolan and Mary Monaghan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1893/10588/5857636.pdf
+1 SOUR
+2 TITL Civil birth entry: Margaret Monaghan, born 15 September 1867 at Newcastle, parents James Monaghan, labourer, and Bridget, formerly "Coalrick" (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1867/03476/2277218.pdf
+1 SOUR
+2 TITL Civil death entry: Margaret Carolan, widow of a labourer, aged 81, died 15 March 1949 at Newcastle, her daughter Agnes present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1949/04552/4201241.pdf
 1 SOUR
 2 TITL Civil marriage entry, Moynalty Catholic church, 27 February 1919: James Gargan, farmer, son of Thomas Gargan, farmer, and Mary Anne Carolan, servant, daughter of Philip Carolan, labourer, both of Newcastle. Witnesses James Gargan and Lizzie Carolan (register page read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1919/09666/5505118.pdf
@@ -40088,10 +40127,8 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Newcastle, Co. Meath: Philip Carolan, 77, his wife Maggie, 60, both born at Newcastle, and their children Michael, Patrick and Bridget. Seven children living (household form read)
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=1430898
-1 SOUR
-2 TITL Civil marriage index, Kells district, January to March 1893: Philip Carolan (the index does not name the bride)
-2 NOTE https://www.familysearch.org/ark:/61903/1:1:FYC4-J6Y
 1 FAMS @F1490@
+1 FAMC @F1523@
 0 @I2793@ INDI
 1 NAME Michael /Carolan/
 1 SEX M
@@ -40145,10 +40182,13 @@
 1 NAME Philip /Carolan/
 1 SEX M
 1 BIRT
-2 DATE ABT 1900
+2 DATE 29 OCT 1900
 1 RESI
 2 PLAC Newcastle, Moynalty, Co. Meath
 1 NOTE A baby in the 1901 census and 10 in 1911, at home at Newcastle
+1 SOUR
+2 TITL Civil birth index: Philip Carolan, born 29 October 1900, Kells district, mother's maiden name Monaghan
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-21304
 1 SOUR
 2 TITL Census of Ireland 1901, Newcastle, Co. Meath, house 10: Philip Carolan, 52, farm labourer, his wife Margaret, 30, and children Michael 7, Mary 5, James 3, Lizzie 2 and Philip, a baby (index)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -40160,10 +40200,13 @@
 1 NAME Patrick /Carolan/
 1 SEX M
 1 BIRT
-2 DATE ABT 1901
+2 DATE 26 SEP 1902
 1 RESI
 2 PLAC Newcastle, Moynalty, Co. Meath
 1 NOTE Aged 8 in the 1911 census. In 1926 he was at home at Newcastle, working as a farm labourer
+1 SOUR
+2 TITL Civil birth index: Patrick Carolan, born 26 September 1902, Kells district, mother's maiden name Monahan
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-7217550
 1 SOUR
 2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -40175,10 +40218,14 @@
 1 NAME Bridget /Carolan/
 1 SEX F
 1 BIRT
-2 DATE ABT 1906
+2 DATE 6 NOV 1905
 1 RESI
 2 PLAC Newcastle, Moynalty, Co. Meath
 1 NOTE The youngest, 5 in the 1911 census. In 1926 she was 19 and at home at Newcastle
+1 NOTE May be the daughter called Agnes who was with both parents when they died, in 1934 and 1949
+1 SOUR
+2 TITL Civil birth index: Bridget Carolan, born 6 November 1905, Kells district, mother's maiden name Monahan
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-495985
 1 SOUR
 2 TITL Census of Ireland 1911, Newcastle, Co. Meath, house 16: Philip Carolan, 65, labourer, his wife Margaret, 45, seven children born and seven living, with James, Elizabeth, Philip, Patrick and Bridget at home (index)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
@@ -42711,6 +42758,87 @@
 1 SOUR
 2 TITL The death notice of Luc Verling, writer and broadcaster, of Barradoire, An Ceathrú Rua, Co. Galway and Dolphin’s Barn, Dublin, who died on 24 December 2017. It names his father Walter, his late mother Louise, his brother and sisters, and th
 1 FAMS @F1521@
+0 @I2987@ INDI
+1 NAME Michael /Carolan/
+1 SEX M
+1 DEAT
+2 DATE BEF FEB 1893
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Philip Carolan's father. Philip's marriage entry of 12 February 1893 names him as a labourer, already dead
+1 NOTE Very probably the Michael Carolan who, with Betty Reilly, had a son Philip baptised in Moynalty on 26 October 1848
+1 SOUR
+2 TITL Civil marriage entry, Newcastle Catholic chapel, 12 February 1893: Philip Carolan, labourer, son of Michael Carolan, labourer, dead, and Maggie Monaghan, servant, daughter of James Monaghan, labourer, dead, both of Newcastle. Witnesses Philip Carolan and Mary Monaghan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1893/10588/5857636.pdf
+1 SOUR
+2 TITL Baptism, Moynalty, 26 October 1848: Philip Carolan, parents Michael Carolan and Betty Reilly (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YL8-W8WL
+1 FAMS @F1522@
+0 @I2988@ INDI
+1 NAME Betty /Reilly/
+1 SEX F
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Very probably Philip Carolan's mother. She and Michael Carolan had a son Philip baptised in Moynalty on 26 October 1848, the right name, father, place and time
+1 SOUR
+2 TITL Baptism, Moynalty, 26 October 1848: Philip Carolan, parents Michael Carolan and Betty Reilly (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YL8-W8WL
+1 FAMS @F1522@
+0 @I2989@ INDI
+1 NAME James /Monaghan/
+1 SEX M
+1 DEAT
+2 DATE BEF FEB 1893
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Margaret Monaghan's father. Her marriage entry of 12 February 1893 names him as a labourer, already dead
+1 NOTE Very probably the James Monaghan, labourer, of Newcastle who registered the birth of a daughter Margaret there in September 1867. He signed with a mark
+1 SOUR
+2 TITL Civil marriage entry, Newcastle Catholic chapel, 12 February 1893: Philip Carolan, labourer, son of Michael Carolan, labourer, dead, and Maggie Monaghan, servant, daughter of James Monaghan, labourer, dead, both of Newcastle. Witnesses Philip Carolan and Mary Monaghan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1893/10588/5857636.pdf
+1 SOUR
+2 TITL Civil birth entry: Margaret Monaghan, born 15 September 1867 at Newcastle, parents James Monaghan, labourer, and Bridget, formerly "Coalrick" (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1867/03476/2277218.pdf
+1 SOUR
+2 TITL Baptism, Moynalty, 6 December 1869: Mary Monaghan, parents James Monaghan and Bridget Colrick (index). The civil index gives her birth as 3 December 1869
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YB9-FSH9
+1 FAMS @F1523@
+0 @I2990@ INDI
+1 NAME Bridget /Coldrick/
+1 SEX F
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Very probably Margaret Monaghan's mother. She and James Monaghan had Margaret at Newcastle on 15 September 1867 and Mary in December 1869
+1 NOTE Her maiden name is written Coalrick and Colrick in the records. Coldrick is the usual spelling now
+1 NOTE A Bridget Monaghan of Tullyattin was present when Mary Ann Carolan was born there in August 1895. That was very probably her, at her granddaughter's birth
+1 SOUR
+2 TITL Civil birth entry: Margaret Monaghan, born 15 September 1867 at Newcastle, parents James Monaghan, labourer, and Bridget, formerly "Coalrick" (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1867/03476/2277218.pdf
+1 SOUR
+2 TITL Baptism, Moynalty, 6 December 1869: Mary Monaghan, parents James Monaghan and Bridget Colrick (index). The civil index gives her birth as 3 December 1869
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YB9-FSH9
+1 SOUR
+2 TITL Civil birth entry: Mary Anne Carolan, born 16 August 1895 at Tullyattin, parents Philip Carolan, labourer, and Margaret, formerly Monaghan. Bridget Monaghan of Tullyattin was present at the birth (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1895/02207/1833508.pdf
+1 FAMS @F1523@
+0 @I2991@ INDI
+1 NAME Mary /Monaghan/
+1 SEX F
+1 BIRT
+2 DATE 3 DEC 1869
+1 RESI
+2 PLAC Newcastle, Moynalty, Co. Meath
+1 NOTE Daughter of James Monaghan and Bridget Coldrick, baptised in Moynalty on 6 December 1869
+1 NOTE A Mary Monaghan, very probably her, was a witness at Margaret's wedding in February 1893
+1 SOUR
+2 TITL Baptism, Moynalty, 6 December 1869: Mary Monaghan, parents James Monaghan and Bridget Colrick (index). The civil index gives her birth as 3 December 1869
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6YB9-FSH9
+1 SOUR
+2 TITL Civil marriage entry, Newcastle Catholic chapel, 12 February 1893: Philip Carolan, labourer, son of Michael Carolan, labourer, dead, and Maggie Monaghan, servant, daughter of James Monaghan, labourer, dead, both of Newcastle. Witnesses Philip Carolan and Mary Monaghan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1893/10588/5857636.pdf
+1 FAMC @F1523@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -48706,6 +48834,9 @@
 0 @F1490@ FAM
 1 HUSB @I2791@
 1 WIFE @I2792@
+1 MARR
+2 DATE 12 FEB 1893
+2 PLAC Newcastle, Moynalty, Co. Meath
 1 CHIL @I2647@
 1 CHIL @I2793@
 1 CHIL @I2794@
@@ -48885,4 +49016,13 @@
 0 @F1521@ FAM
 1 HUSB @I2985@
 1 WIFE @I2986@
+0 @F1522@ FAM
+1 HUSB @I2987@
+1 WIFE @I2988@
+1 CHIL @I2791@
+0 @F1523@ FAM
+1 HUSB @I2989@
+1 WIFE @I2990@
+1 CHIL @I2792@
+1 CHIL @I2991@
 0 TRLR
