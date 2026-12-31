@@ -8182,7 +8182,7 @@ function big(r){zoom.textContent='';const x=el('button','Close','jn-x'),w=el('di
 // the lines that fit a person: the ones they descend from (or stand at the top of), else their partner's
 function fits(id){if(!id||!P[id])return [];const f=x=>Object.keys(JOURNEYS).filter(own(x)),a=f(id);return a.length?a:[...new Set((P[id].sp||[]).filter(x=>P[x]).flatMap(f))]}
 // whoever is selected on the page: the open panel, else the person at the centre of the chart, else "I am"
-function chosen(){const n=document.querySelector('#drawer.open')&&document.querySelector('.node.sel');return n&&n.dataset.id||fanRoot||myPerson||'shane'}
+function chosen(){const d=[...document.querySelectorAll('#drawer.open,#fdrawer.open')].find(x=>x.offsetParent||x.getClientRects().length),n=d&&document.querySelector('.node.sel');return n&&n.dataset.id||fanRoot||myPerson||'shane'}
 let fit=[],person=null,more=false;
 function open(id,from){if(!root.hidden)return;more=false;if(JOURNEYS[id]&&!P[id]||byHash&&JOURNEYS[id]){person=from&&P[from]?from:JOURNEYS[id].stops[0].who[0];fit=fits(person);use(id)}else{person=id||null;fit=fits(id);use(fit[0]||'galligan')}back=document.activeElement;root.hidden=false;document.body.classList.add('jn-on');const w=document.querySelector('.wrap');if(w)w.inert=true;at=0;cam=0;year=S[0].y;trip=null;auto=false;hd='';size();show();kick();card.querySelector('.go button').focus({preventScroll:true})}
 function leave(id){root.hidden=true;zoom.hidden=true;auto=false;trip=null;document.body.classList.remove('jn-on');const w=document.querySelector('.wrap');if(w)w.inert=false;if(/^#journey/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);if(id)goTo(id);else if(back&&back.focus)back.focus()}
