@@ -48249,25 +48249,72 @@
 1 NOTE Living — details held by the family
 1 NOTE The elder daughter of Rodney Donnelly and Myra Fouch, born in San Luis Obispo County, California
 1 NOTE She married Thomas J. Rothstein at San Diego, so she is on the tree under both names
-1 NOTE No dates are shown here. She is living, and this tree keeps living people’ dates off
+1 NOTE Three sons were born to them at San Diego, Kevin, Brian and Paul. They are the only Rothstein births anywhere in California to a mother whose maiden name was Donnelly, which is what puts them here, so they are very probably hers rather than certainly
+1 NOTE No dates are shown here. She is living, and this tree keeps living people’s dates off
 1 SOUR
 2 TITL California birth index, 1905-1995
 1 SOUR
 2 TITL California marriage index, 1960-1985
 1 FAMC @F1598@
+1 FAMS @F1602@
 0 @I3277@ INDI
 1 NAME Patricia /Donnelly/
 1 SEX F
 1 BIRT
-2 PLAC San Diego, California
+2 PLAC Napa and Santa Monica, California
 1 NOTE Living — details held by the family
 1 NOTE The younger daughter of Rodney Donnelly and Myra Fouch, born in San Diego County
 1 NOTE She carries the name of Rodney’s own elder sister Patricia, which is a small thing in favour of the whole identification
-1 NOTE No marriage of hers is in the California index, which closes too early to help, so the name she goes by now is not known
-1 NOTE No dates are shown here. She is living, and this tree keeps living people’ dates off
+1 NOTE Her full name is Patricia Eileen Donnelly, and a compilation of American public records carries Patricia E Thompson as another name for the same person, matched on her date of birth. So she very probably married a Thompson. That compilation is not a marriage record, and no marriage of hers is in the California index, which closes too early to help, so the name is probable rather than certain
+1 NOTE The same records follow her from Napa in northern California to Chicago and then to Santa Monica, which is the last place they put her
+1 NOTE No dates are shown here. She is living, and this tree keeps living people’s dates off
 1 SOUR
 2 TITL California birth index, 1905-1995
 1 FAMC @F1598@
+0 @I3278@ INDI
+1 NAME Thomas J. /Rothstein/
+1 SEX M
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE He married Debra Donnelly at San Diego; the California marriage index names them both
+1 NOTE No dates are shown here, as he is living
+1 SOUR
+2 TITL California marriage index, 1960-1985
+1 FAMS @F1602@
+0 @I3279@ INDI
+1 NAME Kevin Craig /Rothstein/
+1 SEX M
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE The eldest of the three Rothstein sons born at San Diego to a mother whose maiden name was Donnelly
+1 NOTE No dates are shown here, as he is living
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 FAMC @F1602@
+0 @I3280@ INDI
+1 NAME Brian Thomas /Rothstein/
+1 SEX M
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE The second of the three Rothstein sons born at San Diego to a mother whose maiden name was Donnelly. He carries his father’s name
+1 NOTE No dates are shown here, as he is living
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 FAMC @F1602@
+0 @I3281@ INDI
+1 NAME Paul Riley /Rothstein/
+1 SEX M
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE The youngest of the three Rothstein sons born at San Diego to a mother whose maiden name was Donnelly
+1 NOTE No dates are shown here, as he is living
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 FAMC @F1602@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -54831,4 +54878,10 @@
 0 @F1601@ FAM
 1 HUSB @I3190@
 1 CHIL @I3191@
+0 @F1602@ FAM
+1 HUSB @I3278@
+1 WIFE @I3276@
+1 CHIL @I3279@
+1 CHIL @I3280@
+1 CHIL @I3281@
 0 TRLR
