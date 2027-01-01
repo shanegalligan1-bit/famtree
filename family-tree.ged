@@ -1113,19 +1113,22 @@
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-14721
 1 FAMC @F12@
 0 @I55@ INDI
-1 NAME Jeremiah /Keeffe/
+1 NAME Dermot /O'Keeffe/
 1 SEX M
 1 BIRT
 2 DATE ABT 1800
 2 PLAC Curragraige, Dromtariff parish, Co. Cork
-1 NOTE Of 'Curraraig' with his wife Julia Leane (Lane) when their daughter Julia was baptised at Dromtariff on 12 August 1832
-1 NOTE Probably the father of Jeremiah Keeffe who married Bridget Murphy in 1856. The evidence is the godparents: the 1858 baptism of that couple's son Jeremiah names 'Jeremiah Keeffe and Julia Lane' as sponsors, the same pair as this married coup
+1 NOTE Of 'Curraraig' with his wife Julia Leane (Lane) when their daughter Julia was baptised at Dromtariff on 12 August 1832. The parish index reads his name as Dermot, where Casey's typed transcript read Jeremiah, and the index is taken from the register itself, so Dermot is the name this tree now carries
+1 NOTE Probably the father of Jeremiah Keeffe who married Bridget Murphy in 1856, though not for the reason this tree used to give. The old argument was that the sponsors at the 1858 baptism, 'Jeremiah Keeffe and Julia Lane', were this married couple. They were not, because his own name is Dermot. The godmother is still very probably his wife, who is the only Julia Lane in the parish's records, and the godfather is the Jeremiah Keeffe who witnessed the 1856 wedding
 1 NOTE A second thread: this couple's daughter Julia was sponsored by a Cornelius Mullane in 1832, and a Julia Keeffe, wife of Thomas Mullane of Curragraige, had Jeremiah and Bridget as godparents to her child in 1859
 1 NOTE No record names him as the father. The Dromtariff register only begins in February 1832, and the younger Jeremiah was very probably born before that, so his baptism does not survive
-1 NOTE At least three other Jeremiah Keeffes were having children at Curragraige in the 1830s (wives Catherine Riordan, Catherine Dineen and Ellen Lane). They are kin of some kind, but which is not known. Two boys named Jeremiah were baptised ther
+1 NOTE No Jeremiah Keeffe household appears at Curragraige anywhere in the register before 1857. The other Keeffe houses there in his years were headed by Michael (wives Ellen Lane, Bridget Sweeney and Elizabeth Houlihan), Denis (Honora Fitzpatrick) and Timothy (Catherine Touhig and Deborah Callaghan)
 1 NOTE Birth year is an estimate, not from a record
 1 NOTE The Mullane thread is now firmer: Thomas Mullane married Julia Keeffe of Curragraige at Dromtariff on 30 January 1858, and the younger Jeremiah and his wife were godparents to their first child the next year
-1 NOTE A daughter Catherine was baptised at Dromtariff on 26 February 1837 (index)
+1 NOTE Four children of his are in the register, every one to Dermot Keeffe and Julia Leane or Lane: Julia in August 1832, Mary at Scagh in November 1835, Catherine in February 1837 and John in May 1843
+1 NOTE The whole parish has been searched for him under the name Jeremiah and he is not there. Every Keeffe child of a Lane or Leane mother in Dromtariff between 1832 and 1881 was listed, eight in all, and the only ones of this family are his four, each naming the father Dermot
+1 NOTE What holds the link to the next generation is now the Mullanes rather than the godparents. His daughter Julia, baptised in August 1832, married Thomas Mullane of Curragraigue in January 1858, and Jeremiah Keeffe and Bridget Murphy stood godparents to their first child the next year. Standing for a sister's child is the commonest reason of all
+1 NOTE A son born about 1830 would leave no trace at all, because the register begins in February 1832 and his own known children begin that August. That is exactly where the Jeremiah who married in 1856 would fit
 1 SOUR
 2 TITL Casey, O'Kief, Coshe Mang, vol. 4, p. 85: Dromtariff baptisms, 1832 (typed transcript, page read)
 2 NOTE https://www.familysearch.org/library/books/viewer/956562/?offset=0#page=107&viewer=picture&o=&n=0&q=
@@ -1143,6 +1146,21 @@
 1 SOUR
 2 TITL Catholic baptism index, Dromtariff, Co. Cork, 26 February 1837: Catherine, daughter of Jeremiah O'Keeffe and Julia Lane
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6GKP-B3ZS
+1 SOUR
+2 TITL Dromtariff baptism index, 26 February 1837: Catherine O'Keeffe of Curragrague, daughter of Dermot O'Keeffe and Julia Lane, sponsors Michael Keeffe and Margaret Callaghan, book 1, page 11, entry 72
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-9155
+1 SOUR
+2 TITL Dromtariff baptism index, 12 August 1832: Julia Keeffe of Curraraig, daughter of Dermot Keeffe and Julia Leane, sponsors Cornelius Mullane and Julia Luocy, book 1, page 5, entry 8
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-7844
+1 SOUR
+2 TITL Dromtariff baptism index, 30 November 1835: Mary Keeffe of Scagh, daughter of Dermot Keeffe and Julia Leane, sponsors Timothy Keeffe and Catherine Leane, book 1, page 1, entry 54
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-8757
+1 SOUR
+2 TITL Dromtariff baptism index, 28 May 1843: John Keeffe of Curragrague, son of Dermot Keeffe and Julia Lane, sponsors John Keeffe and Catherine Riordan, book 1, page 8, entry 221
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-11014
+1 SOUR
+2 TITL Every Keeffe baptism in Dromtariff parish with a parent surnamed Lane, 1832 to 1881, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=Dromtariffe&relation-0=parent&relation-last-0=Lane&yearStart=1832&yearEnd=1881&per_page=100
 1 FAMS @F13@
 0 @I56@ INDI
 1 NAME Julia /Lane/
@@ -1150,14 +1168,30 @@
 1 BIRT
 2 DATE ABT 1805
 2 PLAC Curragraige, Dromtariff parish, Co. Cork
-1 NOTE Wife of Jeremiah Keeffe of 'Curraraig'; their daughter Julia was baptised at Dromtariff on 12 August 1832. The transcript spells her name Leane
-1 NOTE Very probably the 'Julia Lane' who stood godmother to Jeremiah Keeffe in June 1858, which would make that child her grandson
+1 NOTE Wife of Dermot Keeffe of 'Curraraig'; their daughter Julia was baptised at Dromtariff on 12 August 1832. The register spells her name Leane, and her husband Dermot, not Jeremiah as Casey's transcript had it
+1 NOTE Very probably the 'Julia Lane' who stood godmother to Jeremiah Keeffe in June 1858, which would make that child her grandson. She is the only Julia Lane in the whole of the parish's records
 1 NOTE Still living in 1858 if so. Birth year is an estimate, not from a record
+1 NOTE Four children of hers are in the register: Julia in August 1832, Mary at Scagh in November 1835, Catherine in February 1837 and John in May 1843
 1 SOUR
 2 TITL Casey, O'Kief, Coshe Mang, vol. 4, p. 85: Dromtariff baptisms, 1832 (typed transcript, page read)
 2 NOTE https://www.familysearch.org/library/books/viewer/956562/?offset=0#page=107&viewer=picture&o=&n=0&q=
 1 SOUR
 2 TITL RootsIreland (Cork South West) transcript: baptism of Jeremiah Keeffe, Dromtariffe RC parish, 7 Jun 1858, of Curragraige; parents Jeremiah Keeffe and Bridget Murphy; sponsors Jeremiah Keeffe and Julia Lane. Read by Shane, 27 Dec 2026
+1 SOUR
+2 TITL Dromtariff baptism index, 26 February 1837: Catherine O'Keeffe of Curragrague, daughter of Dermot O'Keeffe and Julia Lane, sponsors Michael Keeffe and Margaret Callaghan, book 1, page 11, entry 72
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-9155
+1 SOUR
+2 TITL Dromtariff baptism index, 12 August 1832: Julia Keeffe of Curraraig, daughter of Dermot Keeffe and Julia Leane, sponsors Cornelius Mullane and Julia Luocy, book 1, page 5, entry 8
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-7844
+1 SOUR
+2 TITL Dromtariff baptism index, 30 November 1835: Mary Keeffe of Scagh, daughter of Dermot Keeffe and Julia Leane, sponsors Timothy Keeffe and Catherine Leane, book 1, page 1, entry 54
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-8757
+1 SOUR
+2 TITL Dromtariff baptism index, 28 May 1843: John Keeffe of Curragrague, son of Dermot Keeffe and Julia Lane, sponsors John Keeffe and Catherine Riordan, book 1, page 8, entry 221
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-11014
+1 SOUR
+2 TITL Every Keeffe baptism in Dromtariff parish with a parent surnamed Lane, 1832 to 1881, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=Dromtariffe&relation-0=parent&relation-last-0=Lane&yearStart=1832&yearEnd=1881&per_page=100
 1 FAMS @F13@
 0 @I57@ INDI
 1 NAME Julia /Keeffe/
@@ -1165,7 +1199,7 @@
 1 BIRT
 2 DATE 12 AUG 1832
 2 PLAC Curragraige, Dromtariff parish, Co. Cork
-1 NOTE Baptised at Dromtariff on 12 August 1832, daughter of Jeremiah Keeffe and Julia Leane of 'Curraraig'; sponsors Cornelius Mullane and Julia Luony. Read in Casey's typed transcript
+1 NOTE Baptised at Dromtariff on 12 August 1832, daughter of Dermot Keeffe and Julia Leane of 'Curraraig'; sponsors Cornelius Mullane and Julia Luocy, book 1, page 5, entry 8. The parish index names the father Dermot, where Casey's transcript read Jeremiah
 1 NOTE Thomas Mullane and Julia Keeffe 'of Curragraigue' married at Dromtariff on 30 January 1858, which very probably is her, aged 25. Their daughter Joanna was baptised on 20 March 1859 with Jeremiah Keeffe and Brigid Murphy as godparents
 1 SOUR
 2 TITL Casey, O'Kief, Coshe Mang, vol. 4, p. 85: Dromtariff baptisms, 1832 (typed transcript, page read)
@@ -1176,6 +1210,9 @@
 1 SOUR
 2 TITL Casey, O'Kief, Coshe Mang, vol. 2, p. 125: Dromtariff marriages, January 1858 (typed transcript, page read)
 2 NOTE https://www.familysearch.org/library/books/viewer/956560/?offset=0#page=145&viewer=picture&o=&n=0&q=
+1 SOUR
+2 TITL Dromtariff baptism index, 12 August 1832: Julia Keeffe of Curraraig, daughter of Dermot Keeffe and Julia Leane, sponsors Cornelius Mullane and Julia Luocy, book 1, page 5, entry 8
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-7844
 1 FAMC @F13@
 0 @I58@ INDI
 1 NAME Mary /Keeffe/
@@ -25135,7 +25172,7 @@
 1 NOTE The original register entry was read on 27 Dec 2026 and does say 'South H. Mount', as the transcript has it. Banteer lies under Mount Hillary, so this is probably the south side of that hill; not confirmed
 1 NOTE The family ends with Daniel in August 1876; no later child of theirs is in the register, which runs to 1881
 1 NOTE On 20 March 1859 Jeremiah Keeffe and Brigid Murphy stood sponsors to Joanna Mullane, daughter of Thomas Mullane and Julia Keeffe of Curragraige. Julia Mullane was probably Jeremiah's sister
-1 NOTE His parents are probably Jeremiah Keeffe and Julia Lane of Curragraige, on the evidence of the godparents at his son's baptism. Shown in amber: no record states it
+1 NOTE His parents are probably Dermot O'Keeffe and Julia Lane of Curragraige. The tree used to read that father's name as Jeremiah, from Casey's transcript, and to rest the link on the godparents at his son's baptism. The parish index gives the name as Dermot, so the godparent argument is gone and the link now rests on his sister's Mullane marriage instead. Shown in amber: no record states it
 1 NOTE The Dromtariff baptisms from 1832 to 1840 were read in full and he is not in them, so he was very probably born before the register begins in February 1832
 1 NOTE Griffith's Valuation (about 1852) lists no Jeremiah Keeffe in Dromtarriff parish; the only Keeffes indexed there are Daniel, Michael and Timothy at Garrane. So the family at Curragraige were probably under-tenants or labourers then, not ratepaying farmers
 1 NOTE Three other Keeffe households were baptising at Curragraige in the same years, so the townland alone cannot tell the families apart: Daniel Keeffe and Mary Ring, Denis Keeffe and Ellen Moynihan, and Michael Keeffe and Johanna Sullivan
@@ -25180,6 +25217,12 @@
 1 SOUR
 2 TITL Every Keeffe baptism entered at Curragraige in the Dromtariff register, 1865 to 1881, listed in the free irishgenealogy.ie index
 2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=dromtarriffe&yearStart=1865&yearEnd=1881&per_page=100
+1 SOUR
+2 TITL Dromtariff baptism index, 26 February 1837: Catherine O'Keeffe of Curragrague, daughter of Dermot O'Keeffe and Julia Lane, sponsors Michael Keeffe and Margaret Callaghan, book 1, page 11, entry 72
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-9155
+1 SOUR
+2 TITL Every Keeffe baptism in Dromtariff parish with a parent surnamed Lane, 1832 to 1881, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=Dromtariffe&relation-0=parent&relation-last-0=Lane&yearStart=1832&yearEnd=1881&per_page=100
 1 FAMS @F12@
 1 FAMC @F13@
 0 @I1733@ INDI
@@ -43166,15 +43209,19 @@
 1 SEX F
 1 BIRT
 2 DATE 26 FEB 1837
-1 NOTE Baptised at Dromtariff on 26 February 1837, daughter of Jeremiah O'Keeffe and Julia Lane (index)
-1 NOTE The index gives no townland, but the parents' names are those of the couple at Curragraige in 1832
+1 NOTE Baptised at Dromtariff on 26 February 1837, daughter of Dermot O'Keeffe and Julia Lane of Curragrague; sponsors Michael Keeffe and Margaret Callaghan, book 1, page 11, entry 72
+1 NOTE The entry gives the townland as Curragrague, and names the father Dermot, which is how the 1832 entry reads too
 1 NOTE One possible trace of her, no more: a Catherine Keefe, daughter of a Jeremiah Keefe, married Jeremiah Cronin at Boherbue in the Kanturk district on 9 February 1867. The index gives her birth as about 1847, ten years later than this baptism, so the ages do not fit and the names are common ones in the parish
+1 NOTE Hers is one of the two entries that showed the father's name is Dermot and not Jeremiah
 1 SOUR
 2 TITL Catholic baptism index, Dromtariff, Co. Cork, 26 February 1837: Catherine, daughter of Jeremiah O'Keeffe and Julia Lane
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6GKP-B3ZS
 1 SOUR
 2 TITL Ireland, Civil Registration: marriage of Jeremiah Cronin and Catherine Keefe, daughter of Jeremiah Keefe, at Boherbue in the Kanturk district, 9 February 1867 (index)
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Keeffe&q.givenName=Catherine&q.fatherGivenName=Jeremiah&q.marriageLikeDate.from=1855&q.marriageLikeDate.to=1880&q.marriageLikePlace=Cork%2C%20Ireland
+1 SOUR
+2 TITL Dromtariff baptism index, 26 February 1837: Catherine O'Keeffe of Curragrague, daughter of Dermot O'Keeffe and Julia Lane, sponsors Michael Keeffe and Margaret Callaghan, book 1, page 11, entry 72
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-9155
 1 FAMC @F13@
 0 @I2979@ INDI
 1 NAME Madeline /Barry/
@@ -45342,6 +45389,36 @@
 2 TITL Every Keeffe baptism entered at Curragraige in the Dromtariff register, 1865 to 1881, listed in the free irishgenealogy.ie index
 2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=dromtarriffe&yearStart=1865&yearEnd=1881&per_page=100
 1 FAMC @F12@
+0 @I3114@ INDI
+1 NAME Mary /Keeffe/
+1 SEX F
+1 BIRT
+2 DATE 30 NOV 1835
+1 NOTE Baptised at Dromtariff on 30 November 1835, daughter of Dermot Keeffe and Julia Leane of Scagh; sponsors Timothy Keeffe and Catherine Leane, book 1, page 1, entry 54
+1 NOTE She was not on this tree before. Her entry puts the family at Scagh between the Curraraig baptism of 1832 and the Curragrague one of 1837, so they moved about the parish
+1 NOTE Her godmother Catherine Leane is the only sign we have of her mother's own people
+1 SOUR
+2 TITL Dromtariff baptism index, 30 November 1835: Mary Keeffe of Scagh, daughter of Dermot Keeffe and Julia Leane, sponsors Timothy Keeffe and Catherine Leane, book 1, page 1, entry 54
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-8757
+1 SOUR
+2 TITL Every Keeffe baptism in Dromtariff parish with a parent surnamed Lane, 1832 to 1881, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=Dromtariffe&relation-0=parent&relation-last-0=Lane&yearStart=1832&yearEnd=1881&per_page=100
+1 FAMC @F13@
+0 @I3115@ INDI
+1 NAME John /Keeffe/
+1 SEX M
+1 BIRT
+2 DATE 28 MAY 1843
+1 NOTE Baptised at Dromtariff on 28 May 1843, son of Dermot Keeffe and Julia Lane of Curragrague; sponsors John Keeffe and Catherine Riordan, book 1, page 8, entry 221
+1 NOTE The youngest of the four children in the register, and the last of them
+1 NOTE A John Keeffe stood godfather to the Jeremiah Keeffe baptised in 1860, and an uncle of that name would fit
+1 SOUR
+2 TITL Dromtariff baptism index, 28 May 1843: John Keeffe of Curragrague, son of Dermot Keeffe and Julia Lane, sponsors John Keeffe and Catherine Riordan, book 1, page 8, entry 221
+2 NOTE https://www.irishgenealogy.ie/view/?record_id=71002881c1-11014
+1 SOUR
+2 TITL Every Keeffe baptism in Dromtariff parish with a parent surnamed Lane, 1832 to 1881, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=church&lastname=Keeffe&event-baptism=1&location=Dromtariffe&relation-0=parent&relation-last-0=Lane&yearStart=1832&yearEnd=1881&per_page=100
+1 FAMC @F13@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -45436,6 +45513,8 @@
 1 CHIL @I57@
 1 CHIL @I1732@
 1 CHIL @I2978@
+1 CHIL @I3114@
+1 CHIL @I3115@
 0 @F14@ FAM
 1 HUSB @I61@
 1 WIFE @I62@
