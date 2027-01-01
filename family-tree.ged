@@ -99,7 +99,10 @@
 1 SEX F
 1 BIRT
 2 DATE 15 MAY 1909
-2 PLAC Coole, Co. Westmeath
+2 PLAC Coole, Co. Westmeath; then New York
+1 NOTE Her married name, at last, from Brendan: she was Betty Sweeney. She married Con Sweeney from Cork in America, and they had three children, John, Michael and Ann. This is family knowledge, and the marriage itself has not been found in a record yet
+1 NOTE With that name she can be seen again, very probably. The 1950 census of the Bronx has Cornelius Sweeney and his wife Elizabeth, both born in Ireland, with sons John and Michael, just as Brendan names them. What looks like the same couple is there in 1940 too
+1 NOTE Two things keep it from being proved. The census makes her about 1911, two years younger than she was, and in 1940 the one child is a baby daughter, Mary, who is not in the house in 1950. Ann does not appear under that name
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 16 at home in Coole in the 1926 census
 1 NOTE Born 15 May 1909; the birth is in the civil index for Granard district with the mother's surname Donnelly
 1 NOTE Aged 2 at home in Coole in the 1911 census
@@ -133,6 +136,14 @@
 1 NOTE So the handwritten index has been searched to the end of what it can answer, and the answer is that she did not marry in New York City between 1939 and 1949 under her own name. Either she married outside the five boroughs, or she married before 1939 under a spelling the earlier indexes missed, or she left the city altogether. Her trail still stops where the 1930 census left it, in a house on Fifth Avenue with her aunt
 1 NOTE Two Staten Island rows came close enough to be read again at the highest resolution the scan allows, and both are other families: Eleanor Gilsheman, licence 870 of 9 September 1944, and Virginia Gilshenan, licence 595 of 7 July 1947. Gilshenan is a real variant of the name, which is why it was worth the second look
 1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL United States census, 7 April 1950, the Bronx, New York, district 3-1381: Cornelius Sweeney, 49, stationary engineer with the city's Department of Correction, his wife Elizabeth, 39, both born in Ireland, and sons John P. and Michael (image
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XY7-3N1W
+1 SOUR
+2 TITL United States census, 1940, the Bronx, New York, district 3-1492: Cornelius Sweeney, 39, and his wife Elizabeth, 29, both born in the Irish Free State, and a baby daughter, Mary (index read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KQBB-JH3
+1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
 1 SOUR
@@ -154,6 +165,7 @@
 2 TITL Reclaim the Records: New York State marriage index 1930-1949, the machine-read text of all twenty scanned volumes searched for Gilsenan and near spellings (no match; the 1944 brides volume has no readable text), and the New York City marria
 2 NOTE https://archive.org/details/nycmarriageindex
 1 FAMC @F2@
+1 FAMS @F1565@
 0 @I6@ INDI
 1 NAME Patrick /Gilsenan/
 1 SEX M
@@ -208,13 +220,17 @@
 1 SEX F
 1 BIRT
 2 DATE 18 JAN 1917
-2 PLAC Coole, Co. Westmeath
+2 PLAC Coole, Co. Westmeath; then Waterlooville, Hampshire
+1 NOTE She became a nun and spent her life in a convent at Waterlooville, Hampshire, by Brendan's account. So she is not the Carlow bride of 1938, and that lead is closed
+1 NOTE There were two convents at Waterlooville, St Michael's, of the Sisters of Our Lady of Charity, and one at Oaklands. Which was hers is not known, and no death under her own name is in the English index up to 1997
 1 NOTE Child of Michael Gilsenan and Mary Donnelly. Aged 9 at home in Coole in the 1926 census
 1 NOTE Born 18 Jan 1917; the birth is in the civil index for Granard district with the mother's surname Donnelly
-1 NOTE She too is absent from the Irish death index: of the fifteen Ann, Anne and Annie Gilsenan deaths registered between 1918 and 1970, not one is of a woman born about 1917, and the only one in her own district is an Annie of 79 at Delvin in 1952. So she left Coole and very probably married
-1 NOTE Her brothers Patrick and Michael and her sister Margaret all died unmarried at Coole and lie in the one plot at Whitehall, so anyone living on this side of the house descends from her or from Elizabeth
-1 NOTE A lead, and not yet proof. Every Annie, Anne and Ann Gilsenan marriage registered in Ireland between 1934 and 1950 was read on the register page, and exactly one bride has a father Michael Gilsenan, farmer: Annie Gilsenan, spinster and housekeeper, living in Carlow town, who married William Dwyer, a labourer of Oak Park, Carlow, in Carlow on 9 February 1938. She is entered as of full age, which she had become three weeks before, on her twenty-first birthday
+1 NOTE She too is absent from the Irish death index: of the fifteen Ann, Anne and Annie Gilsenan deaths registered between 1918 and 1970, not one is of a woman born about 1917, and the only one in her own district is an Annie of 79 at Delvin in 1952. So she left Coole
+1 NOTE Her brothers Patrick and Michael and her sister Margaret all died unmarried at Coole and lie in the one plot at Whitehall, so anyone living on this side of the house descends from Elizabeth
+1 NOTE An earlier lead, now ruled out. Every Annie, Anne and Ann Gilsenan marriage registered in Ireland between 1934 and 1950 was read on the register page, and exactly one bride has a father Michael Gilsenan, farmer: Annie Gilsenan, spinster and housekeeper, living in Carlow town, who married William Dwyer, a labourer of Oak Park, Carlow, in Carlow on 9 February 1938. She is entered as of full age, which she had become three weeks before, on her twenty-first birthday
 1 NOTE What makes it only a lead is that Michael Gilsenan the farmer is a common enough name in Meath and Westmeath, Carlow is eighty miles from Coole, and the witnesses to the marriage were two Carlow people with no Gilsenan among them. What makes it worth following is that a girl of 21 in service away from home is exactly what the entry describes, and that no other bride of the name in sixteen years of the index has her father's name
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL Census of Ireland 1926, Coole, Co. Westmeath (index): Michael Gilsenan, 59, farmer, married 20 years; Mary, 51, wife; John, 55, brother, single, farm labourer; children Elizabeth 16, Patrick 15, Bridget 13, Michael 12, Annie 9
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=Gilsenan&county=Westmeath&townland=Coole
@@ -16720,11 +16736,17 @@
 1 BIRT
 2 DATE 15 JUL 1896
 2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE ABT 1985
 1 NOTE Born at Corbally on 15 Jul 1896 to Christopher McCormick and Catherine Plunkett
 1 NOTE The eldest. He reported his father's death in 1928 as 'son of deceased, Corbally'
 1 NOTE Still at home in Corbally in the 1926 census, aged 29 and unmarried, one of six brothers in the house
 1 NOTE Married Annie Hughes of Hilltown at Collinstown church on 28 January 1931. His brother Bernard was a witness
 1 NOTE Brendan has confirmed the marriage details found for this family
+1 NOTE Farmed at Corbally and died about 1985, by Brendan's account. His two children were Michael Joe and Christopher Fechin
+1 NOTE His death is too late for the free Irish index, which stops at 1970
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL Civil birth: John Joseph McCormack, 15 Jul 1896, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-9320705
@@ -16747,12 +16769,21 @@
 1 BIRT
 2 DATE 20 FEB 1898
 2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE 22 NOV 1953
 1 NOTE Born at Corbally on 20 Feb 1898 to Christopher McCormick and Catherine Plunkett
 1 NOTE Named for his mother's father, Thomas Plunkett
 1 NOTE Still at home in Corbally in the 1926 census, aged 28 and unmarried, one of six brothers in the house
 1 NOTE Married Anne Creggy at Castletown church on 26 February 1930. His brother John J. was a witness
 1 NOTE Brendan has confirmed the marriage details found for this family
 1 NOTE In April 1926 he was a mason, six months out of work, living at home in Corbally. His last employer was a Michael Hennessy. His brothers were all on the farm; he was the one with a trade
+1 NOTE Died at Corbally on 22 November 1953, aged 54 in the register, a married man and a farmer. His wife Anne reported it. Brendan had remembered the year exactly
+1 NOTE Farmer and stone mason at Corbally, by Brendan's account. The 1926 census bears out the trade. His children are Francie, Marie and Ena
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Civil death register, Castlepollard, entry 425: Thomas McCormack of Corbally, farmer, married, 54, died 22 November 1953; informant Anne McCormack, Corbally (register image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1953/04459/4167648.pdf
 1 SOUR
 2 TITL Civil birth: Thomas McCormack, 20 Feb 1898, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-11371425
@@ -16781,6 +16812,9 @@
 1 NOTE Born at Corbally on 13 Jan 1900 to Christopher McCormick and Catherine Plunkett
 1 NOTE He was the occupier at Corbally when his mother died there on Christmas Eve 1944
 1 NOTE Still at home in Corbally in the 1926 census, aged 25 and unmarried, one of six brothers in the house
+1 NOTE Brendan's list of the brothers leaves him out, and says that one boy died in childhood. The registers show Bernard grown up and at Corbally: at home in 1926, a witness at John Joe's wedding in 1931 and the occupier in 1944. The state registered eight births to his parents, seven boys and a girl, and no boy of theirs who died young has been found
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL Civil birth: Bernard McCormack, 13 Jan 1900, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-92109
@@ -16796,10 +16830,23 @@
 1 SEX M
 1 BIRT
 2 DATE 26 AUG 1901
-2 PLAC Corbally, Fore, Co. Westmeath
+2 PLAC Corbally, Fore, Co. Westmeath; then Texas, Louisiana and Alabama
+1 DEAT
+2 DATE 25 FEB 1961
 1 NOTE Born at Corbally on 26 Aug 1901 to Christopher McCormick and Catherine Plunkett
 1 NOTE In the house in 1911 aged 9; not listed there in 1926
 1 NOTE Not at home in Corbally in the 1926 census, when he was 24; he had left the farm by then
+1 NOTE He became a priest of the Josephite order in the United States, by Brendan's account, and the order's own list proves it: the Rev. Michael F. J. McCormack died on 25 February 1961 aged 59, which is his age exactly. Brendan had remembered 1960
+1 NOTE The Catholic directories follow him through the Black parishes of the South that the Josephites served. He was in Texas from 1936 or before, at Beaumont, Ames, Orange and Port Arthur, then at St Theresa's in Crowley, Louisiana, in 1956 and 1957, and at Mobile, Alabama, in 1960 and 1961
+1 NOTE He and his brother Patrick joined the order of their mother's own brothers, Fathers Thomas and Luke Plunkett
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL The Josephite Fathers' own necrology, as of 11 April 2022: Michael F. J. McCormack, 25 February 1961, aged 59; Patrick F. McCormack, 17 August 1989, aged 83; Thomas J. Plunkett, 20 February 1941, aged 79
+2 NOTE https://josephites-media.nyc3.cdn.digitaloceanspaces.com/wp-content/uploads/2022/04/JOSEPHITE-NECROLOGY-As-of-April-11-2022.pdf
+1 SOUR
+2 TITL The Official Catholic Directory, yearly volumes read on the Internet Archive for 1901 to 1989, with gaps: where Fathers Michael and Patrick McCormack and Thomas and Luke Plunkett, all Josephites, were serving each year
+2 NOTE https://archive.org/details/officialcatholic1936unse
 1 SOUR
 2 TITL Civil birth: Michael McCormack, 26 Aug 1901, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-224990
@@ -16815,12 +16862,23 @@
 1 SEX M
 1 BIRT
 2 DATE 22 APR 1903
-2 PLAC Corbally, Fore, Co. Westmeath
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 DEAT
+2 DATE 1985
 1 NOTE Born at Corbally on 22 Apr 1903 to Christopher McCormick and Catherine Plunkett
 1 NOTE Jimmy's twin. Their births are entries 191 and 192 on the same register page
 1 NOTE Still at home in Corbally in the 1926 census, aged 23 and unmarried, one of six brothers in the house
 1 NOTE Married Mary Anne Dobson of Hilltown at Collinstown church on 28 October 1929. He was farming at Corbally; her father was Christopher Dobson
 1 NOTE Brendan has confirmed the marriage details found for this family
+1 NOTE Always known as Kit. He died in the Rochdale district, beside Manchester, early in 1985. The English death index gives his birth as 22 April 1903, the very day of the twins' birth, which proves it is him
+1 NOTE As the seventh son he was believed to have the cure for ringworm, and people came to him for it until the late 1950s, when he took the family to Manchester. This is Brendan's account
+1 NOTE By the registers he and Jimmy were the fifth and sixth of the seven boys, and Patrick was the seventh
+1 NOTE The only one of the brothers who never owned farmland, Brendan says. He had six children, Patrick, Christopher, Bridget, Kathy, Nancy and Rita, and all have died
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL FreeBMD, England and Wales death index, early 1985: Christopher McCormack, born 22 April 1903, Rochdale, volume 39, page 395
+2 NOTE https://www.freebmd.org.uk/
 1 SOUR
 2 TITL Civil birth: Christopher McCormack, 22 Apr 1903, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-4809754
@@ -16843,9 +16901,18 @@
 1 BIRT
 2 DATE 5 JUL 1908
 2 PLAC Corbally, Fore, Co. Westmeath
+1 DEAT
+2 DATE 24 NOV 1908
 1 NOTE Born at Corbally on 5 Jul 1908 to Christopher McCormick and Catherine Plunkett
 1 NOTE The youngest and the only girl. Probably named for her father's mother, Bessie
-1 NOTE Not at home in Corbally in the 1926 census, when she was 17
+1 NOTE Not in the house in the 1926 census
+1 NOTE She died at Corbally on 24 November 1908, four months old and delicate from birth. Her father Christopher was with her and reported it. Brendan knew that she died in childhood
+1 NOTE One puzzle is left. The 1911 census form lists a daughter Lizzie, 4, in the house, yet the same form says that only seven of the eight children were living, and the seven boys account for all of those
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Civil death register, Castlepollard, entry 460: Elizabeth McCormick of Corbally, farmer's daughter, 4 months, died 24 November 1908; informant her father Christopher, by his mark (register image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05478/4533751.pdf
 1 SOUR
 2 TITL Civil birth: Elizabeth McCormack, 5 Jul 1908, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-603120
@@ -16861,17 +16928,20 @@
 1 SEX M
 1 BIRT
 2 DATE 1776
-2 PLAC Oldcastle, Co. Meath
+2 PLAC Oldcastle, Co. Meath; then Crohan, Munterconnaught, Co. Cavan
 1 NOTE Father of Thomas Plunkett, according to a family chart drawn up by Claire F. McCormack in 2002. It gives his birth as 1776, at Oldcastle with a question mark
 1 NOTE Oldcastle is the parish beside Loughcrew, so this is where the family's Loughcrew tradition would attach
 1 NOTE His own birth, given as 1776 on the chart, is before the Oldcastle register begins
 1 NOTE Found in the Oldcastle parish register: Patrick Plunkett and his wife Mary had a son Thomas baptised at Oldcastle on 10 January 1812. This is the first record of him, and it bears out the family chart
-1 NOTE He was born in the home parish of St Oliver Plunkett, who was born at Loughcrew in 1625. The family tradition of a link to the Loughcrew Plunketts is unproved: the saint's own family lost Loughcrew in 1653, and no record connects them to th
+1 NOTE He was born in the home parish of St Oliver Plunkett, who was born at Loughcrew in 1625. The family tradition of a link to the Loughcrew Plunketts is unproved: the saint's own family lost Loughcrew in 1653, and no record connects them to this Patrick
 1 NOTE A Patrick Plunkett married Rose Garry at Oldcastle on 3 February 1811. Since Thomas's mother was Mary Glannon, that was a different Patrick Plunkett, so there were at least two men of the name in the parish
 1 NOTE Found in the 1821 census at Crohan, in Munterconnaught parish, Co. Cavan, just over the county border from Oldcastle. He was a labourer of 42, with his wife Mary, 40, a spinner, and seven children: Edward 13, Anne 10, Thomas 8, Mary 7, Phillip 5, Bartle 2 and Patrick, a baby
 1 NOTE A second and a third baptism name the same couple. Patrick Plunkett and Mary Glannon baptised Bartholomew in August 1818 and Eleanor in January 1829, both in the parish of Castlerahan and Munterconnaught. Bartholomew is the Bartle of the census
 1 NOTE The son Thomas, 8 in 1821, was born about 1813, the very year the family chart gives. So this is very probably the right family. What is missing is a record that names Patrick as the father of Thomas of Castletown
 1 NOTE The 1812 page has now been read as an image a second time, on 1 January 2027, and his name is plain on it: 'Thomas S of Pat Plunkett & Mary Glannon'. The sponsors read James and Judith Smyth
+1 NOTE The tradition has a source now. Brendan says it was this Patrick's grandson Fr Tom Plunkett, a priest in America, who wrote that the family was related to St Oliver and had been put off its lands at Loughcrew. It is still a tradition: his writing has not been found, and no record proves it
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL Family chart: Ancestors of Sarah, Stephen and Fiona McCormack, prepared by Claire F. McCormack, March 2002; shared by Brendan McCormack, December 2026
 1 SOUR
@@ -16951,12 +17021,30 @@
 2 TITL RootsIreland (Dún na Sí Heritage Centre) transcripts: baptisms of the children of Thomas Plunkett and Mary Gaffney at Mount Nugent, 1852 to 1863 (Mary, Ellen, Patrick, Luke, Thomas, twins James and Thomas, Rose), and of Catherine at Castlep
 1 FAMC @F760@
 0 @I1371@ INDI
-1 NAME Luke /Plunkett/
+1 NAME Fr Luke /Plunkett/
 1 SEX M
 1 BIRT
-2 DATE 7 FEB 1857
-2 PLAC Mount Nugent parish, on the Cavan and Meath border
+2 DATE 6 FEB 1857
+2 PLAC Mount Nugent parish, on the Cavan and Meath border; then Uganda, Mississippi and Iowa
+1 DEAT
+2 DATE 1 FEB 1931
 1 NOTE Baptised at Mount Nugent on 7 Feb 1857, child of Thomas Plunkett and Mary Gaffney; sponsors Owen Coyle and Catherine Early. Named, it seems, for the Luke Plunket who stood sponsor to his brother Patrick
+1 NOTE He became a priest. Before that he spent ten years in the British Excise, and he was ordained about 1895 by Cardinal Vaughan
+1 NOTE He was a missionary in Uganda. The Mill Hill Fathers' first party reached Kampala on 6 September 1895 with Luke in it, and he served there until about 1906. His obituary says he was the only survivor of 31. Brendan remembered an uncle in Africa, and thought it was Tom; the records found so far all name Luke
+1 NOTE The East Africa record gives his birth as 6 February 1857 at 'Thonagh', Co. Cavan. That is Tonagh, in Mount Nugent parish, the townland with a question mark on the 2002 family chart, so the family was living there before Castletown
+1 NOTE Then a Josephite in America: pastor of St Philomena's in Pass Christian, Mississippi, by 1913 and until at least 1918, and of St Joseph's in Winterset, Iowa, from October 1920
+1 NOTE Died on Sunday 1 February 1931, aged 74, and buried in the family lot in Chicago. His obituary names the twin brothers who outlived him, the Rev. T. J. Plunkett of Milwaukee and J. J. Plunkett of Chicago, which proves who all three were
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Winterset Madisonian, Iowa, 5 February 1931: obituary of the Rev. Luke Plunkett, died 1 February 1931 aged 74; twin brothers Rev. T. J. Plunkett of Milwaukee and J. J. Plunkett of Chicago survive him
+2 NOTE http://iagenweb.org/boards/madison/obituaries/index.cgi?read=91741
+1 SOUR
+2 TITL Europeans in East Africa database: Luke Plunkett, Mill Hill Father, born 6 February 1857 at 'Thonagh', Co. Cavan; reached Kampala 6 September 1895
+2 NOTE https://www.europeansineastafrica.co.uk/_site/custom/database/default.asp?a=viewIndividual&pid=2&person=19088
+1 SOUR
+2 TITL The Official Catholic Directory, yearly volumes read on the Internet Archive for 1901 to 1989, with gaps: where Fathers Michael and Patrick McCormack and Thomas and Luke Plunkett, all Josephites, were serving each year
+2 NOTE https://archive.org/details/officialcatholic1936unse
 1 SOUR
 2 TITL RootsIreland (Dún na Sí Heritage Centre) transcripts: baptisms of the children of Thomas Plunkett and Mary Gaffney at Mount Nugent, 1852 to 1863 (Mary, Ellen, Patrick, Luke, Thomas, twins James and Thomas, Rose), and of Catherine at Castlep
 1 FAMC @F760@
@@ -17000,12 +17088,33 @@
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:MKZC-Z8N
 1 FAMC @F760@
 0 @I1374@ INDI
-1 NAME Thomas /Plunkett/
+1 NAME Fr Thomas J. /Plunkett/
 1 SEX M
 1 BIRT
 2 DATE 12 MAR 1861
-2 PLAC Mount Nugent parish, on the Cavan and Meath border
+2 PLAC Mount Nugent parish, on the Cavan and Meath border; then Nashville, Toledo and Milwaukee
+1 DEAT
+2 DATE 20 FEB 1941
 1 NOTE Baptised at Mount Nugent on 12 Mar 1861, child of Thomas Plunkett and Mary Gaffney; twin of James; sponsor Mary Bird
+1 NOTE He became a Josephite priest in America. The order's own list has the Rev. Thomas J. Plunkett, who died on 20 February 1941 aged 79, which fits this baptism
+1 NOTE He came to Nashville, Tennessee, in October 1900 to begin a mission to its Black Catholics, and was at Holy Family church there until at least 1918. Then Newburgh, New York, in 1925 and 1926, Toledo, Ohio, from 1927 to 1929, and Milwaukee from 1935
+1 NOTE Brendan remembers that he also spent time in Africa. The records found place his brother Luke there and not Tom, so the two may have been mixed up, or Tom's time there is still to be found
+1 NOTE A family tradition, not proved: Tom wrote that the family was related to St Oliver Plunkett, and that after being put off their lands at Loughcrew they moved to Castletown. Against the second part, the family was at Tonagh, Mount Nugent, in 1857 and came to Castletown later. The saint's own family lost Loughcrew in 1653
+1 NOTE What he wrote has not been found. Searches of the web and of the scanned Catholic directories did not turn it up. The Josephite magazine, The Colored Harvest, and the order's archives in Baltimore are the places left to look
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL The Josephite Fathers' own necrology, as of 11 April 2022: Michael F. J. McCormack, 25 February 1961, aged 59; Patrick F. McCormack, 17 August 1989, aged 83; Thomas J. Plunkett, 20 February 1941, aged 79
+2 NOTE https://josephites-media.nyc3.cdn.digitaloceanspaces.com/wp-content/uploads/2022/04/JOSEPHITE-NECROLOGY-As-of-April-11-2022.pdf
+1 SOUR
+2 TITL The Official Catholic Directory, yearly volumes read on the Internet Archive for 1901 to 1989, with gaps: where Fathers Michael and Patrick McCormack and Thomas and Luke Plunkett, all Josephites, were serving each year
+2 NOTE https://archive.org/details/officialcatholic1936unse
+1 SOUR
+2 TITL Tennessee Register, 'A forgotten story of redemption, racism and reflection': Fr Thomas Plunkett came to Nashville in October 1900
+2 NOTE https://tennesseeregister.com/another-voice-a-forgotten-story-of-redemption-racism-and-reflection/
+1 SOUR
+2 TITL Winterset Madisonian, Iowa, 5 February 1931: obituary of the Rev. Luke Plunkett, died 1 February 1931 aged 74; twin brothers Rev. T. J. Plunkett of Milwaukee and J. J. Plunkett of Chicago survive him
+2 NOTE http://iagenweb.org/boards/madison/obituaries/index.cgi?read=91741
 1 SOUR
 2 TITL RootsIreland (Dún na Sí Heritage Centre) transcripts: baptisms of the children of Thomas Plunkett and Mary Gaffney at Mount Nugent, 1852 to 1863 (Mary, Ellen, Patrick, Luke, Thomas, twins James and Thomas, Rose), and of Catherine at Castlep
 1 FAMC @F760@
@@ -17080,7 +17189,7 @@
 2 DATE 7 NOV 1863
 2 PLAC Corbally, Fore, Co. Westmeath
 1 DEAT
-2 DATE ABT 11 MAR 1918
+2 DATE 11 MAR 1918
 1 NOTE Baptised in Collinstown parish on 7 November 1863, son of John McCormick and Elizabeth Farnan; sponsors Catherine McCormick and Margaret Farnan
 1 NOTE Christopher named a son Bernard in 1900, very probably after this brother
 1 NOTE Not to be confused with the Bernard McCormick who farmed at Ben of Fore and died there on 5 February 1931 aged 71. That man was living with his mother Julia in 1901, so he was not Bessie Farnan's son
@@ -17089,13 +17198,16 @@
 1 NOTE He owned half of a 160-acre farm in Polk County, Minnesota, and had livestock, machinery and money put at about $3,000
 1 NOTE His nearest relatives in America were his cousins Richard Merriman, Will Merriman and Annie Holsker, who asked the court to appoint an administrator
 1 NOTE His heirs were his brothers Christopher and John, his sister Bridget, and the children of his late sister Catherine Creighton
+1 NOTE Brendan was told that he had no family and that his estate was divided among his brothers and sisters, which is what the court file shows
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL RootsIreland (Dún na Sí Heritage Centre) transcripts, Collinstown RC parish: baptisms of Bernard McCormick, 7 Nov 1863 (parents John McCormick and Elizabeth Fanan; sponsors Catherine McCormick and Margaret Favnan) and Bridget McCormick, 18 
 1 SOUR
 2 TITL Civil death, Castlepollard district: 5 February 1931, Ben of Fore. Bernard McCormick, married, farmer, 71; informant Catherine McCormick, widow (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1931/04903/4329169.pdf
 1 SOUR
-2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of his sister Catherine Creighton (image read)
+2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: affidavit of Christopher McCormick of Corbally, sworn by his mark in Dublin before the US vice consul on 26 July 1918, naming his parents, brother, sisters and the children of h
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-LZ9R
 1 SOUR
 2 TITL Estate of Barney McCormick, DeKalb County, Illinois, no. 1864: petition of 12 March 1918 naming his cousins Richard Merriman, Will Merriman and Annie Holsker, and his land in Polk County, Minnesota (page transcript read)
@@ -19701,10 +19813,15 @@
 1 SEX M
 1 BIRT
 2 DATE 17 MAR 1906
-2 PLAC Corbally, Fore, Co. Westmeath; later Baltimore, Maryland
+2 PLAC Corbally, Fore, Co. Westmeath; later Washington, Texas and Baltimore, Maryland
+1 DEAT
+2 DATE 17 AUG 1989
 1 NOTE Jimmy's brother by the family's account, so a son of Christopher McCormack and Catherine Plunkett. A Patrick McCormack born 9 May 1917 to James and Brigid of Hammondstown was earlier taken to be him; that was the other family
 1 NOTE A priest in Baltimore, Maryland, where he died — family account
-1 NOTE Very probably the Patrick born at Corbally on 17 March 1906, St Patrick's Day, the only Patrick among Christopher and Catherine's children. He was still on the farm aged 20 in 1926. No record read mentions his priesthood, which is why this 
+1 NOTE Born at Corbally on 17 March 1906, St Patrick's Day, and still on the farm aged 20 in 1926
+1 NOTE Now proved. The Josephite order's own list has the Rev. Patrick F. McCormack, who died on 17 August 1989 aged 83, which is his age exactly. Brendan, who had him as a Josephite, had remembered the 1990s
+1 NOTE The Catholic directories place him at Holy Redeemer in Washington, DC, in 1940 to 1942, at Bryan, Texas, in 1943 to 1946, in Washington again in 1951 and 1952, at St Pius V in Baltimore from 1956 to 1964, and at Beaumont, Texas, in 1967 and 1968. From 1973 he was at St Joseph's Manor, the order's retirement house in Baltimore
+1 NOTE Brendan also remembers the brothers working in Mississippi. Neither is there in the volumes read, but several years between them were not available
 1 SOUR
 2 TITL Civil birth: Patrick McCormick, 17 Mar 1906, Corbally; father Christopher McCormick (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-314486
@@ -19714,6 +19831,14 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Corbally, Co. Westmeath (index): Christopher McCormack, 66, farmer, married 31 years; Katherine, 62, wife; Bridget, 60, sister, single; sons John J. 29, Thomas 28, Bernard 25, James 23, Christopher 23 and Patrick 20
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McCormack&county=Westmeath&townland=Corbally
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL The Josephite Fathers' own necrology, as of 11 April 2022: Michael F. J. McCormack, 25 February 1961, aged 59; Patrick F. McCormack, 17 August 1989, aged 83; Thomas J. Plunkett, 20 February 1941, aged 79
+2 NOTE https://josephites-media.nyc3.cdn.digitaloceanspaces.com/wp-content/uploads/2022/04/JOSEPHITE-NECROLOGY-As-of-April-11-2022.pdf
+1 SOUR
+2 TITL The Official Catholic Directory, yearly volumes read on the Internet Archive for 1901 to 1989, with gaps: where Fathers Michael and Patrick McCormack and Thomas and Luke Plunkett, all Josephites, were serving each year
+2 NOTE https://archive.org/details/officialcatholic1936unse
 1 FAMC @F765@
 0 @I1478@ INDI
 1 NAME James /McCormack/
@@ -20461,7 +20586,14 @@
 1 SEX F
 1 NOTE Living — details held by the family
 1 NOTE Mother of Sarah, Stephen and Fiona
+1 NOTE Daughter of George Wynar and Maria Gregus of Stoke-on-Trent, both from Ukrainian families. She has two younger brothers, John and Peter
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL FreeBMD, England and Wales index, Stoke-on-Trent: the marriage of Jurko Wimiarz and Marica Gregus, and the births of their three children with the mother's surname Gregus
+2 NOTE https://www.freebmd.org.uk/
 1 FAMS @F803@
+1 FAMC @F1566@
 0 @I1516@ INDI
 1 NAME Eleanor /Fassihi/
 1 SEX F
@@ -46094,6 +46226,230 @@
 2 TITL Clonfert graveyard, Newmarket, Co. Cork — Historic Graves CO-CLFT-1423: Maura Shine, Inchintotane, d. 28 Dec 1983 aged 19; her father William d. 23 Jan 1991 aged 72; her mother Hannah d. 13 Apr 2011 aged 92
 2 NOTE https://historicgraves.com/clonfert/co-clft-1423/grave
 1 FAMC @F1445@
+0 @I3147@ INDI
+1 NAME Michael Joe /McCormack/
+1 SEX M
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE Known from Brendan's account of 1 January 2027; no record has been found yet
+1 NOTE Brendan's first cousin. He has died
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1430@
+0 @I3148@ INDI
+1 NAME Christopher Fechin /McCormack/
+1 SEX M
+1 BIRT
+2 PLAC Kells, Co. Meath
+1 NOTE Living — details held by the family
+1 NOTE Lives in Kells, by Brendan's account
+1 NOTE Fechin is the saint of Fore, the parish the family comes from
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1430@
+0 @I3149@ INDI
+1 NAME Francie /McCormack/
+1 SEX M
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE Living — details held by the family
+1 NOTE Lives at Corbally, the family's home place, by Brendan's account
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1431@
+0 @I3150@ INDI
+1 NAME Marie /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath
+1 NOTE Living — details held by the family
+1 NOTE Lives at Corbally, the family's home place, by Brendan's account
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1431@
+0 @I3151@ INDI
+1 NAME Ena /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Near Navan, Co. Meath
+1 NOTE Living — details held by the family
+1 NOTE Lives near Navan, by Brendan's account
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1431@
+0 @I3152@ INDI
+1 NAME Patrick /McCormack/
+1 SEX M
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE No record has been found yet
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1440@
+0 @I3153@ INDI
+1 NAME Christopher /McCormack/
+1 SEX M
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Always known as Dano
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE No record has been found yet
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1440@
+0 @I3154@ INDI
+1 NAME Bridget /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her married name was Kearney
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1440@
+0 @I3155@ INDI
+1 NAME Kathy /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her married name was Deeth
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1440@
+0 @I3156@ INDI
+1 NAME Nancy /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her married name was Welsh
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1440@
+0 @I3157@ INDI
+1 NAME Rita /McCormack/
+1 SEX F
+1 BIRT
+2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her married name was Coyle
+1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
+1 NOTE A Rita McCormack married a Coyle in the Haslingden district of Lancashire in late 1959, near where Kit died, so this is very probably her. Seen in the index, not on a certificate
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL FreeBMD, England and Wales marriage index, late 1959: Rita McCormack and a Coyle, Haslingden district, Lancashire, volume 10c, page 576
+2 NOTE https://www.freebmd.org.uk/
+1 FAMC @F1440@
+0 @I3158@ INDI
+1 NAME Cornelius /Sweeney/
+1 SEX M
+1 BIRT
+2 DATE ABT 1901
+2 PLAC Co. Cork; then the Bronx, New York
+1 NOTE From Co. Cork. He married Betty Gilsenan of Coole in America and they had three children, John, Michael and Ann
+1 NOTE Very probably the Cornelius Sweeney, born in Ireland about 1901, who was living in the Bronx in 1940 and 1950 with his wife Elizabeth. In 1950 he was a stationary engineer with the city's Department of Correction, and their sons at home were John and Michael
+1 NOTE A possible earlier trace, not proved: a Con Sweeney, a trainman, single, of Villa Avenue in the Bronx, became an American citizen in 1931. He was born in Ireland on 4 August 1902 and had come by way of Canada in 1925
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL United States census, 7 April 1950, the Bronx, New York, district 3-1381: Cornelius Sweeney, 49, stationary engineer with the city's Department of Correction, his wife Elizabeth, 39, both born in Ireland, and sons John P. and Michael (image
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XY7-3N1W
+1 SOUR
+2 TITL United States census, 1940, the Bronx, New York, district 3-1492: Cornelius Sweeney, 39, and his wife Elizabeth, 29, both born in the Irish Free State, and a baby daughter, Mary (index read)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:KQBB-JH3
+1 FAMS @F1565@
+0 @I3159@ INDI
+1 NAME John /Sweeney/
+1 SEX M
+1 BIRT
+2 PLAC The Bronx, New York
+1 NOTE He has died, by Brendan's account
+1 NOTE Very probably the John P. Sweeney at home in the Bronx with Cornelius, Elizabeth and Michael in the 1950 census
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL United States census, 7 April 1950, the Bronx, New York, district 3-1381: Cornelius Sweeney, 49, stationary engineer with the city's Department of Correction, his wife Elizabeth, 39, both born in Ireland, and sons John P. and Michael (image
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6XY7-3N1W
+1 FAMC @F1565@
+0 @I3160@ INDI
+1 NAME Michael /Sweeney/
+1 SEX M
+1 BIRT
+2 PLAC United States
+1 NOTE Living — details held by the family
+1 NOTE Named by Brendan McCormack, his first cousin
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1565@
+0 @I3161@ INDI
+1 NAME Ann /Sweeney/
+1 SEX F
+1 BIRT
+2 PLAC United States
+1 NOTE Living — details held by the family
+1 NOTE Named by Brendan McCormack, her first cousin. Her married name is Pistorino
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 FAMC @F1565@
+0 @I3162@ INDI
+1 NAME George /Wynar/
+1 SEX M
+1 BIRT
+2 DATE 16 APR 1920
+2 PLAC Born in Poland, by the family's account; Stoke-on-Trent, Staffordshire
+1 DEAT
+2 DATE 30 SEP 1990
+1 NOTE Born Jurko Wimiarz on 16 April 1920. Brendan had remembered a birth in Poland about 1920, in a family of Ukrainians
+1 NOTE Brendan remembered the old surname as Winarski. The English records spell it Wimiarz, every time. It is probably a form of Winiarz, the Polish word for a winemaker, and Wynar is the same word in Ukrainian, so he seems to have gone back to his own language and not to an English name
+1 NOTE Married Marica (Maria) Gregus at Stoke-on-Trent, where they raised three children, Vera, John and Peter
+1 NOTE Became a British citizen on 13 July 1972, at Stoke-on-Trent, under the name Jurko Wynar. His papers call his nationality 'uncertain', which is what happened to many Ukrainians born in the part of Poland that later became Soviet
+1 NOTE Died on 30 September 1990 and is buried at Burslem, as George Wynar. The death index still has him as Jurko
+1 NOTE The best lead to his home, and only a lead: on 4 December 1907 a Walko Wimiarz, 24, a farm labourer, landed at New York from Mołodycz, where his father was Konstanty Wimiarz. It is a village near Jarosław in south-east Poland, with a Greek Catholic church and Ukrainian families, 41 of whom were sent to Soviet Ukraine between 1944 and 1946. In the 1840s the name, as Wimarz, was also at Surochów in the same county
+1 NOTE That would fit everything known of him: Ukrainian, and born in what was Poland in 1920. Against it, the name is not confined there. Other Wimiarz families lived farther west, around Tarnów, Mielec and Kolbuszowa, and no record yet ties him to any village
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL FreeBMD, England and Wales death index, 1990: Jurko Wynar, born 16 April 1920, Stoke-on-Trent, volume 30, page 1687; and the BillionGraves index: George Wynar, died 30 September 1990, Burslem Municipal Cemetery
+2 NOTE https://www.freebmd.org.uk/
+1 SOUR
+2 TITL The National Archives, Kew, HO 409/24/8754: naturalisation of Jurko Wynar, also known as Jurko Wimiarz, nationality uncertain, of Stoke-on-Trent, 13 July 1972; Home Office file W53323
+2 NOTE https://discovery.nationalarchives.gov.uk/details/r/C12155150
+1 SOUR
+2 TITL FreeBMD, England and Wales index, Stoke-on-Trent: the marriage of Jurko Wimiarz and Marica Gregus, and the births of their three children with the mother's surname Gregus
+2 NOTE https://www.freebmd.org.uk/
+1 SOUR
+2 TITL Passenger list of the Kronprinzessin Cecilie, Bremen to New York, arrived 4 December 1907, line 29: Walko Wimiarz, 24, farm labourer, of Mołodycz, Galicia; father Constantin Wimiarz of the same place; bound for Plymouth, Pennsylvania (image
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:JXLV-7M6
+1 SOUR
+2 TITL Ukrainian Wikipedia, 'Молодич' (Mołodycz): the village, its Greek Catholic church, and the removal of its Ukrainian families in 1944 to 1946
+2 NOTE https://uk.wikipedia.org/wiki/Молодич
+1 FAMS @F1566@
+0 @I3163@ INDI
+1 NAME Maria /Gregus/
+1 SEX F
+1 BIRT
+2 PLAC From Bosnia, by the family's account; Stoke-on-Trent, Staffordshire
+1 NOTE Living — details held by the family
+1 NOTE From a Ukrainian family in Bosnia, by Brendan's account. Her British papers agree as far as they go: they say she came from Yugoslavia
+1 NOTE She is Marica Gregus in the English marriage index, Marija Wimiarz in her papers, and Maria Wynar afterwards
+1 NOTE There were Ukrainian villages in northern Bosnia from the late nineteenth century, around Prnjavor, Kozarac and Banja Luka, settled by families from Galicia. Hers was probably one of them, though no record read yet names the place
+1 SOUR
+2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL The National Archives, Kew, HO 409/24/8746: naturalisation of Maria Wynar, also known as Marija Wimiarz, from Yugoslavia, of Stoke-on-Trent; same Home Office file, W53323
+2 NOTE https://discovery.nationalarchives.gov.uk/details/r/C12155142
+1 SOUR
+2 TITL FreeBMD, England and Wales index, Stoke-on-Trent: the marriage of Jurko Wimiarz and Marica Gregus, and the births of their three children with the mother's surname Gregus
+2 NOTE https://www.freebmd.org.uk/
+1 SOUR
+2 TITL Encyclopedia of Ukraine, 'Yugoslavia': Ukrainians from Galicia settled in northern Bosnia, around Prnjavor, Kozarac and Banja Luka, from about 1890
+2 NOTE https://www.encyclopediaofukraine.com/display.asp?linkpath=pages\Y\U\Yugoslavia.htm
+1 FAMS @F1566@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -51737,9 +52093,14 @@
 0 @F1430@ FAM
 1 HUSB @I1361@
 1 WIFE @I37@
+1 CHIL @I3147@
+1 CHIL @I3148@
 0 @F1431@ FAM
 1 HUSB @I1362@
 1 WIFE @I38@
+1 CHIL @I3149@
+1 CHIL @I3150@
+1 CHIL @I3151@
 0 @F1432@ FAM
 1 HUSB @I40@
 1 WIFE @I39@
@@ -51772,6 +52133,12 @@
 0 @F1440@ FAM
 1 HUSB @I1365@
 1 WIFE @I36@
+1 CHIL @I3152@
+1 CHIL @I3153@
+1 CHIL @I3154@
+1 CHIL @I3155@
+1 CHIL @I3156@
+1 CHIL @I3157@
 0 @F1441@ FAM
 1 HUSB @I1378@
 1 WIFE @I1379@
@@ -52486,4 +52853,14 @@
 1 CHIL @I3143@
 1 CHIL @I3144@
 1 CHIL @I3145@
+0 @F1565@ FAM
+1 HUSB @I3158@
+1 WIFE @I5@
+1 CHIL @I3159@
+1 CHIL @I3160@
+1 CHIL @I3161@
+0 @F1566@ FAM
+1 HUSB @I3162@
+1 WIFE @I3163@
+1 CHIL @I1515@
 0 TRLR
