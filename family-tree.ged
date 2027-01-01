@@ -20431,28 +20431,28 @@
 1 NAME Jessica /McCormack/
 1 SEX F
 1 NOTE Living — details held by the family
-1 NOTE Daughter of Stephen McCormack
+1 NOTE Daughter of Stephen McCormack and Fiona Edgar
 1 FAMC @F804@
 0 @I1521@ INDI
 1 NAME James /McCormack/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Son of Stephen McCormack
+1 NOTE Son of Stephen McCormack and Fiona Edgar
 1 FAMC @F804@
 0 @I1522@ INDI
 1 NAME Stephen /McCormack/
 1 SEX M
 1 NOTE Living — details held by the family
-1 NOTE Married to Fiona Edgar
+1 NOTE Married to Fiona Edgar; father of Jessica and James
 1 FAMC @F803@
 1 FAMS @F804@
-1 FAMS @F1554@
 0 @I3116@ INDI
 1 NAME Fiona /Edgar/
 1 SEX F
 1 NOTE Living — details held by the family
 1 NOTE Married to Stephen McCormack, from a note by his father Brendan
-1 FAMS @F1554@
+1 NOTE Mother of Jessica and James, from Shane
+1 FAMS @F804@
 0 @I1523@ INDI
 1 NAME Fiona /McCormack/
 1 SEX F
@@ -48716,6 +48716,7 @@
 1 CHIL @I1523@
 0 @F804@ FAM
 1 HUSB @I1522@
+1 WIFE @I3116@
 1 CHIL @I1520@
 1 CHIL @I1521@
 0 @F805@ FAM
@@ -51810,7 +51811,4 @@
 1 WIFE @I3100@
 1 CHIL @I3101@
 1 CHIL @I3106@
-0 @F1554@ FAM
-1 HUSB @I1522@
-1 WIFE @I3116@
 0 TRLR
