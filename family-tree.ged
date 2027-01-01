@@ -46649,6 +46649,7 @@
 1 NOTE These are very probably his people, since it was one small Greek Catholic parish, but no record yet joins him to them. On 4 December 1907 a Walko Wimiarz, 24, a farm labourer of Mołodycz, landed at New York, naming his father there as Konstanty. He could be an uncle or a cousin
 1 NOTE The n was still in use at Mołodycz in his own time. Angélique Winiarz, born there on 1 August 1919, died at Saint-Saulve in northern France in 1992. She was eight months older than him, so perhaps a cousin. At least 37 people born in the village are in the French death records, so many of his neighbours had gone to France
 1 NOTE Mołodycz had a Greek Catholic church and Ukrainian families, 41 of whom were sent to Soviet Ukraine between 1944 and 1946
+1 NOTE The later church books of Mołodycz, indexed from 1869 to 1903, show at least six Winiarz households there, in the older spelling of his name. One of them is very probably his (index read)
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
@@ -46687,6 +46688,9 @@
 1 SOUR
 2 TITL French national death file, people born at Molodycz, Poland: 38 entries, one person entered twice, among them Angelique Winiarz, born 1 August 1919, died at Saint-Saulve 21 December 1992
 2 NOTE https://deces.matchid.io/search?q=WINIARZ
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
 1 FAMS @F1566@
 0 @I3163@ INDI
 1 NAME Maria /Gregus/
@@ -46983,11 +46987,12 @@
 1 NAME Andrija /Gregus/
 1 SEX M
 1 BIRT
+2 DATE 1922
 2 PLAC Lišnja, near Prnjavor, Bosnia
 1 DEAT
-2 DATE 41 AND 1945
-1 NOTE His name is on the memorial at Lišnja, among the fighters who fell between 1941 and 1945
-1 NOTE Probable, not proved: Maria's family is from this same village, and the settlers' list has only one Gregus family in the district. How he was related to her is not known
+2 DATE 1944
+1 NOTE Born in 1922, son of Ivan. He was killed in 1944 fighting with the Partisans, on the Drina (national list of war victims read). His name is on the memorial at Lišnja
+1 NOTE How he was related to Maria is probable, not proved: her family is from this same village, and the settlers' list has only one Gregus family in the district
 1 SOUR
 2 TITL Lišnja community page, Prnjavor: names on the village memorial, including Andrija Gregus (fighters who fell, 1941-1945) and Pavle Gregus (victims of fascist terror). Names only, no ages or parents
 2 NOTE https://lpbr-prnjavor.info/naseobina-lisnja/
@@ -46996,15 +47001,20 @@
 2 NOTE https://reemigrancizbosni.pl/wp-content/uploads/2013/02/lista.pdf
 1 SOUR
 2 TITL Brendan McCormack, third message passed on by Shane, 1 January 2027 (family knowledge, from his wife Vera): her uncle Pierre, her uncle Ivan in France and her aunt Katarina, and that she has heard of the village
+1 SOUR
+2 TITL Museum of Genocide Victims, Belgrade: victims of the war of 1941-1945, Bosnia and Herzegovina, Prnjavor municipality, pages 2112-2114. Gives each person's father, year of birth and how they died. Pavle appears twice, as born in 1923 and in 
+2 NOTE https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf
+1 FAMC @F1576@
 0 @I3183@ INDI
 1 NAME Pavle /Gregus/
 1 SEX M
 1 BIRT
+2 DATE ABT 1923
 2 PLAC Lišnja, near Prnjavor, Bosnia
 1 DEAT
-2 DATE 41 AND 1945
-1 NOTE His name is on the memorial at Lišnja, among the civilians killed in the Second World War, listed there as victims of fascist terror
-1 NOTE Probable, not proved: Maria's family is from this same village, and the settlers' list has only one Gregus family in the district. How he was related to her is not known
+2 DATE 1943
+1 NOTE Born in 1923 or 1924, son of Ivan. He was a civilian, killed by Chetniks at Lišnja in 1943 (national list of war victims read). His name is on the village memorial
+1 NOTE How he was related to Maria is probable, not proved: her family is from this same village, and the settlers' list has only one Gregus family in the district
 1 SOUR
 2 TITL Lišnja community page, Prnjavor: names on the village memorial, including Andrija Gregus (fighters who fell, 1941-1945) and Pavle Gregus (victims of fascist terror). Names only, no ages or parents
 2 NOTE https://lpbr-prnjavor.info/naseobina-lisnja/
@@ -47013,6 +47023,10 @@
 2 NOTE https://reemigrancizbosni.pl/wp-content/uploads/2013/02/lista.pdf
 1 SOUR
 2 TITL Brendan McCormack, third message passed on by Shane, 1 January 2027 (family knowledge, from his wife Vera): her uncle Pierre, her uncle Ivan in France and her aunt Katarina, and that she has heard of the village
+1 SOUR
+2 TITL Museum of Genocide Victims, Belgrade: victims of the war of 1941-1945, Bosnia and Herzegovina, Prnjavor municipality, pages 2112-2114. Gives each person's father, year of birth and how they died. Pavle appears twice, as born in 1923 and in 
+2 NOTE https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf
+1 FAMC @F1576@
 0 @I3184@ INDI
 1 NAME Pierre /Gregus/
 1 SEX M
@@ -47083,10 +47097,14 @@
 2 PLAC Mołodycz, near Jarosław, Poland
 1 NOTE Witness at the wedding of Petrus Winiarz in November 1827, and a godfather in the village between 1826 and 1843 (register pages read)
 1 NOTE How he was related to Petrus and Theodor is not stated. Brother or uncle of Petrus would fit
+1 NOTE A Walenty Winiarz was the father of Piotr, who married at Mołodycz in 1873. Walenty is the same name in Polish, so he may be this man or a son (index read)
 1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname, and it was one small Greek Catholic parish. No record joins them to him yet
 1 SOUR
 2 TITL State Archive in Przemyśl, fonds 56/142, file 7777: the bishop's copies of the registers of the Greek Catholic parish of Mołodycz, 1784-1846. Read for this: baptisms, marriages and deaths of the village 1826-1830, and parts of 1834 and 1843
 2 NOTE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/18066095
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
 0 @I3190@ INDI
 1 NAME Konstanty /Wimiarz/
 1 SEX M
@@ -47139,11 +47157,15 @@
 2 PLAC Lišnja, near Prnjavor, Bosnia
 1 NOTE Father of Maria, Pierre, Katarina and Ivan Gregus. His first name has not been found yet, and he is here to hold the family together
 1 NOTE His son Pierre was born at Lišnja
+1 NOTE He may be the Ivan Gregus of Lišnja whose sons Andrija and Pavle died in the war, but no record says so yet
 1 SOUR
 2 TITL Brendan McCormack, third message passed on by Shane, 1 January 2027 (family knowledge, from his wife Vera): her uncle Pierre, her uncle Ivan in France and her aunt Katarina, and that she has heard of the village
 1 SOUR
 2 TITL French national death file: Pierre Gregus, born at Lisnja, Yugoslavia, 12 April 1936, died at Joué-lès-Tours 11 June 2020
 2 NOTE https://deces.matchid.io/search?q=GREGUS
+1 SOUR
+2 TITL Museum of Genocide Victims, Belgrade: victims of the war of 1941-1945, Bosnia and Herzegovina, Prnjavor municipality, pages 2112-2114. Gives each person's father, year of birth and how they died. Pavle appears twice, as born in 1923 and in 
+2 NOTE https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf
 1 FAMS @F1575@
 0 @I3195@ INDI
 1 NAME Mrs /Gregus/
@@ -47178,6 +47200,300 @@
 1 SOUR
 2 TITL Brendan McCormack, third message passed on by Shane, 1 January 2027 (family knowledge, from his wife Vera): her uncle Pierre, her uncle Ivan in France and her aunt Katarina, and that she has heard of the village
 1 FAMC @F1575@
+0 @I3198@ INDI
+1 NAME Jan /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Husband of Katarzyna Piątkowska. Their sons Jan, Szymon and Andrzej married at Mołodycz in 1870, 1873 and 1878 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1577@
+0 @I3199@ INDI
+1 NAME Katarzyna /Piątkowska/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Named as the mother of Jan, Szymon and Andrzej Winiarz when they married at Mołodycz (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1577@
+0 @I3200@ INDI
+1 NAME Jan /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Maria Adamiec at Mołodycz in 1870 (index read)
+1 NOTE Their daughter Anna married there in 1903
+1 NOTE By age, a son of his could be George's father or grandfather, but none is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1578@
+1 FAMC @F1577@
+0 @I3201@ INDI
+1 NAME Maria /Adamiec/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Jan Winiarz at Mołodycz in 1870 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1578@
+0 @I3202@ INDI
+1 NAME Anna /Winiarz/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Stefan Bała at Mołodycz in 1903, with the surname spelt Winierz (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMC @F1578@
+0 @I3203@ INDI
+1 NAME Szymon /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Ewa Chodoń at Mołodycz in 1873 (index read)
+1 NOTE By age, a son of his could be George's father or grandfather, but none is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1579@
+1 FAMC @F1577@
+0 @I3204@ INDI
+1 NAME Ewa /Chodoń/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Szymon Winiarz at Mołodycz in 1873 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1579@
+0 @I3205@ INDI
+1 NAME Andrzej /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Anastazja Wujcik at Mołodycz in 1878 (index read)
+1 NOTE By age, a son of his could be George's father or grandfather, but none is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1580@
+1 FAMC @F1577@
+0 @I3206@ INDI
+1 NAME Anastazja /Wujcik/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Andrzej Winiarz at Mołodycz in 1878 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1580@
+0 @I3207@ INDI
+1 NAME Walenty /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Husband of Agnieszka Swatko. Their son Piotr married at Mołodycz in 1873 (index read)
+1 NOTE Walenty is the Polish form of Valentinus, so he may be the Valentinus Winiarz who was a godfather in the village between 1826 and 1843, or a son named after him
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1581@
+0 @I3208@ INDI
+1 NAME Agnieszka /Swatko/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Named as the mother of Piotr Winiarz when he married at Mołodycz in 1873 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1581@
+0 @I3209@ INDI
+1 NAME Piotr /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Anna Bała at Mołodycz in 1873 (index read)
+1 NOTE By age, a son of his could be George's father or grandfather, but none is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1582@
+1 FAMC @F1581@
+0 @I3210@ INDI
+1 NAME Anna /Bała/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Piotr Winiarz at Mołodycz in 1873 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1582@
+0 @I3211@ INDI
+1 NAME Maciej /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Husband of Pelagia Kopańska. Their daughter Ewa married at Mołodycz in 1881 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1583@
+0 @I3212@ INDI
+1 NAME Pelagia /Kopańska/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Named as the mother of Ewa Winiarz when she married at Mołodycz in 1881 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1583@
+0 @I3213@ INDI
+1 NAME Ewa /Winiarz/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Piotr Bognicki at Mołodycz in 1881 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMC @F1583@
+0 @I3214@ INDI
+1 NAME Hubert /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Husband of Pelagia Bigus. Their daughter Parascewa married at Mołodycz in 1901 (index read)
+1 NOTE By age, a son of his could be George's father or grandfather, but none is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1584@
+0 @I3215@ INDI
+1 NAME Pelagia /Bigus/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Named as the mother of Parascewa Winiarz when she married at Mołodycz in 1901 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1584@
+0 @I3216@ INDI
+1 NAME Parascewa /Winiarz/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Married Jerzy Piskir at Mołodycz in 1901 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMC @F1584@
+0 @I3217@ INDI
+1 NAME Jan /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE He and Ewa Cymbalista had two daughters called Katarzyna at Mołodycz, in 1873 and 1877. The first had probably died before the second was born (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1585@
+0 @I3218@ INDI
+1 NAME Ewa /Cymbalista/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Mother of two daughters called Katarzyna, born at Mołodycz in 1873 and 1877 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1585@
+0 @I3219@ INDI
+1 NAME Błażej /Winiarz/
+1 SEX M
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE He and Katarzyna Wujcik had a daughter Maria at Mołodycz in 1894 (index read)
+1 NOTE He was having children at the right time to be George's grandfather, but no son of his is on record yet
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1586@
+0 @I3220@ INDI
+1 NAME Katarzyna /Wujcik/
+1 SEX F
+1 BIRT
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Mother of Maria Winiarz, born at Mołodycz in 1894 (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMS @F1586@
+0 @I3221@ INDI
+1 NAME Maria /Winiarz/
+1 SEX F
+1 BIRT
+2 DATE 1894
+2 PLAC Mołodycz, near Jarosław, Poland
+1 NOTE Born at Mołodycz in 1894, daughter of Błażej Winiarz and Katarzyna Wujcik (index read)
+1 NOTE Probable, not proved: this family lived in the village George Wynar came from, under the older spelling of his surname. No record joins them to him yet
+1 SOUR
+2 TITL Geneteka, the Polish Genealogical Society's free index: Greek Catholic parish of Mołodycz, births 1871-1894 and marriages 1869-1903. Index entries only, each marriage naming both sets of parents
+2 NOTE https://geneteka.genealodzy.pl/
+1 FAMC @F1586@
+0 @I3222@ INDI
+1 NAME Ivan /Gregus/
+1 SEX M
+1 BIRT
+2 PLAC Lišnja, near Prnjavor, Bosnia
+1 NOTE Named as the father of Andrija Gregus, born in 1922, and Pavle Gregus, born in 1923 or 1924, who both died in the Second World War (national list of war victims read)
+1 NOTE Possibly Maria's father too, but not proved. She was from the same village, which seems to have had one Gregus family, and she has a brother called Ivan. He could also be her uncle
+1 NOTE He is not the Iwan Gregus who was still at Czystopady in 1908, as far as is known
+1 SOUR
+2 TITL Museum of Genocide Victims, Belgrade: victims of the war of 1941-1945, Bosnia and Herzegovina, Prnjavor municipality, pages 2112-2114. Gives each person's father, year of birth and how they died. Pavle appears twice, as born in 1923 and in 
+2 NOTE https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf
+1 SOUR
+2 TITL Families who settled in Bosnia, with their places of origin, entry 305: Gregus, from Czystopady near Brody in the Lwów region, settled at Mujlovac and Prnjavor. Compiled by descendants of settlers who later moved to Poland; it gives no firs
+2 NOTE https://reemigrancizbosni.pl/wp-content/uploads/2013/02/lista.pdf
+1 SOUR
+2 TITL Brendan McCormack, third message passed on by Shane, 1 January 2027 (family knowledge, from his wife Vera): her uncle Pierre, her uncle Ivan in France and her aunt Katarina, and that she has heard of the village
+1 FAMS @F1576@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -53633,4 +53949,46 @@
 1 CHIL @I3184@
 1 CHIL @I3196@
 1 CHIL @I3197@
+0 @F1576@ FAM
+1 HUSB @I3222@
+1 CHIL @I3182@
+1 CHIL @I3183@
+0 @F1577@ FAM
+1 HUSB @I3198@
+1 WIFE @I3199@
+1 CHIL @I3200@
+1 CHIL @I3203@
+1 CHIL @I3205@
+0 @F1578@ FAM
+1 HUSB @I3200@
+1 WIFE @I3201@
+1 CHIL @I3202@
+0 @F1579@ FAM
+1 HUSB @I3203@
+1 WIFE @I3204@
+0 @F1580@ FAM
+1 HUSB @I3205@
+1 WIFE @I3206@
+0 @F1581@ FAM
+1 HUSB @I3207@
+1 WIFE @I3208@
+1 CHIL @I3209@
+0 @F1582@ FAM
+1 HUSB @I3209@
+1 WIFE @I3210@
+0 @F1583@ FAM
+1 HUSB @I3211@
+1 WIFE @I3212@
+1 CHIL @I3213@
+0 @F1584@ FAM
+1 HUSB @I3214@
+1 WIFE @I3215@
+1 CHIL @I3216@
+0 @F1585@ FAM
+1 HUSB @I3217@
+1 WIFE @I3218@
+0 @F1586@ FAM
+1 HUSB @I3219@
+1 WIFE @I3220@
+1 CHIL @I3221@
 0 TRLR
