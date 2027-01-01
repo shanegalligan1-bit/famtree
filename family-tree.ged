@@ -16540,6 +16540,7 @@
 1 NOTE The register writes no townlands at all in these years, so the page cannot be used to place the family at the 'Tonagh?' of the family chart
 1 NOTE Her father's house cannot be picked out of the 1821 census, which was looked at on 1 January 2027. Gaffneys were scattered through fourteen townlands of Kilbride parish that year, and three grown men of the name James were heads of houses: one of 30 at Roseroven, one of 45 at Conlan and one of 40 at Aughatina, with two little boys of the name besides. Any of the three could be her father and nothing in the returns chooses between them
 1 NOTE The 'Tonagh?' of the 2002 family chart is not a townland of the parish at all. The only place of that name in the surviving 1821 census is Artonagh in Drung and Larah, at the other end of Co. Cavan, and no Gaffney is living there
+1 NOTE What remains is a page-by-page read of the Mount Nugent baptisms for Rose and Ellen Gaffney, who stood sponsor to Mary's first two children in 1852 and 1853. That has not been done. The register opens on 1 January 1832, so if either sister was older than Mary there is nothing to find; if either was younger, the entry lies somewhere in about thirty page images between 1833 and 1838
 1 SOUR
 2 TITL Civil birth: Catherine Plunket, 11 Feb 1865, Castletown; father Thomas Plunket, farmer; mother Mary formerly Gaffney (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-8374152
@@ -17021,6 +17022,8 @@
 1 NOTE Parents of the Mary Gafney baptised at Mount Nugent on 15 July 1832, the exact date the 2002 family chart gives for Mary Gaffney's birth. The sponsors were Bryan Gilligan and Mary McCabe
 1 NOTE Mary named her second daughter Ellen, and an Ellen Gaffney stood sponsor to that child in 1853. Mary McCabe, the godmother in 1832, was probably Ellen's sister or mother
 1 NOTE Read on the page itself: she is named as Ellen McCabe, wife of James Gafney, at the baptism of 15 July 1832, and the godmother is Mary McCabe, very probably her own sister
+1 NOTE There is one candidate for her father, no better than a lead. Of the eighteen McCabe houses in Kilbride parish in the 1821 census, exactly one holds a girl of an age to be her: Elenor McCabe, 16, daughter of Owen McCabe, 46, a widowed farmer at Tully, with her sister Bridget, 14, and brothers Hugh, 12, and Pat, 4. An Eleanor born about 1805 would be twenty-seven when Mary was baptised in 1832
+1 NOTE What argues against it is the godmother. Mary McCabe, who stood for Mary Gafney in 1832 and was very probably a sister, is not in Owen's house, and as a widower he had no children after 1821. A Mary McCabe of the right age is in another Tully house, John McCabe's, aged 7 in 1821. McCabe is far too common a name in this parish for the census to settle anything on its own
 1 SOUR
 2 TITL RootsIreland (Dún na Sí Heritage Centre) transcript: baptism of Mary Gafney, Mount Nugent RC parish, 15 Jul 1832; parents James Gafney and Ellen McCabe; sponsors Bryan Gilligan and Mary McCabe. Read by Shane, 27 Dec 2026
 1 SOUR
@@ -17028,6 +17031,9 @@
 1 SOUR
 2 TITL National Library of Ireland, Catholic parish registers of Kilbride and Mountnugent, microfilm 04172 / 08, baptisms of July 1832, read as an image
 2 NOTE https://registers.nli.ie/pages/vtls000635219_007
+1 SOUR
+2 TITL The 1821 census of Ireland, every McCabe in the parish of Kilbride (Mount Nugent), Co. Cavan, National Archives of Ireland
+2 NOTE https://www.nationalarchives.ie/collections/search-the-census/search-results/#census_year=1821&surname__icontains=McCabe&parish__icontains=Kilbride&limit=200
 1 FAMS @F764@
 0 @I1377@ INDI
 1 NAME Bernard /McCormick/
@@ -45520,9 +45526,13 @@
 1 NOTE Mary carried his names into the next family: she called one son Patrick and another Phillip, his own name and his elder son's
 1 NOTE The next house at Crossafehin was Edward Glannon's, 50, with his wife Jane, 55, and seven children. Edward is too young to be Mary's father and is more likely her brother or cousin
 1 NOTE His own baptism and marriage are out of reach. The register of Castlerahan and Munterconnaught has nothing between 1776 and 1814, and he was born a generation before that
+1 NOTE By Griffith's Valuation, a generation later, no Glannon was left holding land in Co. Cavan at all. The only Glannons of the district then are Patrick and Richard Glannon at Kilmainham in Teltown, Co. Meath, a dozen miles east, and Richard is the name of the Glannon who farmed at Knockatemple in 1821. So the family seems to have moved out of Munterconnaught between the two records, which is why nothing of them survives there
 1 SOUR
 2 TITL The 1821 census of Ireland, every person of the surname Glannon in the surviving returns, National Archives of Ireland
 2 NOTE https://www.nationalarchives.ie/collections/search-the-census/search-results/#census_year=1821&surname__icontains=Glannon&limit=200
+1 SOUR
+2 TITL Griffith's Valuation, every holding in Ireland under the surname Glannon
+2 NOTE https://griffiths.librariesireland.ie/search/name/results?surname=Glannon&county=&parish=
 1 FAMS @F1554@
 0 @I3118@ INDI
 1 NAME Judith /Glannon/
