@@ -44436,9 +44436,12 @@
 1 NOTE His own death record has now been found: Edward McEnrue, farmer, a widower of 72, died at Tonyin on 7 October 1874 of natural causes with no medical attendant. James McEnrue of Tonyin was present at the death and made his mark as the informant, and it was registered on 22 October 1874 (image read). That is the James who married Anne Maguire fifteen months later as the son of a dead Edward McEnroe, so the two records hold together
 1 NOTE An age of 72 in October 1874 puts his birth about 1802, five years before Mary Brady's father James, who farmed in the same townland and died there in 1887 aged 80. The two men were close in age and were neighbours for at least thirty years
 1 NOTE Griffith's Valuation, printed in 1857, has both of them at Tonyin holding from the one landlord, Robert Burrowes: James on plots 4, 5 and 6 and Edward on plots 6 and 7. They shared plot 6, which is the shape a family farm takes when it is divided between two men, though a valuation never says how people are related
-1 NOTE Two other ways of joining the houses have been tried and closed. The 1821 census does not survive for Kildrumsherdan, only for parishes in the south of the county, and the index of Kilsherdany baptisms holds only eighteen McEnroe entries, none of them an Edward or a James born between 1802 and 1810
+1 NOTE One other way of joining the houses has been tried and closed: the 1821 census does not survive for Kildrumsherdan, only for parishes in the south of the county
 1 NOTE He was born about 1802, a year before the Kilsherdany register begins, so his own baptism could never have been in it. The sweep of 1803 to 1810 now shows more: no McEnroe child was baptised in the parish in those seven years at all, and the surname only starts appearing in the register about 1810. That points to the family coming into Tonyin around then rather than being there all along, and it means the place Edward and James were born has still to be found in a neighbouring parish
 1 NOTE Every other route into those years is shut. Of the parishes that march with Kilsherdany, not one Catholic register begins early enough: Drumgoon (Cootehill) starts in 1829, Knockbride 1835, Killanne 1835, Annagh 1845, Urney at Cavan town 1812, Kildallen 1867, Drumlane 1868, Lavey 1867, and on the Monaghan side Aughnamullen, Tullycorbet, Clontibret, Ematris, Magheracloone and Muckno all begin in 1835 or later. The only Kilmore registers with baptisms before 1810 are in the south of the county, twenty miles off. So there is no register left to search for these men's baptisms within reach of Tonyin, and the family's arrival in the townland about 1810 is now the likeliest reading
+1 NOTE His wife's name is found at last, and with it the first record that puts him in Tonyin by name. On 27 September 1832 the priest at Kilsherdany christened Brigid, daughter of Edward McEnroe and Rose Clark, and wrote Tonyin in the margin beside the entry. The sponsors were Thomas Reilly and Anne Clark. The page was read as an image, and the facing leaf is headed 1832 and Novembris, which dates it beyond doubt
+1 NOTE So Edward was a married man farming at Tonyin forty-two years before he died there, and Rose Clark is the wife he outlived, since he is called a widower on his death entry of 1874. Their daughter Brigid has not been traced any further yet
+1 NOTE The index that seemed to hold only eighteen McEnroe entries for this register turns out to be very incomplete. The register's own pages carry McEnroe baptisms the index never recorded, at Rahans and elsewhere in the parish, so a name missing from the index proves nothing here and the pages themselves have to be read
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
@@ -44457,8 +44460,15 @@
 1 SOUR
 2 TITL Catholic parish registers of Kilsherdany (Kildrumsherdan), National Library of Ireland microfilm 05342/03: marriages 10 July 1803 to 18 January 1814
 2 NOTE https://registers.nli.ie/parishes/0833
+1 SOUR
+2 TITL National Library of Ireland, Kilsherdany Catholic parish register, film 05342/03, image 87, baptisms of September to November 1832, read as an image
+2 NOTE https://registers.nli.ie/pages/vtls000634857_087
+1 SOUR
+2 TITL FamilySearch index of the Irish Catholic parish registers: Brig McEnroe, baptised 27 September 1832 at Kilsherdany, father Edvardi McEnroe, mother Rosae Clark
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6FD3-MN7Z
 1 FAMC @F777@
 1 FAMS @F1548@
+1 FAMS @F1551@
 0 @I3090@ INDI
 1 NAME James /McEnroe/
 1 SEX M
@@ -44567,6 +44577,32 @@
 2 TITL United States census, 1930, Manhattan, New York (household 466, lines 84-85, page read): Charles Downing, 65, head; Annie Downing, 70, wife; Elizabeth Gilsenan, 19, servant, single, born Ireland, immigrated 1928; Anna Donnelly, 34, servant,
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X422-95Y
 1 FAMC @F24@
+0 @I3095@ INDI
+1 NAME Rose /Clark/
+1 SEX F
+1 DEAT
+2 DATE BEF 7 OCT 1874
+1 NOTE Named as the mother when her daughter Brigid was christened at Kilsherdany on 27 September 1832, the family written down as of Tonyin (register page read as an image)
+1 NOTE Anne Clark, very likely one of her own people, stood as the child's godmother
+1 NOTE She died before her husband, who is called a widower of 72 on his death entry of 7 October 1874. Her own death has not been found
+1 SOUR
+2 TITL National Library of Ireland, Kilsherdany Catholic parish register, film 05342/03, image 87, baptisms of September to November 1832, read as an image
+2 NOTE https://registers.nli.ie/pages/vtls000634857_087
+1 FAMS @F1551@
+0 @I3096@ INDI
+1 NAME Brigid /McEnroe/
+1 SEX F
+1 BIRT
+2 DATE 27 SEP 1832
+1 NOTE Christened at Kilsherdany on 27 September 1832, the daughter of Edward McEnroe and Rose Clark of Tonyin, with Thomas Reilly and Anne Clark standing as her sponsors (register page read as an image)
+1 NOTE She is the earliest McEnroe of Tonyin named in any record, and the one who gives her mother's name
+1 SOUR
+2 TITL National Library of Ireland, Kilsherdany Catholic parish register, film 05342/03, image 87, baptisms of September to November 1832, read as an image
+2 NOTE https://registers.nli.ie/pages/vtls000634857_087
+1 SOUR
+2 TITL FamilySearch index of the Irish Catholic parish registers: Brig McEnroe, baptised 27 September 1832 at Kilsherdany, father Edvardi McEnroe, mother Rosae Clark
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:6FD3-MN7Z
+1 FAMC @F1551@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -50866,4 +50902,8 @@
 1 MARR
 2 DATE 15 JUN 1920
 1 CHIL @I2938@
+0 @F1551@ FAM
+1 HUSB @I3089@
+1 WIFE @I3095@
+1 CHIL @I3096@
 0 TRLR
