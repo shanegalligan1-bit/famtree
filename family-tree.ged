@@ -42271,15 +42271,19 @@
 1 NAME Charles /McEnroe/
 1 SEX M
 1 BIRT
-2 DATE ABT 1910
+2 DATE 1 OCT 1909
 2 PLAC Tonyin, Kildrumsherdan, Co. Cavan
 1 NOTE Aged 1 at Tonyin in 1911 and 16 there in 1926
+1 NOTE His birth record has been found and read. He was born on 1 October 1909, and the entry names his father Bernard McEnroe, farmer, and his mother Mary Ann McEnroe formerly Maguire. Bernard himself was the informant. It was registered in the district of Tullyvin, union of Cootehill, entry 389
 1 SOUR
 2 TITL Census of Ireland 1911, Tonyin, Co. Cavan, house 12 (index): Bernard McEnroe, 56, farmer; Mary Anne, 38, wife; Charles, 67, brother, farmer; Mary Anne 4, James 3, Charles 1
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
 1 SOUR
 2 TITL Census of Ireland 1926, Tonyin, Co. Cavan (index): Bernard McEnroe, 68, farm labourer; Mary Ann, 51, wife, married 20 years, five children born; Mary Ann 19, James 17, Charles 16, Kathleen 14, Briget 12
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McEnroe&county=Cavan&townland=Tonyin
+1 SOUR
+2 TITL General Register Office, births registered in the district of Tullyvin, union of Cootehill, 1909, entry 389, read as an image
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cibi-860826
 1 FAMC @F1438@
 0 @I2936@ INDI
 1 NAME Kathleen /McEnroe/
@@ -42288,20 +42292,28 @@
 2 DATE ABT 1912
 2 PLAC Tonyin, Kildrumsherdan, Co. Cavan
 1 NOTE Aged 14 at Tonyin in the 1926 census. She was born after the 1911 census was taken
+1 NOTE Her birth is not in the civil register, or not under a name that can be recognised. Every McEnroe birth registered in the Cootehill union between 1905 and 1920 has been listed, fifteen in all, and none of them is a Kathleen or Kate at Tonyin. Her brother Charles and her sister Bridget are both there, so the house was registering its children; hers was either missed or entered under another first name
 1 SOUR
 2 TITL Census of Ireland 1926, Tonyin, Co. Cavan (index): Bernard McEnroe, 68, farm labourer; Mary Ann, 51, wife, married 20 years, five children born; Mary Ann 19, James 17, Charles 16, Kathleen 14, Briget 12
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McEnroe&county=Cavan&townland=Tonyin
+1 SOUR
+2 TITL General Register Office, civil birth index for the Cootehill union, 1905 to 1920, searched under the spelling Mc Enroe, all fifteen entries listed
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Enroe&location=cootehill&yearStart=1905&yearEnd=1920&event-birth=1
 1 FAMC @F1438@
 0 @I2937@ INDI
 1 NAME Bridget /McEnroe/
 1 SEX F
 1 BIRT
-2 DATE ABT 1914
+2 DATE 8 APR 1914
 2 PLAC Tonyin, Kildrumsherdan, Co. Cavan
 1 NOTE Aged 12 at Tonyin in the 1926 census
+1 NOTE Her birth record has been found and read: born at Tonyin on 8 April 1914, daughter of Bernard McEnroe, farmer, and Mary Ann McEnroe formerly Maguire, with her father as informant, registered in June 1914 in the district of Tullyvin, entry 57. She is the youngest of the house that the 1926 census found at Tonyin
 1 SOUR
 2 TITL Census of Ireland 1926, Tonyin, Co. Cavan (index): Bernard McEnroe, 68, farm labourer; Mary Ann, 51, wife, married 20 years, five children born; Mary Ann 19, James 17, Charles 16, Kathleen 14, Briget 12
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname=McEnroe&county=Cavan&townland=Tonyin
+1 SOUR
+2 TITL General Register Office, births registered in the district of Tullyvin, union of Cootehill, 1914, entry 57, read as an image
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cibi-1197796
 1 FAMC @F1438@
 0 @I2938@ INDI
 1 NAME James /McEnroe/
