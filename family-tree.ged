@@ -41329,7 +41329,7 @@
 1 NOTE At home with his mother and stepfather at Lakeview in 1940, aged 22
 1 NOTE Living in San Francisco in 1955, by his uncle Jackie’s obituary
 1 NOTE His own record is found at last. He was born in San Francisco on 2 February 1917 and died on 5 April 2004, and the entry names his parents as Francis Verling and Mary J O'Keeffe
-1 NOTE He did marry. His wife was Lila M Campbell, and two children were born to them in Santa Clara County, California: James Walter in 1954 and a second child in 1958
+1 NOTE He did marry. His wife was Lila M Campbell, and two children were born to them in Santa Clara County, California: James Walter and Leslie K
 1 SOUR
 2 TITL 1940 census, Election Precinct 8 South Lakeview, Lake County, Oregon: Patric Fitzgerald 37, born Irish Free State, his wife Mary 42, born Irish Free State, and his stepchildren George 20 (born California), Frances 19, Morgan 16, Julia 13, L
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:VRRB-HBT
@@ -45068,6 +45068,12 @@
 2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
 1 FAMC @F1450@
+0 @I3106@ INDI
+1 NAME Leslie K /Verling/
+1 BIRT
+2 PLAC Santa Clara County, California
+1 NOTE Living — details held by the family
+1 FAMC @F1553@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -51386,4 +51392,5 @@
 1 HUSB @I2859@
 1 WIFE @I3100@
 1 CHIL @I3101@
+1 CHIL @I3106@
 0 TRLR
