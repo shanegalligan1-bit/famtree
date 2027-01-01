@@ -20819,7 +20819,12 @@
 1 NAME James /Fitzgerald/
 1 SEX M
 1 NOTE Living — details held by the family
+1 NOTE Married to Niamh Galligan; their children are Liam and Sean
+1 NOTE Son of Michael and Noelle Fitzgerald
+1 SOUR
+2 TITL Family information from Niamh Galligan
 1 FAMS @F810@
+1 FAMC @F1572@
 0 @I1540@ INDI
 1 NAME Liam /Fitzgerald/
 1 SEX M
@@ -46811,6 +46816,22 @@
 2 TITL Civil marriage register, Castlepollard, entry 28: 30 July 1888, Michael Hughes, farmer, of Ballymanus, son of Simon Hughes, farmer, and Margret Rooney of Raheen, daughter of James Rooney, farmer (register image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1888/10777/5930334.pdf
 1 FAMS @F1571@
+0 @I3176@ INDI
+1 NAME Michael /Fitzgerald/
+1 SEX M
+1 NOTE Living — details held by the family
+1 NOTE James's father, as named by Niamh
+1 SOUR
+2 TITL Family information from Niamh Galligan
+1 FAMS @F1572@
+0 @I3177@ INDI
+1 NAME Noelle /Fitzgerald/
+1 SEX F
+1 NOTE Living — details held by the family
+1 NOTE James's mother, as named by Niamh
+1 SOUR
+2 TITL Family information from Niamh Galligan
+1 FAMS @F1572@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -53246,4 +53267,8 @@
 0 @F1571@ FAM
 1 HUSB @I3175@
 1 CHIL @I3173@
+0 @F1572@ FAM
+1 HUSB @I3176@
+1 WIFE @I3177@
+1 CHIL @I1539@
 0 TRLR
