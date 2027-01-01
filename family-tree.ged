@@ -42362,14 +42362,22 @@
 1 NOTE A Rodney Thomas Donnelly, born 4 June 1926, a corporal in Korea, died at La Mesa, California, on 29 September 2007 and is buried at Fort Rosecrans, San Diego. The middle name is his father’s and the age is right
 1 NOTE That is very probably him. His mother Martha died at San Diego in 1990, in the same county where this Rodney was living and where he died, and a widow of ninety-four is in San Diego because one of her children is. No other Rodney Donnelly of that age anywhere in the country fits the family at all. It is not yet proof, because no record has been found that names his parents
 1 NOTE His wife was Myra Jean Donnelly, born 8 June 1937, who died on 14 January 2010 and is buried in the same grave at Fort Rosecrans. Her headstone calls her M. Jeanne, and that initial is why she was hard to find: the records have her as Myra, and a search under Jeanne turns up nothing at all
-1 NOTE They were at the same address in La Mesa from 1970 until his death, nearly forty years, with a spell at Anchorage in Alaska in 1996. No child of theirs has been found. Nobody else of the name shared the house, neither left an obituary that names anyone, and no California marriage is recorded for them, so they married before 1960, when that index begins. Whether they had children is still open
+1 NOTE They were at the same address in La Mesa from 1970 until his death, nearly forty years, with a spell at Anchorage in Alaska in 1996, and no California marriage is recorded for them, so they married before 1960, when that index begins
+1 NOTE They had two daughters, Debra and Patricia, found through Myra’s maiden name. Both are living, and they are the nearest living relatives this branch of the family has
 1 SOUR
 2 TITL 1930 census, Milwaukee, Wisconsin: Arthur T. Donnely, his wife Martha and their children Patricia (b. 1925), Rodney (b. 1927) and Lois (b. 1930)
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.motherGivenName=Martha&q.fatherGivenName=Arthur
 1 SOUR
 2 TITL 1940 census, Milwaukee, Wisconsin: the three children again, with their widowed mother Martha
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Donnelly&q.givenName=Rodney&q.anyPlace=Wisconsin
+1 SOUR
+2 TITL Find a Grave, Fort Rosecrans National Cemetery, San Diego
+1 SOUR
+2 TITL United States public records, 1970-2009
+1 SOUR
+2 TITL California death index, 1940-1997
 1 FAMC @F1443@
+1 FAMS @F1598@
 0 @I2889@ INDI
 1 NAME Lois /Donnelly/
 1 SEX F
@@ -48208,6 +48216,52 @@
 2 TITL Families who settled in Bosnia, with their places of origin, entry 305: Gregus, from Czystopady near Brody in the Lwów region, settled at Mujlovac and Prnjavor. Compiled by descendants of settlers who later moved to Poland; it gives no firs
 2 NOTE https://reemigrancizbosni.pl/wp-content/uploads/2013/02/lista.pdf
 1 FAMS @F1597@
+0 @I3275@ INDI
+1 NAME Myra Jean /Fouch/
+1 SEX F
+1 BIRT
+2 DATE 8 JUN 1937
+2 PLAC San Bernardino, California; then La Mesa
+1 DEAT
+2 DATE 14 JAN 2010
+1 NOTE Born at San Bernardino on 8 June 1937, a daughter of James R. Fouch and Myra Kenyon. She was at Inglewood in Los Angeles with her parents and her brother James when the census taker called in 1940
+1 NOTE Her headstone at Fort Rosecrans calls her M. Jeanne, and that one initial hid her for a long time. Every record has her as Myra, and a search under Jeanne turns up nothing at all, anywhere
+1 NOTE She died at La Mesa on 14 January 2010 and is buried in the same grave as Rodney
+1 NOTE That she is the Myra Jean Fouch of the birth index is very probable rather than proved. The birth date there is the same day as the one on her grave, she is the only Myra Jean born anywhere in California that day, and no woman of that name appears again under Fouch, so she married. No single record yet names her as both
+1 SOUR
+2 TITL United States Social Security death index
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 SOUR
+2 TITL United States census, 1940, Inglewood, Los Angeles
+1 FAMS @F1598@
+0 @I3276@ INDI
+1 NAME Debra /Donnelly/
+1 SEX F
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE The elder daughter of Rodney Donnelly and Myra Fouch, born in San Luis Obispo County, California
+1 NOTE She married Thomas J. Rothstein at San Diego, so she is on the tree under both names
+1 NOTE No dates are shown here. She is living, and this tree keeps living people’ dates off
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 SOUR
+2 TITL California marriage index, 1960-1985
+1 FAMC @F1598@
+0 @I3277@ INDI
+1 NAME Patricia /Donnelly/
+1 SEX F
+1 BIRT
+2 PLAC San Diego, California
+1 NOTE Living — details held by the family
+1 NOTE The younger daughter of Rodney Donnelly and Myra Fouch, born in San Diego County
+1 NOTE She carries the name of Rodney’s own elder sister Patricia, which is a small thing in favour of the whole identification
+1 NOTE No marriage of hers is in the California index, which closes too early to help, so the name she goes by now is not known
+1 NOTE No dates are shown here. She is living, and this tree keeps living people’ dates off
+1 SOUR
+2 TITL California birth index, 1905-1995
+1 FAMC @F1598@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -54757,4 +54811,9 @@
 0 @F1597@ FAM
 1 HUSB @I3273@
 1 WIFE @I3274@
+0 @F1598@ FAM
+1 HUSB @I2888@
+1 WIFE @I3275@
+1 CHIL @I3276@
+1 CHIL @I3277@
 0 TRLR
