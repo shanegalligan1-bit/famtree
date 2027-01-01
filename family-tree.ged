@@ -15269,6 +15269,7 @@
 1 NOTE He held land at Rowls Aldworth in Griffith's Valuation, 1852
 1 NOTE His wife was very probably Honora Nunan, named as the mother at their daughter Honora's baptism in 1851. A William Bennett stood sponsor and may be his brother
 1 NOTE Very probably also the father of Michael Bennett, who married Bridget Connell at Meelin chapel on 6 April 1869. That entry names his father as John (index)
+1 NOTE A third child is now proved to him by a record read on the page: his son Michael married Bridget Connell at Meelin on 6 April 1869, and the register gives both bride and groom as of Rowel and the groom's father as John Bennett
 1 SOUR
 2 TITL Civil marriage: William McCarthy and Honoria Bennett, 26 Feb 1884, Meelin chapel (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cima-2266683
@@ -15284,6 +15285,9 @@
 1 SOUR
 2 TITL Marriage index, Meelin, Co. Cork, 6 April 1869: Michael Bennett, son of John, and Bridget Connell, daughter of Christopher
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QP78-MFFF
+1 SOUR
+2 TITL Civil marriage register, Kanturk district, 6 April 1869, entry 128: Michael Bennett of Rowel, son of John Bennett, and Bridget Connell of Rowel, daughter of Christopher Connell, married in the Roman Catholic chapel of Meelin (register page read as an image)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-3070912
 1 FAMC @F737@
 1 FAMS @F738@
 1 FAMS @F813@
@@ -16107,6 +16111,8 @@
 1 NOTE Amber because the baptism is at Bluepool, not Gooseberryhill, where Julia was living when she married in 1886. The other candidates were at Castlemagner (mother Johanna Barry), Aghinagh and Mallow
 1 NOTE Less certain than it was: the 1941 death record gives Julia's age as 81, which would put her birth about ten years after this baptism. Possible only
 1 NOTE She has a rival. A Julia Connell was baptised at Boherbue, the parish beside Newmarket, on 30 January 1853, daughter of Denis Connell and J. Casey. That date sits between the two ages the records give for Julia, so neither mother can be taken as settled (index)
+1 NOTE The hoped-for later child does not exist in any index. Every Cork record of a child born to a Denis with a mother surnamed Gear was listed, and Julia's baptism of 30 June 1850 is the only one in the whole Catholic register and the whole civil register of the county. Either Honora died soon after that birth or the family left the parish, but nothing more of her can be found
+1 NOTE The rival has now been looked at properly, and it tells against her. The Julia Connell baptised at Boherbue on 30 January 1853 belongs to Denis O'Connell and Ellen Casey, a family that stayed put: they christened John in 1851, Julia in 1853, Joanna in 1855, Mary in 1859, Daniel in 1864, Ellen in 1866 at Glencollins, Margaret in 1868 and Bridget in 1870, all at Boherbue. A daughter of that house would have married from Glencollins, not from Gooseberryhill
 1 SOUR
 2 TITL Church baptism record: Julia O Connell, 30 Jun 1850, Bluepool, Kanturk; father Denis O Connell, mother Honora Gear; sponsors John Hayes and Ellen Fox (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
@@ -16116,6 +16122,12 @@
 1 SOUR
 2 TITL Catholic baptism index, Boherbue, Co. Cork, 30 January 1853: Julia, daughter of Denis Connell and J. Casey
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:VRSN-SPL
+1 SOUR
+2 TITL FamilySearch: every Cork record of a child of a Denis with a mother surnamed Gear. Julia's baptism of 30 June 1850 is the only one
+2 NOTE https://www.familysearch.org/en/search/record/results?q.fatherGivenName=Denis&q.motherSurname=Gear&q.birthLikePlace=Cork%2C%20Ireland&count=50
+1 SOUR
+2 TITL FamilySearch: the children of Denis O'Connell and Ellen Casey, baptised at Boherbue between 1851 and 1870
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Connell&q.fatherGivenName=Denis&q.motherSurname=Casey&q.birthLikeDate.from=1845&q.birthLikeDate.to=1870&q.birthLikePlace=Cork%2C%20Ireland&count=50
 1 FAMS @F937@
 0 @I1351@ INDI
 1 NAME Christopher /McCormick/
@@ -42976,9 +42988,13 @@
 2 DATE 26 FEB 1837
 1 NOTE Baptised at Dromtariff on 26 February 1837, daughter of Jeremiah O'Keeffe and Julia Lane (index)
 1 NOTE The index gives no townland, but the parents' names are those of the couple at Curragraige in 1832
+1 NOTE One possible trace of her, no more: a Catherine Keefe, daughter of a Jeremiah Keefe, married Jeremiah Cronin at Boherbue in the Kanturk district on 9 February 1867. The index gives her birth as about 1847, ten years later than this baptism, so the ages do not fit and the names are common ones in the parish
 1 SOUR
 2 TITL Catholic baptism index, Dromtariff, Co. Cork, 26 February 1837: Catherine, daughter of Jeremiah O'Keeffe and Julia Lane
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6GKP-B3ZS
+1 SOUR
+2 TITL Ireland, Civil Registration: marriage of Jeremiah Cronin and Catherine Keefe, daughter of Jeremiah Keefe, at Boherbue in the Kanturk district, 9 February 1867 (index)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Keeffe&q.givenName=Catherine&q.fatherGivenName=Jeremiah&q.marriageLikeDate.from=1855&q.marriageLikeDate.to=1880&q.marriageLikePlace=Cork%2C%20Ireland
 1 FAMC @F13@
 0 @I2979@ INDI
 1 NAME Madeline /Barry/
@@ -43847,10 +43863,16 @@
 1 NAME Michael /Bennett/
 1 SEX M
 1 NOTE Married Bridget Connell, daughter of Christopher Connell, at Meelin chapel on 6 April 1869. The entry names his father as John Bennett (index)
-1 NOTE Hanora and her sister Margaret married in the same chapel, and their father was John Bennett too. The index does not give Michael's townland, so this is not yet proved
+1 NOTE Hanora and her sister Margaret married in the same chapel, and their father was John Bennett too
+1 NOTE The register page has now been read, and it settles him. Entry 128 of the Kanturk district, 6 April 1869, married in the Roman Catholic chapel of Meelin: Michael Bennett, full age, bachelor, a soldier, of Rowel, son of John Bennett; Bridget Connell, full age, spinster, of Rowel, daughter of Christopher Connell, farmer. Both made their marks. The witnesses were William and Cornelius Kepple, and the priest was Cornelius O'Connell
+1 NOTE Rowel is John Bennett's own townland, so Michael is a son of that house and a brother of Hanora and Margaret
+1 NOTE One small oddity: the page calls his father a labourer, while the daughters' marriages and the 1892 death entry call John Bennett a farmer. The same man is meant, and a registrar's wording varied
 1 SOUR
 2 TITL Marriage index, Meelin, Co. Cork, 6 April 1869: Michael Bennett, son of John, and Bridget Connell, daughter of Christopher
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QP78-MFFF
+1 SOUR
+2 TITL Civil marriage register, Kanturk district, 6 April 1869, entry 128: Michael Bennett of Rowel, son of John Bennett, and Bridget Connell of Rowel, daughter of Christopher Connell, married in the Roman Catholic chapel of Meelin (register page read as an image)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-3070912
 1 FAMC @F813@
 0 @I3045@ INDI
 1 NAME Catherine /Sheahan/
