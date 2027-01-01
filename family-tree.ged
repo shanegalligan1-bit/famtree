@@ -42874,9 +42874,17 @@
 2 DATE 23 DEC 1831
 1 NOTE Baptised at Newmarket on 23 December 1831, son of Daniel Shine and Julia Galvin (index)
 1 NOTE Probable because no record names Patsy's own parents
+1 NOTE The civil records of the Kanturk district have now been gone through for him. The one marriage that looked like his, Denis Shine to Mary Guinee on 9 February 1886, turns out to be another man: the register page names the groom as a widower of Lisrobbin, a farmer, son of Patrick Shine, and the bride as a widow of Knocknanagh, daughter of Cornelius Guinee, married at Kishkeam chapel with Jerry Lane and Cornelius Guinee as witnesses
+1 NOTE Of the six Denis Shine deaths registered at Kanturk between 1864 and 1925, three are children and one is a man of 92. The one that fits him is the death of 1905, aged 75, which gives a birth about 1830 against his baptism of December 1831. The other, of 1918 at 75, would be a man born about 1843. Nothing yet proves which is his
 1 SOUR
 2 TITL Catholic baptism index, Newmarket, Co. Cork, 23 December 1831: Denis, son of Daniel Shine and Julia Galvin
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39T-FFLB
+1 SOUR
+2 TITL Civil marriage register, Boherbuoy district, Kanturk union, 9 February 1886, entry 15: Denis Shine of Lisrobbin, widower, son of Patrick Shine, and Mary Guinee of Knocknanagh (register page read as an image)
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-2360457
+1 SOUR
+2 TITL irishgenealogy.ie, civil index: every Shine marriage and death registered in the Kanturk district, 1864 to 1925, listed by first name
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Shine&location=kanturk&yearStart=1864&yearEnd=1925&event-marriage=1&event-death=1&per_page=100
 1 FAMC @F1448@
 0 @I2975@ INDI
 1 NAME Timothy /Shine/
@@ -42885,9 +42893,13 @@
 2 DATE 27 SEP 1840
 1 NOTE Baptised at Newmarket on 27 September 1840, son of Daniel Shine and Johanna Galvin (index)
 1 NOTE Probable because no record names Patsy's own parents. Patsy had a son Timothy in 1866
+1 NOTE The Kanturk civil records do not settle him either. No marriage in the district before 1894 fits a man baptised in 1840, and the four adult deaths of a Timothy Shine there are spread around his birth year rather than on it: 1905 aged 70, 1909 aged 65, 1910 aged 74 and 1918 aged 72. The nearest, the 1910 entry, would make him born about 1836. Each would have to be read on the page to be told apart
 1 SOUR
 2 TITL Catholic baptism index, Newmarket, Co. Cork, 27 September 1840: Timothy, son of Daniel Shine and Johanna Galvin
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39H-YSJ1
+1 SOUR
+2 TITL irishgenealogy.ie, civil index: every Shine marriage and death registered in the Kanturk district, 1864 to 1925, listed by first name
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Shine&location=kanturk&yearStart=1864&yearEnd=1925&event-marriage=1&event-death=1&per_page=100
 1 FAMC @F1448@
 0 @I2976@ INDI
 1 NAME Eli /Thomas/
