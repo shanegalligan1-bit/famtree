@@ -20655,6 +20655,7 @@
 1 NOTE 'William, 8' at Inchantotane in the 1926 census, the fifth of the eight children at home
 1 NOTE 'Billy' is among the brothers who had died before Seán, in Seán's 2000 obituary
 1 NOTE Clonfert headstone (Newmarket): 'Maura Shine, Inchintotane, Newmarket, died 28 Dec 1983 aged 19; her father William died 23 Jan 1991 aged 72; her mother Hannah died 13 April 2011 aged 92' — Billy stayed on the home townland
+1 NOTE He was on this tree twice until today, once as the 'William, 8' of the 1926 census and once as the Billy of the headstone. The census child and the man who stayed at Inchintotane are one person, so the two entries are now one
 1 SOUR
 2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
@@ -20720,18 +20721,6 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1917
-2 PLAC Inchantotane, Newmarket, Co. Cork
-1 NOTE Listed in the family home at Inchantotane in the 1926 census
-1 NOTE Birth year worked back from the census age; the civil birth record will fix it
-1 SOUR
-2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
-2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
-1 FAMC @F811@
-0 @I1550@ INDI
-1 NAME William /Shine/
-1 SEX M
-1 BIRT
-2 DATE ABT 1918
 2 PLAC Inchantotane, Newmarket, Co. Cork
 1 NOTE Listed in the family home at Inchantotane in the 1926 census
 1 NOTE Birth year worked back from the census age; the civil birth record will fix it
@@ -49176,7 +49165,6 @@
 1 CHIL @I1547@
 1 CHIL @I1548@
 1 CHIL @I1549@
-1 CHIL @I1550@
 1 CHIL @I1551@
 1 CHIL @I1552@
 1 CHIL @I1553@
