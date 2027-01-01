@@ -817,9 +817,13 @@
 1 BIRT
 2 PLAC Hilltown, Co. Westmeath
 1 NOTE Of Hilltown, daughter of Christopher Dobson. She married Christopher McCormick of Corbally at Collinstown church on 28 October 1929
+1 NOTE Her six children were born between 1930 and 1943, and all are in the Irish birth index under her surname
 1 SOUR
 2 TITL Civil marriage, Castlepollard district: 28 October 1929, Collinstown church. Christopher McCormick, farmer, of Corbally, son of Christopher McCormick, farmer; Mary Anne Dobson of Hilltown, daughter of Christopher Dobson, labourer. The groom
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1929/09071/5281667.pdf
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMS @F1440@
 0 @I37@ INDI
 1 NAME Annie /Hughes/
@@ -16876,14 +16880,14 @@
 1 NOTE Still at home in Corbally in the 1926 census, aged 23 and unmarried, one of six brothers in the house
 1 NOTE Married Mary Anne Dobson of Hilltown at Collinstown church on 28 October 1929. He was farming at Corbally; her father was Christopher Dobson
 1 NOTE Brendan has confirmed the marriage details found for this family
-1 NOTE Always known as Kit. He died in the Rochdale district, beside Manchester, early in 1985. The English death index gives his birth as 22 April 1903, the very day of the twins' birth, which proves it is him
+1 NOTE Always known as Kit. He died in the Rochdale district, beside Manchester, in the spring of 1985, and the death was registered that May. The English death index gives his birth as 22 April 1903, the very day of the twins' birth, which proves it is him
 1 NOTE As the seventh son he was believed to have the cure for ringworm, and people came to him for it until the late 1950s, when he took the family to Manchester. This is Brendan's account
 1 NOTE By the registers he and Jimmy were the fifth and sixth of the seven boys, and Patrick was the seventh
-1 NOTE The only one of the brothers who never owned farmland, Brendan says. He had six children, Patrick, Christopher, Bridget, Kathy, Nancy and Rita, and all have died
+1 NOTE The only one of the brothers who never owned farmland, Brendan says. He had six children, Patrick, Christopher, Bridget, Kathy, Nancy and Rita, and all have died. The births of all six are in the Irish index, between 1930 and 1943
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
-2 TITL FreeBMD, England and Wales death index, early 1985: Christopher McCormack, born 22 April 1903, Rochdale, volume 39, page 395
+2 TITL England and Wales death index, registered May 1985: Christopher McCormack, born 22 April 1903, Rochdale, volume 39, page 395
 2 NOTE https://www.freebmd.org.uk/
 1 SOUR
 2 TITL Civil birth: Christopher McCormack, 22 Apr 1903, Corbally; parents Christopher McCormick and Catherine Plunkett (register image read)
@@ -16899,6 +16903,9 @@
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1929/09071/5281667.pdf
 1 SOUR
 2 TITL Brendan McCormack, WhatsApp reply, 29 December 2026: Mick was Connie's brother and other siblings live in the Castlepollard area; a Lynch family lives in Ballycomoyle, the townland beside Stonestown; the marriage details found for his fathe
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMC @F765@
 1 FAMS @F1440@
 0 @I1366@ INDI
@@ -46301,69 +46308,115 @@
 1 NAME Patrick /McCormack/
 1 SEX M
 1 BIRT
+2 DATE 1931
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE His birth was registered in the spring of 1931, as Patrick J in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE No record has been found yet
+1 NOTE No death entry in Manchester or Rochdale fits him by age
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMC @F1440@
 0 @I3153@ INDI
 1 NAME Christopher /McCormack/
 1 SEX M
 1 BIRT
+2 DATE 1934
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE His birth was registered early in 1934, as Christopher in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page
 1 NOTE Always known as Dano
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE No record has been found yet
+1 NOTE No death entry in Manchester or Rochdale fits him by age. The nearest is a Christopher McCormack born in 1932 who died in Manchester in 1986, two years too old
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMC @F1440@
 0 @I3154@ INDI
 1 NAME Bridget /McCormack/
 1 SEX F
 1 BIRT
+2 DATE 1930
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her birth was registered early in 1930 in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page
 1 NOTE Her married name was Kearney
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 NOTE Her marriage to a Kearney has not been found in the English index, or in the Irish one, which runs to 1958
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMC @F1440@
 0 @I3155@ INDI
 1 NAME Kathy /McCormack/
 1 SEX F
 1 BIRT
+2 DATE 1 JUN 1932
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
-1 NOTE Her married name was Deeth
+1 DEAT
+2 DATE 2001
+1 NOTE Her birth was registered in the summer of 1932, as Kathleen T in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 NOTE Married a D'Eathe in Manchester in the summer of 1958. Brendan remembered the name as Deeth, which is how it sounds, and that spelling is why she could not be found before
+1 NOTE Married again, to an Edge, in Rochdale early in 1984, the year before her father died there
+1 NOTE Died in Rochdale early in 2001 as Kathleen Teresa Edge. The death index gives her birth as 1 June 1932, which fits the registration in Delvin that summer
+1 NOTE These are index entries. They fit together on name, initial, age and place, but no certificate has been read
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
+1 SOUR
+2 TITL Findmypast, England and Wales marriage index, July to September 1958: Kathleen T McCormack and D'Eathe, Manchester (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=england+%26+wales+marriages+1837-2005&lastname=mccormack&spouselastname=d%27eathe
+1 SOUR
+2 TITL Findmypast, England and Wales marriage index, January to March 1984: Kathleen T D'Eathe and Edge, Rochdale (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=england+%26+wales+marriages+1837-2005&lastname=d%27eathe&spouselastname=edge
+1 SOUR
+2 TITL Findmypast, England and Wales death index, registered March 2001: Kathleen Teresa Edge, born 1 June 1932, Rochdale, register C57A, entry 161 (index; subscription)
+2 NOTE https://www.findmypast.co.uk/transcript?id=BMD%2FD%2F2001%2F3%2F84212776
 1 FAMC @F1440@
 0 @I3156@ INDI
 1 NAME Nancy /McCormack/
 1 SEX F
 1 BIRT
+2 DATE 1937
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
-1 NOTE Her married name was Welsh
+1 NOTE Her birth was registered early in 1937, as Annie P in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page. Nancy is a usual pet name for Annie
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE Her marriage was looked for in the English index for 1950 to 1985 and nothing could be tied to her
+1 NOTE Married a Walsh in Manchester late in 1958, a few months after her sister Kathy. Brendan wrote the name as Welsh
+1 NOTE An Annie P Walsh born in 1937 died in Bradford, Yorkshire, late in 1967. That may be her, but nothing yet ties the two together
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
+1 SOUR
+2 TITL Findmypast, England and Wales marriage index, October to December 1958: Annie P McCormack and Walsh, Manchester (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=england+%26+wales+marriages+1837-2005&lastname=mccormack&spouselastname=walsh&firstname=annie
 1 FAMC @F1440@
 0 @I3157@ INDI
 1 NAME Rita /McCormack/
 1 SEX F
 1 BIRT
+2 DATE 1943
 2 PLAC Corbally, Fore, Co. Westmeath; then Manchester
+1 NOTE Her birth was registered in the spring of 1943, as Rita M in the Delvin district, which covers Corbally, with the mother's surname given as Dobson. Seen in the index, not on the register page
 1 NOTE Her married name was Coyle
 1 NOTE Went to Manchester with the family in the late 1950s, by Brendan's account. All six of Kit's children have died
-1 NOTE A Rita McCormack married a Coyle in the Haslingden district of Lancashire in late 1959, near where Kit died, so this is very probably her. Seen in the index, not on a certificate
+1 NOTE The only Rita McCormack to marry a Coyle in the English index did so in the Haslingden district of Lancashire late in 1959. This page used to call that very probably her, but her birth shows she was only 16 that year, so it is now no more than possible
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
 2 TITL FreeBMD, England and Wales marriage index, late 1959: Rita McCormack and a Coyle, Haslingden district, Lancashire, volume 10c, page 576
 2 NOTE https://www.freebmd.org.uk/
+1 SOUR
+2 TITL Findmypast, Ireland Births 1864-1958, Delvin district, mother's surname Dobson: Bridget 1930, Patrick J 1931, Kathleen T 1932, Christopher 1934, Annie P 1937, Rita M 1943 McCormack (index; subscription)
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=ireland+births+1864-1958&lastname=mccormack&mothersmaidenname=dobson
 1 FAMC @F1440@
 0 @I3158@ INDI
 1 NAME Cornelius /Sweeney/
@@ -46484,10 +46537,10 @@
 1 SEX F
 1 BIRT
 2 PLAC From Bosnia, by the family's account; Stoke-on-Trent, Staffordshire
-1 NOTE Living — details held by the family
 1 NOTE From a Ukrainian family in Bosnia, by Brendan's account. Her British papers agree as far as they go: they say she came from Yugoslavia
 1 NOTE She is Marica Gregus in the English marriage index, Marija Wimiarz in her papers, and Maria Wynar afterwards. She and George lived at 28 Maddock Street, Burslem
 1 NOTE There were Ukrainian villages in northern Bosnia from the late nineteenth century, around Prnjavor, Kozarac and Banja Luka, settled by families from Galicia. Hers was probably one of them, though no record read yet names the place
+1 NOTE Whether she is living is not known. She is on the Stoke-on-Trent electoral roll up to 2015, and no death has been found
 1 SOUR
 2 TITL Brendan McCormack, message passed on by Shane, 1 January 2027 (family knowledge, from memory): his father's brothers and sister, his mother's brothers and sisters, the two Plunkett priests, and Vera's parents
 1 SOUR
