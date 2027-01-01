@@ -108,7 +108,7 @@
 1 NOTE She went to America. The passenger manifest of the White Star liner Celtic, which sailed from Cobh and landed at New York in 1928, has her as Elizabeth Gilsenan, 19, domestic servant, single, of Coole, Co. Westmeath, with her Irish Free State passport number 12685 issued at Dublin on 10 July 1928. Her nearest relative at home is given as her father, Mr Michael Gilsenan of Coole, Westmeath, which is what makes it certainly her and not another girl of the name
 1 NOTE She was not going to strangers. The manifest names the person she was joining as her aunt, Miss Annie Donnelly of 1007 Fifth Avenue, New York. Her mother was Mary Donnelly of Mullagh, so Annie is a Donnelly aunt already in New York in 1928, and the first word of her that any record here has given
 1 NOTE Eighteen months after she landed, the census of 1930 found her in Manhattan: Elizabeth Gilsenan, 19, single, servant, born Ireland, arrived 1928, in the household of Charles and Annie Downing, with a second maid, Bertha Cardell of Connecticut
-1 NOTE And in the same house, on the line below hers, is Anna Donnelly, 34, single, servant, born in Ireland and out since 1909. That is the aunt of the manifest: she had a place in the house and she brought her niece into it
+1 NOTE And in the same house, on the line below hers, is Anna Donnelly, 34, single, servant, born in Ireland and out since 1909. That is the aunt of the manifest: she had a place in the house and she brought her niece into it. Annie's own 1909 manifest names the sister she left at home as Mrs Mary Gilsenan of Coole, which makes her Elizabeth's mother's sister beyond doubt
 1 NOTE After that the maiden name stops. She is in no American census of 1940, in no New York City marriage record down to 1938 with her own parents named, and the Elizabeth Anne Gilsenan who was naturalised at Brooklyn in August 1938 is a different woman, born in February 1911 and out only since 1931. The likeliest reading is that she married between 1930 and 1940
 1 NOTE The Elizabeth Gilsenan who married James D. Lawlor in Bergen County, New Jersey, in 1930 and had a daughter Anne Faith is not her either: that one was born in 1903
 1 SOUR
@@ -44493,19 +44493,26 @@
 1 FAMS @F1550@
 0 @I3094@ INDI
 1 NAME Annie /Donnelly/
+1 SEX F
 1 BIRT
-2 DATE ABT 1896
-2 PLAC Mullagh, Co. Westmeath; then New York
+2 DATE ABT 1880
+2 PLAC Mullagh and Coole, Co. Westmeath; then New York
 1 NOTE She is named on Elizabeth Gilsenan's 1928 passenger manifest as the aunt Elizabeth was going to: Miss Annie Donnelly of 1007 Fifth Avenue, New York
 1 NOTE The 1930 census of Manhattan has her as Anna Donnelly, 34, single, servant, born in Ireland of Irish parents, in the United States since 1909 — in the same household as her niece Elizabeth, who had come out the year before
-1 NOTE Aunt is the word on the manifest, and a sister of Elizabeth's mother is the natural reading. The one thing against it is the arithmetic: Mary Donnelly was born in 1873, so a sister born about 1896 would be twenty-three years younger. Servants often took years off their age, and large families ran that long, but until a record names her parents she stays unproved
-1 NOTE She had been out of Ireland since 1909, which is before any of the Coole children were old enough to remember her, and she is on no record the family kept
+1 NOTE Her own arrival settles who she was. She sailed from Queenstown on the White Star liner Teutonic and landed at Ellis Island on 1 September 1909, list page 129, line 13: Annie Donnelly, 29, single, servant, last residence Coole, Co. Westmeath. The relative she left behind is written in the column for it: her sister, Mrs Mary Gilsenan of Coole. Mary Gilsenan was Elizabeth's mother, so Annie is her mother's sister and Elizabeth's aunt in the plain sense
+1 NOTE That also moves her birth back. Twenty-nine in September 1909 puts it about 1880, not the 1896 the 1930 census implies, and a woman of about 1880 sits naturally among Patrick Donnelly and Eliza Early's children: Francis in 1871, Mary in 1873, Bridget in 1875, Elizabeth in 1877. The census age of 34 is either a mishearing or a woman of fifty taking years off in a house where she was the older servant
+1 NOTE Her birth itself has not been found. No Anne or Annie Donnelly registered in the Granard district between 1864 and 1895 has Patrick Donnelly and Eliza Early as parents: the 1876 one at Freeduff is a daughter of Pat Donnolly and Rose Donohoe, the 1881 one at Ballylynagh a daughter of John Donnelly and Catherine Cruickston, the 1887 one at Lisla a daughter of James Donnelly and Maria Early of Ballinalee
+1 NOTE She had been out of Ireland since 1909, which is before any of the Coole children were born or old enough to remember her, and she is on no record the family kept
+1 SOUR
+2 TITL Passenger manifest of the S.S. Teutonic, Queenstown to New York, landed Ellis Island 1 September 1909, page 129, line 13 (image read): Annie Donnelly, 29, single, servant, Irish, last residence Coole, Co. Westmeath; nearest relative at home
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:JXYG-KPR
 1 SOUR
 2 TITL New York passenger and crew lists: S.S. Celtic, arriving New York 1928, list 64, line 14 (manifest pages read) — Elizabeth Gilsenan, 19, single, domestic servant, Irish, last residence Coole, Co. Westmeath; nearest relative at home her fath
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:24XW-2KB
 1 SOUR
 2 TITL United States census, 1930, Manhattan, New York (household 466, lines 84-85, page read): Charles Downing, 65, head; Annie Downing, 70, wife; Elizabeth Gilsenan, 19, servant, single, born Ireland, immigrated 1928; Anna Donnelly, 34, servant,
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X422-95Y
+1 FAMC @F24@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -44666,6 +44673,7 @@
 1 CHIL @I1490@
 1 CHIL @I2733@
 1 CHIL @I2734@
+1 CHIL @I3094@
 0 @F25@ FAM
 1 HUSB @I104@
 1 WIFE @I105@
