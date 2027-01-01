@@ -41299,18 +41299,29 @@
 1 NAME Walter Francis /Verling/
 1 SEX M
 1 BIRT
-2 DATE 1917
+2 DATE 2 FEB 1917
 2 PLAC San Francisco
+1 DEAT
+2 DATE 5 APR 2004
 1 NOTE The eldest, born in San Francisco in 1917, the year after his parents married there
 1 NOTE At home with his mother and stepfather at Lakeview in 1940, aged 22
 1 NOTE Living in San Francisco in 1955, by his uncle Jackie’s obituary
+1 NOTE His own record is found at last. He was born in San Francisco on 2 February 1917 and died on 5 April 2004, and the entry names his parents as Francis Verling and Mary J O'Keeffe
+1 NOTE He did marry. His wife was Lila M Campbell, and two children were born to them in Santa Clara County, California: James Walter in 1954 and a second child in 1958
 1 SOUR
 2 TITL 1940 census, Election Precinct 8 South Lakeview, Lake County, Oregon: Patric Fitzgerald 37, born Irish Free State, his wife Mary 42, born Irish Free State, and his stepchildren George 20 (born California), Frances 19, Morgan 16, Julia 13, L
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:VRRB-HBT
 1 SOUR
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
+1 SOUR
+2 TITL United States, Social Security Numerical Identification Files: the entries for Francis Verling and Mary O'Keeffe's sons, which give their birthplaces, their dates and their parents' names
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherSurname=Verling&q.fatherGivenName=Francis&q.anyPlace=Oregon%2C%20United%20States&count=50
+1 SOUR
+2 TITL California Birth Index, 1905-1995: the two Verling children born in Santa Clara County to a mother surnamed Campbell
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherGivenName=Walter&q.motherSurname=Campbell&count=50
 1 FAMC @F812@
+1 FAMS @F1553@
 0 @I2860@ INDI
 1 NAME George Edward /Verling/
 1 SEX M
@@ -41324,6 +41335,7 @@
 1 NOTE Buried at Sunset Park Cemetery, Lakeview, in the family block
 1 NOTE No wife or child has been found for him in the records searched
 1 NOTE He has the same name as his uncle George Edward, born at Newmarket in 1882, who went to South America
+1 NOTE His parents are now named in a record of his own, not only inferred from the censuses: the social security entry gives his birth as 27 June 1919 at San Francisco and his parents as Francis Verling and Mary J O'Keefe. That is the answer to the Find a Grave memorial, which makes him a son of his uncle Jackie
 1 SOUR
 2 TITL Find a Grave memorial 38301561, George Edward Verling (27 Jun 1919 - 15 May 1991), Sunset Park Cemetery, Lakeview. The memorial makes him a son of Walter "Jackie" Verling, but the 1940 and 1950 censuses and both obituaries make him a son of
 2 NOTE https://www.findagrave.com/memorial/38301561/george-edward-verling
@@ -41336,6 +41348,9 @@
 1 SOUR
 2 TITL Find a Grave memorial 38301606, Walter Kavanaugh "Jackie" Verling (1878-1955), Sunset Park Cemetery, Lakeview - with his Lake County Examiner obituary of April 1955, which names his surviving brothers and sisters and where each of them was 
 2 NOTE https://www.findagrave.com/memorial/38301606/walter-kavanaugh-verling
+1 SOUR
+2 TITL United States, Social Security Numerical Identification Files: the entries for Francis Verling and Mary O'Keeffe's sons, which give their birthplaces, their dates and their parents' names
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherSurname=Verling&q.fatherGivenName=Francis&q.anyPlace=Oregon%2C%20United%20States&count=50
 1 FAMC @F812@
 0 @I2861@ INDI
 1 NAME Francis Patrick /Verling/
@@ -41454,11 +41469,15 @@
 1 NOTE Married Verna Jean Harrison in 1950; their two children were born at Lakeview
 1 NOTE The family moved to Hawthorne, Nevada, in the 1960s, and he and Jean retired to Yuma, Arizona, in the early 1990s
 1 NOTE Died at Yuma; buried at Sunset Park Cemetery, Lakeview
+1 NOTE Two records disagree by a fortnight about when he died. The headstone reading gives 2 April 1999 and the social security entry 15 April 1999, three days after his seventieth birthday. The same entry names his parents and gives his birthplace as Lakeview
 1 SOUR
 2 TITL Find a Grave memorial 59227946, William J "Bill" Verling (12 Apr 1929 - 2 Apr 1999), Sunset Park Cemetery, Lakeview, who married Verna Jean Harrison in 1950
 2 NOTE https://www.findagrave.com/memorial/59227946/william_j-verling
 1 SOUR
 2 TITL The Montana Standard, 4 September 2006: the death notice of V. Jean (Harrison) Verling of Butte, widow of Bill Verling, which names their two children and where each was living
+1 SOUR
+2 TITL United States, Social Security Numerical Identification Files: the entries for Francis Verling and Mary O'Keeffe's sons, which give their birthplaces, their dates and their parents' names
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherSurname=Verling&q.fatherGivenName=Francis&q.anyPlace=Oregon%2C%20United%20States&count=50
 1 FAMC @F812@
 1 FAMS @F1508@
 0 @I2868@ INDI
@@ -44919,6 +44938,35 @@
 2 TITL Find a Grave index: Robert S. Brannum Jr, 3 March 1838 to 28 January 1897, Olive Branch Cemetery, New Knoxville, Ohio
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:QVVX-H5YL
 1 FAMC @F871@
+0 @I3100@ INDI
+1 NAME Lila M /Campbell/
+1 SEX F
+1 NOTE Named as the mother on the birth records of the two Verling children born in Santa Clara County, California, in 1954 and 1958, and on her son James's social security entry
+1 NOTE Nothing else of her has been found: no marriage record, no dates
+1 SOUR
+2 TITL United States, Social Security Numerical Identification Files: the entries for Francis Verling and Mary O'Keeffe's sons, which give their birthplaces, their dates and their parents' names
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherSurname=Verling&q.fatherGivenName=Francis&q.anyPlace=Oregon%2C%20United%20States&count=50
+1 SOUR
+2 TITL California Birth Index, 1905-1995: the two Verling children born in Santa Clara County to a mother surnamed Campbell
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherGivenName=Walter&q.motherSurname=Campbell&count=50
+1 FAMS @F1553@
+0 @I3101@ INDI
+1 NAME James Walter /Verling/
+1 SEX M
+1 BIRT
+2 DATE 27 AUG 1954
+1 DEAT
+2 DATE 13 JUN 2007
+1 NOTE Born at Palo Alto on 27 August 1954 to Walter Francis Verling and Lila M Campbell
+1 NOTE Died on 13 June 2007, aged 52
+1 NOTE From the social security files and the California birth index; no obituary has been found
+1 SOUR
+2 TITL United States, Social Security Numerical Identification Files: the entries for Francis Verling and Mary O'Keeffe's sons, which give their birthplaces, their dates and their parents' names
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherSurname=Verling&q.fatherGivenName=Francis&q.anyPlace=Oregon%2C%20United%20States&count=50
+1 SOUR
+2 TITL California Birth Index, 1905-1995: the two Verling children born in Santa Clara County to a mother surnamed Campbell
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherGivenName=Walter&q.motherSurname=Campbell&count=50
+1 FAMC @F1553@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -51229,4 +51277,8 @@
 1 WIFE @I3097@
 1 MARR
 2 DATE 28 MAR 1857
+0 @F1553@ FAM
+1 HUSB @I2859@
+1 WIFE @I3100@
+1 CHIL @I3101@
 0 TRLR
