@@ -37926,15 +37926,24 @@
 1 NAME Phyllis /O'Rourke/
 1 SEX F
 1 BIRT
-2 DATE ABT 1931
+2 DATE BET 1930 AND 1931
 1 DEAT
 2 DATE 19 MAR 1993
 1 RESI
 2 PLAC Tullyarran, Newcastle, Moynalty, Co. Meath
 1 NOTE Wife of Finian Gargan of Tullyarran
-1 NOTE Died on 19 March 1993, aged 62, and is buried in Moynalty. Her birth year is worked back from that age
-1 NOTE Her own records are not open yet. A birth in 1931 stays closed until 2032, and the civil marriage index stops at 1950, so neither her birth nor her marriage can be looked up
-1 NOTE One lead, not proof: the only O’Rourke household in the Newcastle division of Moynalty in either 1901 or 1911 was Patrick Rourke’s at Carrickspringan, a mile or so from Tullyarran. In 1911 he was 40, with a wife Margaret of 30 and children Patrick 6, Thomas 4 and Margaret 2; in 1901 he had Mary 5, John 3 and Kate 2, and by 1911 John and Kate were in another house in the townland as a nephew and niece, which suggests he was widowed and married again. Any of his sons could be her father, and no record found so far says which
+1 NOTE Died on 19 March 1993, aged 62, and is buried in Moynalty. That age puts her birth between March 1930 and March 1931
+1 NOTE Her own records are not open yet. Irish births stay closed for a hundred years, so hers opens in 2031 or 2032, and the civil marriage index stops at 1950, so neither her birth nor her marriage can be looked up
+1 NOTE She was probably a granddaughter of Patrick Rourke, a farmer at Carrickspringan, about a mile from Tullyarran. His was the only Rourke family in the Newcastle part of Moynalty in 1901, 1911 and 1926, and two of his sons had married by the time she was born: John in 1927 and Patrick in February 1930. No record found so far names her parents or says which of the two was her father
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic church, 10 January 1927: John Rourke, 29, farmer, of Carrickspringan, son of Patrick Rourke, farmer, and Margaret Ball, 24, of Billywood, daughter of Thomas Ball, labourer (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1927/09095/5290012.pdf
+1 SOUR
+2 TITL Civil marriage entry, Kilbeg Catholic church, 10 February 1930: Patrick Rourke, 26, labourer, of Moynalty, son of Patrick Rourke, farmer, and Mary Anne Smyth, 21, of Robertstown, daughter of Michael Smyth, labourer. Witnesses Sean MacMahon and Anna Carolan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1930/09035/5269264.pdf
 1 SOUR
 2 TITL Headstone at Moynalty: Phyllis Gargan, Tullyarren, died 19 March 1993 aged 62, and her husband Finian, died 17 October 2010 aged 83 (Find a Grave memorial 287004789, photograph read)
 2 NOTE https://www.findagrave.com/memorial/287004789
@@ -37945,6 +37954,7 @@
 2 TITL Census of Ireland, Carrickspringan, Newcastle division, Moynalty, Co. Meath: the Rourke households of 1901 and 1911
 2 NOTE https://www.census.nationalarchives.ie/
 1 FAMS @F1459@
+1 FAMC @F1555@
 0 @I2645@ INDI
 1 NAME Jamie /Gargan/
 1 SEX M
@@ -45527,6 +45537,339 @@
 2 TITL The 1821 census of Ireland, every person of the surname Glannon in the surviving returns, National Archives of Ireland
 2 NOTE https://www.nationalarchives.ie/collections/search-the-census/search-results/#census_year=1821&surname__icontains=Glannon&limit=200
 1 FAMS @F1554@
+0 @I3119@ INDI
+1 NAME John or Patrick /Rourke/
+1 SEX M
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE Not yet proved
+1 NOTE Phyllis's father was probably one of two brothers, John or Patrick Rourke of Carrickspringan. This entry stands for whichever it was, until a record says
+1 NOTE John, a farmer, married Margaret Ball of Billywood in January 1927. Patrick, a labourer, married Mary Anne Smyth of Robertstown in February 1930. Phyllis was born between March 1930 and March 1931, so she fits in either family
+1 NOTE Theirs was the only Rourke family in the Newcastle part of Moynalty in the censuses of 1901, 1911 and 1926. The one other O'Rourke couple found in Moynalty married in 1933, too late to be her parents
+1 NOTE Either way her grandfather would be the same man, Patrick Rourke, so the line goes on from him
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic church, 10 January 1927: John Rourke, 29, farmer, of Carrickspringan, son of Patrick Rourke, farmer, and Margaret Ball, 24, of Billywood, daughter of Thomas Ball, labourer (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1927/09095/5290012.pdf
+1 SOUR
+2 TITL Civil marriage entry, Kilbeg Catholic church, 10 February 1930: Patrick Rourke, 26, labourer, of Moynalty, son of Patrick Rourke, farmer, and Mary Anne Smyth, 21, of Robertstown, daughter of Michael Smyth, labourer. Witnesses Sean MacMahon and Anna Carolan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1930/09035/5269264.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 FAMC @F1559@
+1 FAMS @F1555@
+0 @I3120@ INDI
+1 NAME Patrick /Rourke/
+1 SEX M
+1 BIRT
+2 DATE BET 1869 AND 1871
+1 DEAT
+2 DATE 18 DEC 1952
+1 RESI
+2 PLAC Carrickspringan, then Billywood, Moynalty, Co. Meath
+1 NOTE A farmer at Carrickspringan, about a mile from Tullyarran. He was probably Phyllis's grandfather, since both of the brothers who could be her father were his sons
+1 NOTE He married Mary Anne Briody, also of Carrickspringan, in Moynalty chapel on 17 June 1895. She died in June 1899, and the 1901 census has him as a widower of 30 with two small children
+1 NOTE He married again in Kells on 27 November 1903, to Margaret Clarke, a servant at Williamstown. Both marriage entries name his father as Patrick Rourke, a farmer
+1 NOTE He had at least eight children: Mary, John and Kate with Mary Anne, and Patrick, Thomas, Margaret, James and probably Ann with Margaret
+1 NOTE Died at Billywood on 18 December 1952. His daughter Kate gave the details. His memorial page gives January 1953, the month the death was registered, and his age as 84
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic chapel, 17 June 1895 (registered in May 1896): Patrick Rourke, bachelor, farmer, son of Patrick Rourke, farmer, and Mary Anne Briody, daughter of Patrick Briody, farmer, both of Carrickspringan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10491/5820708.pdf
+1 SOUR
+2 TITL Civil marriage entry, Kells Catholic chapel, 27 November 1903: Patrick Rourke, widower, farmer, of Moynalty, son of Patrick Rourke, farmer, and Margaret Clarke, servant, of Williamstown, Kells, daughter of Brien Clarke, labourer. Witnesses John Clarke and Elizabeth Lynch (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1903/10255/5732482.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Civil death entry: Patrick Rourke, farmer, married, aged 78, died 18 December 1952 at Billywood, his daughter Kate Tyrrell the informant (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1953/04474/4173407.pdf
+1 SOUR
+2 TITL Find a Grave: Patrick Rourke, aged 84, of Billywood, late of Carrickspringan, buried at Moynalty, with his wife Margaret and his children linked (memorial 287203910)
+2 NOTE https://www.findagrave.com/memorial/287203910
+1 FAMC @F1556@
+1 FAMS @F1557@
+1 FAMS @F1558@
+1 FAMS @F1559@
+0 @I3121@ INDI
+1 NAME Patrick /Rourke/
+1 SEX M
+1 RESI
+2 PLAC Co. Meath
+1 NOTE A farmer, named as Patrick's father in both of his marriage entries, in 1895 and 1903
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic chapel, 17 June 1895 (registered in May 1896): Patrick Rourke, bachelor, farmer, son of Patrick Rourke, farmer, and Mary Anne Briody, daughter of Patrick Briody, farmer, both of Carrickspringan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10491/5820708.pdf
+1 SOUR
+2 TITL Civil marriage entry, Kells Catholic chapel, 27 November 1903: Patrick Rourke, widower, farmer, of Moynalty, son of Patrick Rourke, farmer, and Margaret Clarke, servant, of Williamstown, Kells, daughter of Brien Clarke, labourer. Witnesses John Clarke and Elizabeth Lynch (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1903/10255/5732482.pdf
+1 FAMS @F1556@
+0 @I3122@ INDI
+1 NAME Mary Anne /Briody/
+1 SEX F
+1 BIRT
+2 DATE ABT 1866
+1 DEAT
+2 DATE 30 JUN 1899
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE Mother of Mary, John and Kate. If John was Phyllis's father, she was Phyllis's grandmother
+1 NOTE She married Patrick Rourke, from the same townland, in Moynalty chapel on 17 June 1895
+1 NOTE Died suddenly at Carrickspringan on 30 June 1899, aged 33, the day after her daughter Kate was born. Bridget Briody was with her at the birth and at her death
+1 NOTE In 1911 John and Kate were being brought up in the townland by Peter Briody, their uncle
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic chapel, 17 June 1895 (registered in May 1896): Patrick Rourke, bachelor, farmer, son of Patrick Rourke, farmer, and Mary Anne Briody, daughter of Patrick Briody, farmer, both of Carrickspringan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10491/5820708.pdf
+1 SOUR
+2 TITL Civil birth entry: Kate Rourke, born 29 June 1899 at Carrickspringan to Patrick Rourke, farmer, and Mary Anne Briody, Bridget Briody present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1899/02031/1778547.pdf
+1 SOUR
+2 TITL Civil death entry: Mary Anne Rourke, farmer's wife, aged 33, died 30 June 1899 at Carrickspringan, Bridget Briody present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1899/05790/4637737.pdf
+1 FAMC @F1560@
+1 FAMS @F1557@
+0 @I3123@ INDI
+1 NAME Patrick /Briody/
+1 SEX M
+1 RESI
+2 PLAC Carrickspringan, Moynalty, Co. Meath (probably)
+1 NOTE A farmer, named in his daughter Mary Anne's marriage entry of 17 June 1895. She was living at Carrickspringan
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic chapel, 17 June 1895 (registered in May 1896): Patrick Rourke, bachelor, farmer, son of Patrick Rourke, farmer, and Mary Anne Briody, daughter of Patrick Briody, farmer, both of Carrickspringan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1896/10491/5820708.pdf
+1 FAMS @F1560@
+0 @I3124@ INDI
+1 NAME Margaret /Clarke/
+1 SEX F
+1 BIRT
+2 DATE BET 1874 AND 1881
+1 DEAT
+2 DATE 23 OCT 1966
+1 RESI
+2 PLAC Carrickspringan, then Billywood, Moynalty, Co. Meath
+1 NOTE Mother of Patrick, Thomas, Margaret and James, and probably of Ann. If the younger Patrick was Phyllis's father, she was Phyllis's grandmother
+1 NOTE A servant at Williamstown, near Kells, when she married Patrick Rourke there on 27 November 1903
+1 NOTE She was 30 in the 1911 census and 49 in 1926, and 92 when she died on 23 October 1966, so her birth year is not certain. Her daughter Margaret Fox was with her
+1 SOUR
+2 TITL Civil marriage entry, Kells Catholic chapel, 27 November 1903: Patrick Rourke, widower, farmer, of Moynalty, son of Patrick Rourke, farmer, and Margaret Clarke, servant, of Williamstown, Kells, daughter of Brien Clarke, labourer. Witnesses John Clarke and Elizabeth Lynch (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1903/10255/5732482.pdf
+1 SOUR
+2 TITL Civil birth entry: Patrick Rourke, born 14 December 1904 at Carrickspringan to Patrick Rourke, farmer, and Margaret Clarke (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1905/01796/1704800.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Civil death entry: Margaret Rourke, widow, aged 92, died 23 October 1966, her daughter Margaret Fox present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1966/04218/4079226.pdf
+1 SOUR
+2 TITL Find a Grave: Patrick Rourke, aged 84, of Billywood, late of Carrickspringan, buried at Moynalty, with his wife Margaret and his children linked (memorial 287203910)
+2 NOTE https://www.findagrave.com/memorial/287203910
+1 FAMC @F1561@
+1 FAMS @F1558@
+0 @I3125@ INDI
+1 NAME Brien /Clarke/
+1 SEX M
+1 RESI
+2 PLAC Williamstown, Kells, Co. Meath (probably)
+1 NOTE A labourer, named in his daughter Margaret's marriage entry of 27 November 1903. She was living at Williamstown, near Kells
+1 SOUR
+2 TITL Civil marriage entry, Kells Catholic chapel, 27 November 1903: Patrick Rourke, widower, farmer, of Moynalty, son of Patrick Rourke, farmer, and Margaret Clarke, servant, of Williamstown, Kells, daughter of Brien Clarke, labourer. Witnesses John Clarke and Elizabeth Lynch (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1903/10255/5732482.pdf
+1 FAMS @F1561@
+0 @I3126@ INDI
+1 NAME Mary /Rourke/
+1 SEX F
+1 BIRT
+2 DATE ABT 1896
+1 DEAT
+2 DATE 6 JAN 1979
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE With her widowed father in the 1901 census, aged 5
+1 NOTE She married James Moore. Died on 6 January 1979, aged 83, and is buried at Moynalty
+1 SOUR
+2 TITL Find a Grave: Mary Rourke Moore, died 6 January 1979 aged 83, wife of James Moore, buried at Moynalty (memorial 286561005)
+2 NOTE https://www.findagrave.com/memorial/286561005
+1 FAMC @F1557@
+0 @I3127@ INDI
+1 NAME John /Rourke/
+1 SEX M
+1 BIRT
+2 DATE ABT 1898
+1 DEAT
+2 DATE 3 JAN 1974
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE A farmer at Carrickspringan. His mother died when he was a small boy, and in 1911 he was 12 and living with his uncle Peter Briody in the same townland
+1 NOTE He married Margaret Ball of Billywood in Moynalty church on 10 January 1927. The entry gives his age as 29. She died in 1936
+1 NOTE He could be Phyllis's father: he was married, living in her part of the parish, in the year she was born. His brother Patrick fits as well
+1 NOTE Died on 3 January 1974 and is buried at Moynalty
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic church, 10 January 1927: John Rourke, 29, farmer, of Carrickspringan, son of Patrick Rourke, farmer, and Margaret Ball, 24, of Billywood, daughter of Thomas Ball, labourer (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1927/09095/5290012.pdf
+1 SOUR
+2 TITL Find a Grave: John Rourke, died 3 January 1974, and his wife Margaret Ball, died 28 November 1936 aged 35, buried at Moynalty (memorial 287685039)
+2 NOTE https://www.findagrave.com/memorial/287685039
+1 FAMC @F1557@
+1 FAMS @F1562@
+0 @I3128@ INDI
+1 NAME Margaret /Ball/
+1 SEX F
+1 BIRT
+2 DATE ABT 1902
+1 DEAT
+2 DATE 28 NOV 1936
+1 RESI
+2 PLAC Billywood and Carrickspringan, Moynalty, Co. Meath
+1 NOTE Daughter of Thomas Ball, a labourer, of Billywood. She was 24 when she married John Rourke on 10 January 1927
+1 NOTE Died on 28 November 1936, aged 35, and is buried at Moynalty
+1 NOTE If John was Phyllis's father, she was very probably her mother
+1 SOUR
+2 TITL Civil marriage entry, Moynalty Catholic church, 10 January 1927: John Rourke, 29, farmer, of Carrickspringan, son of Patrick Rourke, farmer, and Margaret Ball, 24, of Billywood, daughter of Thomas Ball, labourer (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1927/09095/5290012.pdf
+1 SOUR
+2 TITL Find a Grave: John Rourke, died 3 January 1974, and his wife Margaret Ball, died 28 November 1936 aged 35, buried at Moynalty (memorial 287685039)
+2 NOTE https://www.findagrave.com/memorial/287685039
+1 FAMS @F1562@
+0 @I3129@ INDI
+1 NAME Kate /Rourke/
+1 SEX F
+1 BIRT
+2 DATE 29 JUN 1899
+1 DEAT
+2 DATE 13 AUG 1978
+1 RESI
+2 PLAC Carrickspringan and Shancarnan, Moynalty, Co. Meath
+1 NOTE Her mother died the day after she was born. In 1911 she was with her brother John at their uncle Peter Briody's
+1 NOTE She married Bernard Tyrrell, and gave the details when her father died in 1952
+1 SOUR
+2 TITL Civil birth entry: Kate Rourke, born 29 June 1899 at Carrickspringan to Patrick Rourke, farmer, and Mary Anne Briody, Bridget Briody present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1899/02031/1778547.pdf
+1 SOUR
+2 TITL Civil death entry: Mary Anne Rourke, farmer's wife, aged 33, died 30 June 1899 at Carrickspringan, Bridget Briody present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1899/05790/4637737.pdf
+1 SOUR
+2 TITL Civil death entry: Patrick Rourke, farmer, married, aged 78, died 18 December 1952 at Billywood, his daughter Kate Tyrrell the informant (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1953/04474/4173407.pdf
+1 SOUR
+2 TITL Find a Grave: Catherine "Kate" Rourke Tyrrell, 29 June 1899 to 13 August 1978, wife of Bernard Tyrrell, buried at Moynalty (memorial 286608985)
+2 NOTE https://www.findagrave.com/memorial/286608985
+1 FAMC @F1557@
+0 @I3130@ INDI
+1 NAME Patrick /O'Rourke/
+1 SEX M
+1 BIRT
+2 DATE 14 DEC 1904
+1 DEAT
+2 DATE 14 DEC 1983
+1 RESI
+2 PLAC Carrickspringan, then Clooney, Castletown, Co. Meath
+1 NOTE Born at Carrickspringan on 14 December 1904, and still at home there in the 1926 census
+1 NOTE He married Mary Anne Smyth of Robertstown in Kilbeg church on 10 February 1930. He was a labourer, and the entry gives his age as 26, a year too many
+1 NOTE He could be Phyllis's father: a first child of this marriage would have been born just when she was. His half-brother John fits as well
+1 NOTE Buried at Moynalty. His memorial page gives his home as Clooney, Castletown, and says he died on 14 December 1983, his 79th birthday
+1 SOUR
+2 TITL Civil birth entry: Patrick Rourke, born 14 December 1904 at Carrickspringan to Patrick Rourke, farmer, and Margaret Clarke (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/birth_returns/births_1905/01796/1704800.pdf
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Civil marriage entry, Kilbeg Catholic church, 10 February 1930: Patrick Rourke, 26, labourer, of Moynalty, son of Patrick Rourke, farmer, and Mary Anne Smyth, 21, of Robertstown, daughter of Michael Smyth, labourer. Witnesses Sean MacMahon and Anna Carolan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1930/09035/5269264.pdf
+1 SOUR
+2 TITL Find a Grave: Patrick O'Rourke of Clooney, Castletown, 14 December 1904 to 14 December 1983, and his wife Mary Smyth, died 29 October 1989 aged 80, buried at Moynalty (memorial 287031202)
+2 NOTE https://www.findagrave.com/memorial/287031202
+1 FAMC @F1558@
+1 FAMS @F1563@
+0 @I3131@ INDI
+1 NAME Mary Anne /Smyth/
+1 SEX F
+1 BIRT
+2 DATE ABT 1909
+1 DEAT
+2 DATE 29 OCT 1989
+1 RESI
+2 PLAC Robertstown, then Clooney, Castletown, Co. Meath
+1 NOTE Daughter of Michael Smyth, a labourer, of Robertstown. She was 21 when she married Patrick on 10 February 1930
+1 NOTE Died on 29 October 1989, aged 80, and is buried at Moynalty
+1 NOTE If Patrick was Phyllis's father, she was very probably her mother
+1 SOUR
+2 TITL Civil marriage entry, Kilbeg Catholic church, 10 February 1930: Patrick Rourke, 26, labourer, of Moynalty, son of Patrick Rourke, farmer, and Mary Anne Smyth, 21, of Robertstown, daughter of Michael Smyth, labourer. Witnesses Sean MacMahon and Anna Carolan (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1930/09035/5269264.pdf
+1 SOUR
+2 TITL Find a Grave: Patrick O'Rourke of Clooney, Castletown, 14 December 1904 to 14 December 1983, and his wife Mary Smyth, died 29 October 1989 aged 80, buried at Moynalty (memorial 287031202)
+2 NOTE https://www.findagrave.com/memorial/287031202
+1 FAMS @F1563@
+0 @I3132@ INDI
+1 NAME Thomas /Rourke/
+1 SEX M
+1 BIRT
+2 DATE 1 SEP 1906
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE At home at Carrickspringan in 1911, aged 4, and in 1926, aged 19
+1 SOUR
+2 TITL Civil birth index, Kells district: Thomas Rourke, 1 September 1906, and Margaret Rourke, 7 November 1908, mother's surname Clarke (index)
+2 NOTE https://www.irishgenealogy.ie/
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 FAMC @F1558@
+0 @I3133@ INDI
+1 NAME Margaret /Rourke/
+1 SEX F
+1 BIRT
+2 DATE 7 NOV 1908
+1 DEAT
+2 DATE 31 JUL 1992
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE At home at Carrickspringan in 1911 and 1926. Her memorial page gives 1905 as her birth year, but the birth index and both censuses fit 1908
+1 NOTE She married Joseph Fox in 1943, and was with her mother when she died in 1966
+1 SOUR
+2 TITL Civil birth index, Kells district: Thomas Rourke, 1 September 1906, and Margaret Rourke, 7 November 1908, mother's surname Clarke (index)
+2 NOTE https://www.irishgenealogy.ie/
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 SOUR
+2 TITL Civil death entry: Margaret Rourke, widow, aged 92, died 23 October 1966, her daughter Margaret Fox present (register page read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1966/04218/4079226.pdf
+1 SOUR
+2 TITL Find a Grave: Margaret Rourke Fox, died 31 July 1992, wife of Joseph Fox, buried at Moynalty (memorial 287204168)
+2 NOTE https://www.findagrave.com/memorial/287204168
+1 FAMC @F1558@
+0 @I3134@ INDI
+1 NAME James /Rourke/
+1 SEX M
+1 BIRT
+2 DATE ABT 1914
+1 RESI
+2 PLAC Carrickspringan, Newcastle, Moynalty, Co. Meath
+1 NOTE At home at Carrickspringan in the 1926 census, aged 12
+1 SOUR
+2 TITL Census of Ireland 1926, Carrickspringan, Newcastle division, Co. Meath: Patrick Rourke, 55, his wife Maggie and children Patrick, Thomas, James and Maggie (index)
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/
+1 FAMC @F1558@
+0 @I3135@ INDI
+1 NAME Ann /Rourke/
+1 SEX F
+1 DEAT
+2 DATE 15 FEB 1977
+1 RESI
+2 PLAC Moynalty, Co. Meath; United States
+1 NOTE Not yet proved
+1 NOTE Remembered at Moynalty with her parents. Died on 15 February 1977 and was buried in the United States
+1 NOTE She is not with the family in any census found so far, so her place in it rests on the memorial alone
+1 SOUR
+2 TITL Find a Grave: Ann Rourke O'Kane, died 15 February 1977 and buried in the United States, remembered at Moynalty (memorial 287203986)
+2 NOTE https://www.findagrave.com/memorial/287203986
+1 SOUR
+2 TITL Find a Grave: Patrick Rourke, aged 84, of Billywood, late of Carrickspringan, buried at Moynalty, with his wife Margaret and his children linked (memorial 287203910)
+2 NOTE https://www.findagrave.com/memorial/287203910
+1 FAMC @F1558@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -51860,4 +52203,51 @@
 1 HUSB @I3117@
 1 WIFE @I3118@
 1 CHIL @I1368@
+0 @F1555@ FAM
+1 HUSB @I3119@
+1 CHIL @I2644@
+0 @F1556@ FAM
+1 HUSB @I3121@
+1 CHIL @I3120@
+0 @F1557@ FAM
+1 HUSB @I3120@
+1 WIFE @I3122@
+1 CHIL @I3126@
+1 CHIL @I3127@
+1 CHIL @I3129@
+1 MARR
+2 DATE 17 JUN 1895
+2 PLAC Moynalty, Co. Meath
+0 @F1558@ FAM
+1 HUSB @I3120@
+1 WIFE @I3124@
+1 CHIL @I3130@
+1 CHIL @I3132@
+1 CHIL @I3133@
+1 CHIL @I3134@
+1 CHIL @I3135@
+1 MARR
+2 DATE 27 NOV 1903
+2 PLAC Kells, Co. Meath
+0 @F1559@ FAM
+1 HUSB @I3120@
+1 CHIL @I3119@
+0 @F1560@ FAM
+1 HUSB @I3123@
+1 CHIL @I3122@
+0 @F1561@ FAM
+1 HUSB @I3125@
+1 CHIL @I3124@
+0 @F1562@ FAM
+1 HUSB @I3127@
+1 WIFE @I3128@
+1 MARR
+2 DATE 10 JAN 1927
+2 PLAC Moynalty, Co. Meath
+0 @F1563@ FAM
+1 HUSB @I3130@
+1 WIFE @I3131@
+1 MARR
+2 DATE 10 FEB 1930
+2 PLAC Kilbeg, Co. Meath
 0 TRLR
