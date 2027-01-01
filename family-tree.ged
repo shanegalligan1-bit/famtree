@@ -20706,6 +20706,7 @@
 1 NOTE Listed in the family home at Inchantotane in the 1926 census
 1 NOTE Birth year worked back from the census age; the civil birth record will fix it
 1 NOTE She died before May 2000: Seán's obituary names Molly as the one sister who had gone before him
+1 NOTE Bridie's notice of 2010 calls her Mary, so Mollie is the pet form of Mary
 1 SOUR
 2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
@@ -20738,6 +20739,7 @@
 1 NOTE Listed in the family home at Inchantotane in the 1926 census
 1 NOTE Birth year worked back from the census age; the civil birth record will fix it
 1 NOTE She married a Mahony and stayed in Ireland. Seán's obituary of May 2000 lists among his survivors his sister Nora Mohoney of Ireland, the spelling being the Oregon paper's
+1 NOTE She died between May 2000 and June 2010: her sister Bridie's notice of June 2010 names Hannora among the brothers and sisters already gone
 1 SOUR
 2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
@@ -20746,22 +20748,32 @@
 2 NOTE https://www.findagrave.com/memorial/38320411/john-_sean_-shine
 1 FAMC @F811@
 0 @I1551@ INDI
-1 NAME Bridie /Shine/
+1 NAME Bridie Shine /Kiely/
 1 SEX F
 1 BIRT
-2 DATE ABT 1920
+2 DATE 12 JUN 1919
 2 PLAC Inchantotane, Newmarket, Co. Cork
-1 NOTE Listed in the family home at Inchantotane in the 1926 census, birthplace given as Carlow — 100 miles from the farm, and unexplained; her civil birth record (c.1919–21) will say where and why
-1 NOTE Birth year worked back from the census age; the civil birth record will fix it
-1 NOTE She followed her brother Seán to Oregon and married a Kiely. His obituary of May 2000 lists among his survivors his sister Bridie Kiely of Lakeview, the town where the Verlings had settled two generations before
-1 NOTE Four Kielys carried Seán's coffin in 2000, James, John, Richard and Tom, alongside two Verling cousins. They are very probably Bridie's own sons, and so Kelley's first cousins once removed, but the obituary does not say so
+1 DEAT
+2 DATE 6 JUN 2010
+2 PLAC Lakeview, Lake County, Oregon
+1 NOTE Listed in the family home at Inchantotane in the 1926 census, birthplace given as Carlow — 100 miles from the farm, and unexplained
+1 NOTE Her own obituary gives her birth as 12 June 1919 at Inchantotane, the fifth child of Jack Patsy Shine and Hannah McCarthy, which fits the age of 6 the census gave her
+1 NOTE She stayed on the farm until she met Richard “Dick” Kiely, who was over from Oregon on a visit to Ireland. They married in Newmarket church on 19 February 1952, crossed on the S.S. America and went on by train across the country to Plush, in the high desert of Lake County
+1 NOTE Nine children came in the next eleven years. She took United States citizenship in 1972, and the obituary adds that in the same year she got her driving licence and started wearing trousers
+1 NOTE Her children remembered falling asleep to her playing the piano, and the notice dwells on her storytelling and her turn of phrase
+1 NOTE She died at her Lakeview home on 6 June 2010, aged 90, in the house she had lived in for more than fifty years, and is buried in the family plot at Sunset Park Cemetery
+1 NOTE Her notice also closes the rest of her generation. By 2010 she had outlived every one of her brothers and sisters: Paddy, Tom, Billy, Humphrey and John, and her sisters Mary and Hannora
 1 SOUR
 2 TITL 1926 census, Inchatotane [sic], Clonfert East DED, Co. Cork — John S. Shine 57 (head), Hannah 34, Humphrey 12, Mollie 11, Patrick 10, Norah 9, William 8, Bridie 6 (birthplace given as Carlow), Sean 5, Thomas 4; James Shine 55, single. Ages 
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname=Shine&county=Cork&townland=Inchatotane
 1 SOUR
 2 TITL Find a Grave memorial 38320411, John “Sean” Shine (1920–2000), Adel Cemetery — with his Lake County Examiner obituary
 2 NOTE https://www.findagrave.com/memorial/38320411/john-_sean_-shine
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
 1 FAMC @F811@
+1 FAMS @F1564@
 0 @I1552@ INDI
 1 NAME Thomas /Shine/
 1 SEX M
@@ -45915,6 +45927,123 @@
 2 TITL Find a Grave: Patrick Rourke, aged 84, of Billywood, late of Carrickspringan, buried at Moynalty, with his wife Margaret and his children linked (memorial 287203910)
 2 NOTE https://www.findagrave.com/memorial/287203910
 1 FAMC @F1558@
+0 @I3136@ INDI
+1 NAME Richard “Dick” O'Connell Patrick /Kiely/
+1 SEX M
+1 BIRT
+2 DATE 1920
+2 PLAC Lake County, Oregon
+1 DEAT
+2 DATE 1997
+1 NOTE He was visiting Ireland when he met Bridie Shine of Inchantotane, and they married in Newmarket church on 19 February 1952
+1 NOTE The couple settled at Plush and then at Lakeview, where they raised nine children
+1 NOTE Buried in the family plot at Sunset Park Cemetery, Lakeview
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMS @F1564@
+0 @I3137@ INDI
+1 NAME Marie Kathleen /Kiely/
+1 SEX F
+1 BIRT
+2 DATE 1955
+2 PLAC Lakeview, Oregon
+1 DEAT
+2 DATE 1977
+1 NOTE One of the nine, and the only one her mother outlived
+1 NOTE Buried at Sunset Park Cemetery, Lakeview
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3138@ INDI
+1 NAME James P. /Kiely/
+1 SEX M
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving son in his mother Bridie’s notice; he carried his uncle Seán’s coffin as well
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3139@ INDI
+1 NAME Richard /Kiely/
+1 SEX M
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving son in his mother Bridie’s notice; he carried his uncle Seán’s coffin as well
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3140@ INDI
+1 NAME Tom /Kiely/
+1 SEX M
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving son in his mother Bridie’s notice; he carried his uncle Seán’s coffin as well
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3141@ INDI
+1 NAME John /Kiely/
+1 SEX M
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving son in his mother Bridie’s notice, with his wife Theresa; he carried his uncle Seán’s coffin as well
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3142@ INDI
+1 NAME Neil /Kiely/
+1 SEX M
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving son in his mother Bridie’s notice, with his wife Sarah
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3143@ INDI
+1 NAME Angela /Kiely/
+1 SEX F
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving daughter in her mother Bridie’s notice; her husband Jim Hunt had died before her mother
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3144@ INDI
+1 NAME Theresa /Kiely/
+1 SEX F
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving daughter in her mother Bridie’s notice, with her husband Scott
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
+0 @I3145@ INDI
+1 NAME Breda /Kiely-Gallagher/
+1 SEX F
+1 BIRT
+2 PLAC Lakeview, Oregon
+1 NOTE Living — details held by the family
+1 NOTE A surviving daughter in her mother Bridie’s notice, with her husband Patrick
+1 SOUR
+2 TITL Find a Grave memorial 53873244, Bridie Shine Kiely (1919–2010), Sunset Park Cemetery, Lakeview — with her Lake County Examiner obituary
+2 NOTE https://www.findagrave.com/memorial/53873244/bridie-kiely
+1 FAMC @F1564@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -52294,4 +52423,16 @@
 1 MARR
 2 DATE 10 FEB 1930
 2 PLAC Kilbeg, Co. Meath
+0 @F1564@ FAM
+1 HUSB @I3136@
+1 WIFE @I1551@
+1 CHIL @I3137@
+1 CHIL @I3138@
+1 CHIL @I3139@
+1 CHIL @I3140@
+1 CHIL @I3141@
+1 CHIL @I3142@
+1 CHIL @I3143@
+1 CHIL @I3144@
+1 CHIL @I3145@
 0 TRLR
