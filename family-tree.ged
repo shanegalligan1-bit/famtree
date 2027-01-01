@@ -15345,10 +15345,14 @@
 2 DATE 1 OCT 1864
 2 PLAC Glencarney, Newmarket, Co. Cork
 1 NOTE Born 1 October 1864 at Glencarney to Patrick Shine, labourer, and Margaret formerly McAuliffe. The first of their children to be registered; civil registration began that year
-1 NOTE Likely this family: the parents' names match, but the townland differs from the later births
+1 NOTE The townland differs from the later births, but the baptism the next day at Newmarket, to parents of the same names, settles it
+1 NOTE The church record of his baptism has now been found: Daniel Shine, baptised at Newmarket on 2 October 1864, son of Patrick Shine and Margaret McAuliffe. That is the day after the civil birth at Glencarney, which makes the two the same child and puts this family beyond reasonable doubt
 1 SOUR
 2 TITL Civil birth: Daniel Shine, 1 Oct 1864, Glencarney (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-7825277
+1 SOUR
+2 TITL Ireland, Catholic Parish Registers: baptism of Daniel Shine at Newmarket, 2 October 1864, son of Patrick Shine and Margaret McAuliffe (index)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Shine&q.fatherGivenName=Patrick&q.motherSurname=McAuliffe&q.birthLikeDate.from=1858&q.birthLikeDate.to=1868&q.birthLikePlace=Cork%2C%20Ireland
 1 FAMC @F739@
 0 @I1304@ INDI
 1 NAME Timothy /Shine/
@@ -16046,12 +16050,16 @@
 1 NOTE Amber because the baptism gives no townland
 1 NOTE Her husband died a widower in 1892, so she died before him
 1 NOTE A second baptism in the parish may be hers. Mary, daughter of John Bennett and 'Mary' Noonan, was baptised at Newmarket on 5 March 1849 (index). The first name differs, so it is a clue and not proof
+1 NOTE Her marriage cannot be looked for at Meelin: the Rock and Meelin registers begin with baptisms on 17 March 1866 and marriages on 14 April 1866, more than twenty years after she would have married
 1 SOUR
 2 TITL Church baptism record: Honora Bennett, 27 May 1851, Newmarket; father John Bennett, mother Honora Nunan; sponsors William Bennett and Margaret McMahon (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
 1 SOUR
 2 TITL Catholic baptism index, Newmarket, Co. Cork, 5 March 1849: Mary, daughter of John Bennett and Mary Noonan
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39W-NKTX
+1 SOUR
+2 TITL National Library of Ireland, Rock and Meelin parish: the registers begin with baptisms on 17 March 1866 and marriages on 14 April 1866. Nothing earlier survives
+2 NOTE https://registers.nli.ie/parishes/0092
 1 FAMS @F813@
 0 @I1349@ INDI
 1 NAME Johanna /Brown/
@@ -20865,6 +20873,10 @@
 1 NOTE His death is probably found: Patrick Shine, farmer, widower, died at Inchantotane on 29 March 1889 aged 90. The informant was his son Humphrey, and this couple baptised a Humphrey in November 1846
 1 NOTE He was still living in February 1878, when his son Humphrey married Johannah McCarthy of Rowel
 1 NOTE No longer shown as Patsy's father. Daniel Shine and Johanna Galvin, also of Inchantotane, fit Patsy's age far better, so this link is only possible
+1 NOTE His marriage has now been looked for properly, and it is very probably lost. It was not a civil marriage: all 35 Shine marriages registered in the Kanturk district between 1864 and 1875 were listed and none is a Shine to a McAuliffe. It must therefore be 1863 or earlier, which fits the baptism of their eldest, Daniel, at Newmarket on 2 October 1864
+1 NOTE The Newmarket marriage register was read for the likely months and does not hold it: February 1863 has only two marriages in the whole parish, Jeremiah Sullivan to Anne Fidde and Cornelius Curtin to Mary Curtin, and January and February 1864 hold none of the name either
+1 NOTE The family's own chapel was at Meelin, where his brother Humphrey married in 1878 and his son Patrick in 1868, but the Rock and Meelin registers begin only on 14 April 1866. If the wedding was there, the page is gone
+1 NOTE The one Shine and McAuliffe marriage indexed anywhere in the Irish Catholic registers is Patrick Shine and Biddy McAuliffe at Newmarket on 19 February 1840, a generation too early to be his
 1 SOUR
 2 TITL Clonfert graveyard: Margaret Shine alias Sullivan headstone (Historic Graves, CO-CLFT-0505)
 2 NOTE https://historicgraves.com/clonfert/co-clft-0505/grave
@@ -20886,6 +20898,18 @@
 1 SOUR
 2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
 2 NOTE https://registers.nli.ie/pages/vtls000634910_015
+1 SOUR
+2 TITL irishgenealogy.ie, civil index: all 35 Shine marriages registered in the Kanturk district between 1864 and 1875, listed in full
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Shine&location=kanturk&yearStart=1864&yearEnd=1875&event-marriage=1&per_page=100
+1 SOUR
+2 TITL National Library of Ireland, Newmarket parish, microfilm 05011/01: the Catholic marriage register, 10 January 1822 to 16 September 1865. Pages 79 and 80 read as images for February 1863 and January to February 1864
+2 NOTE https://registers.nli.ie/registers/vtls000634911
+1 SOUR
+2 TITL National Library of Ireland, Rock and Meelin parish: the registers begin with baptisms on 17 March 1866 and marriages on 14 April 1866. Nothing earlier survives
+2 NOTE https://registers.nli.ie/parishes/0092
+1 SOUR
+2 TITL Ireland, Catholic Parish Registers: baptism of Daniel Shine at Newmarket, 2 October 1864, son of Patrick Shine and Margaret McAuliffe (index)
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Shine&q.fatherGivenName=Patrick&q.motherSurname=McAuliffe&q.birthLikeDate.from=1858&q.birthLikeDate.to=1868&q.birthLikePlace=Cork%2C%20Ireland
 1 FAMS @F815@
 1 FAMC @F817@
 0 @I1562@ INDI
@@ -36885,6 +36909,7 @@
 1 NOTE No record names Patsy's parents, and the 1828 entry gives no townland, so this is probable and not proved
 1 NOTE A Daniel Shine from Newmarket, a labourer of 84, died in Kanturk Workhouse on 11 October 1884. He is only possibly this man
 1 NOTE Two more sons are in the Newmarket register: Denis in December 1831 and Timothy in September 1840 (index). Patsy also named a son Timothy
+1 NOTE The route through Patsy's own marriage is now closed: the wedding was before civil registration, it is not in the Newmarket register for the likely months, and the Rock and Meelin register begins only in 1866
 1 SOUR
 2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
 2 NOTE https://registers.nli.ie/pages/vtls000634910_015
@@ -36894,6 +36919,12 @@
 1 SOUR
 2 TITL Catholic baptism index, Newmarket, Co. Cork, 27 September 1840: Timothy, son of Daniel Shine and Johanna Galvin
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39H-YSJ1
+1 SOUR
+2 TITL National Library of Ireland, Newmarket parish, microfilm 05011/01: the Catholic marriage register, 10 January 1822 to 16 September 1865. Pages 79 and 80 read as images for February 1863 and January to February 1864
+2 NOTE https://registers.nli.ie/registers/vtls000634911
+1 SOUR
+2 TITL National Library of Ireland, Rock and Meelin parish: the registers begin with baptisms on 17 March 1866 and marriages on 14 April 1866. Nothing earlier survives
+2 NOTE https://registers.nli.ie/parishes/0092
 1 FAMS @F1448@
 0 @I2603@ INDI
 1 NAME Johanna /Galvin/
@@ -36903,6 +36934,7 @@
 1 NOTE Probably Patsy Shine's mother. The Newmarket register names her with Daniel Shine at the baptisms of Johanna in June 1823 and Patt on 29 June 1828
 1 NOTE No record names her as Patsy's mother
 1 NOTE She is called Julia Galvin at Denis's baptism in 1831 and Johanna at Timothy's in 1840. The two names were often used for one woman
+1 NOTE The route through her son Patsy's marriage is now closed: it was before civil registration, it is not in the Newmarket register for the likely months, and the Rock and Meelin register begins only in 1866
 1 SOUR
 2 TITL Newmarket RC parish register, National Library of Ireland microfilm 05010/04, image 15: baptism of Johanna, daughter of Daniel Shine and Johanna Galvin, June 1823, of Inchantotane (image read)
 2 NOTE https://registers.nli.ie/pages/vtls000634910_015
@@ -36912,6 +36944,9 @@
 1 SOUR
 2 TITL Catholic baptism index, Newmarket, Co. Cork, 27 September 1840: Timothy, son of Daniel Shine and Johanna Galvin
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:X39H-YSJ1
+1 SOUR
+2 TITL National Library of Ireland, Rock and Meelin parish: the registers begin with baptisms on 17 March 1866 and marriages on 14 April 1866. Nothing earlier survives
+2 NOTE https://registers.nli.ie/parishes/0092
 1 FAMS @F1448@
 0 @I2604@ INDI
 1 NAME Thomas /Hopkins/
