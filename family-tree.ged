@@ -15572,6 +15572,7 @@
 1 NOTE Her death was searched for again and not found: no Reilly woman aged 25 or over died at Shankill between 1884 and 1901 in the index. She may have died in Cavan infirmary or workhouse, which would be entered under a different district
 1 NOTE The family has confirmed that Gretta was Rose Reilly's daughter, so every step from Shane to her is now settled
 1 NOTE Her own baptism cannot be found, and that is now a firm negative rather than a gap in the searching. The indexed Catholic registers of the whole of Ireland hold no baptism of a Margaret Conaty, and none of a Margaret Connerty, anywhere between 1838 and 1858, which covers every year she could have been born. Where she was christened has to be reached some other way
+1 NOTE Her wedding was never registered with the state, so the church register is the only record of it. Every Conaty or Connerty marriage registered in Co. Cavan in 1872 and 1873 was listed, and every Reilly marriage registered in the county in 1872, and the marriage of 27 September is in neither
 1 SOUR
 2 TITL Civil birth: Margaret Reilly, 24 Jan 1881, Shankill; father Patrick Reilly, farmer; mother Margaret formerly Connerty (register image read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cibi-8923342
@@ -15593,6 +15594,12 @@
 1 SOUR
 2 TITL FamilySearch index of the Irish Catholic parish registers, 1740-1900, searched for Margaret Conaty and Margaret Connerty, baptisms 1838 to 1858
 2 NOTE https://www.familysearch.org/en/search/record/results?q.givenName=Margaret&q.surname=Conaty&q.birthLikeDate.from=1838&q.birthLikeDate.to=1858&f.collectionId=2820100
+1 SOUR
+2 TITL Every Conaty or Connerty marriage registered in Co. Cavan in 1872 and 1873, eight in all, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&lastname=Connerty&location=Co.+Cavan&yearStart=1872&yearEnd=1873&per_page=100
+1 SOUR
+2 TITL Every Reilly marriage registered in Co. Cavan in 1872, eighty-nine in all, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&lastname=Reilly&location=Co.+Cavan&yearStart=1872&yearEnd=1872&per_page=100
 1 FAMS @F21@
 1 FAMC @F741@
 0 @I1311@ INDI
@@ -15643,6 +15650,9 @@
 1 NOTE The other Philip in Griffith's, at Clarebane in Kilmore, cannot be tested through the death register at all: no Philip Conaty death anywhere in Co. Cavan is entered from that townland
 1 NOTE Every Philip Conaty death registered in Co. Cavan was listed, thirteen entries in all, and only four belong to a man old enough to have fathered a daughter about 1850: Coolkill in 1877 at 61, the Cavan workhouse in 1871 at 64, Granard in 1870 at 84, and one in 1910 at 77
 1 NOTE One of those four is a real lead. On 23 June 1871, fifteen months before Margaret married in Cavan parish, a Phillip Conerty, married, 64, a labourer, died in the Cavan Union Workhouse of laryngitis; the register spells the name Conerty, the Griffith's spelling, and the informant was Ralph Mulligan, the workhouse's chief resident officer. He would have been born about 1807. A workhouse entry gives no townland, so nothing places him at Shankill, and nothing rules him out either. It is the closest thing to a candidate this search has turned up
+1 NOTE Two ways of testing the workhouse man have now been tried, and both are shut. The first was the civil entry of his daughter's wedding, which would have given his occupation and, as these entries often do, said whether the father was already dead. There is no such entry. All eight Conaty and Connerty marriages registered in Co. Cavan in 1872 and 1873 were listed and not one is to a Reilly, and all eighty-nine Reilly marriages registered in the county in 1872 were listed, of which five fall in September and none on the 27th. The wedding was never registered with the state at all, which was common enough in the first years after civil registration began
+1 NOTE The second was the workhouse's own books, and they do not survive for that year. Cavan Union's records are in Cavan County Archives as BG60. Of the series that name people one by one there is a single indoor admission and discharge book, 23 November 1881 to 9 May 1884, and no indoor register of inmates or workhouse death register at all. The board of guardians' minute books do run through 1871, but they record the union's business rather than its inmates, and they exist only on paper in Cavan
+1 NOTE So the Phillip Conerty who died in the workhouse can be neither proved nor ruled out, and this particular question is now closed rather than open. One small thing tells against him: the entry calls him married, and no Conaty widow and no Conaty household has ever turned up at Shankill in any record read
 1 SOUR
 2 TITL Church marriage record: Patrick Reilly and Margaret Conaty, both of Shankhill, 27 Sep 1872, Cavan parish; fathers John Reilly and Philip Conaty; witnesses Eugene McKenna and Susan Fleming (RootsIreland transcript, read by Shane)
 2 NOTE https://www.rootsireland.ie/
@@ -15679,6 +15689,15 @@
 1 SOUR
 2 TITL Civil death register, Cavan district and union, 23 June 1871, entry 196: Phillip Conerty, 64, labourer, in the Cavan Union Workhouse (register page read)
 2 NOTE https://www.irishgenealogy.ie/view/?record_id=cide-7238594
+1 SOUR
+2 TITL Every Conaty or Connerty marriage registered in Co. Cavan in 1872 and 1873, eight in all, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&lastname=Connerty&location=Co.+Cavan&yearStart=1872&yearEnd=1873&per_page=100
+1 SOUR
+2 TITL Every Reilly marriage registered in Co. Cavan in 1872, eighty-nine in all, listed in the free irishgenealogy.ie index
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&lastname=Reilly&location=Co.+Cavan&yearStart=1872&yearEnd=1872&per_page=100
+1 SOUR
+2 TITL Cavan County Archives, descriptive list of the Poor Law Union records: Cavan Union is BG60, with minute books from 1843 and a single indoor admission and discharge book, 23 November 1881 to 9 May 1884
+2 NOTE https://www.cavanlibrary.ie/cavan-history/archives-department/collections/the-poor-law-unions/poor-law-unions.pdf
 1 FAMS @F741@
 0 @I1313@ INDI
 1 NAME Catherine /Reilly/
