@@ -20443,8 +20443,16 @@
 1 NAME Stephen /McCormack/
 1 SEX M
 1 NOTE Living — details held by the family
+1 NOTE Married to Fiona Edgar
 1 FAMC @F803@
 1 FAMS @F804@
+1 FAMS @F1554@
+0 @I3116@ INDI
+1 NAME Fiona /Edgar/
+1 SEX F
+1 NOTE Living — details held by the family
+1 NOTE Married to Stephen McCormack, from a note by his father Brendan
+1 FAMS @F1554@
 0 @I1523@ INDI
 1 NAME Fiona /McCormack/
 1 SEX F
@@ -51802,4 +51810,7 @@
 1 WIFE @I3100@
 1 CHIL @I3101@
 1 CHIL @I3106@
+0 @F1554@ FAM
+1 HUSB @I1522@
+1 WIFE @I3116@
 0 TRLR
