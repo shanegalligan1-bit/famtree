@@ -46978,6 +46978,7 @@
 1 SOUR
 2 TITL Greek Catholic church books of Czystopady and Ratyszcze, 1835-1862 with gaps: copies in the Central State Historical Archives of Ukraine in Lviv, 201/4a/4781 and 4782, filmed by FamilySearch (image group 004933358, images 300-571; free, sig
 2 NOTE https://www.familysearch.org/en/search/catalog/1505909
+1 FAMS @F1599@
 0 @I3181@ INDI
 1 NAME Mikolaj /Gregus/
 1 SEX M
@@ -46992,6 +46993,7 @@
 1 SOUR
 2 TITL Families who settled in Bosnia, with their places of origin, entry 305: Gregus, from Czystopady near Brody in the Lwów region, settled at Mujlovac and Prnjavor. Compiled by descendants of settlers who later moved to Poland; it gives no firs
 2 NOTE https://reemigrancizbosni.pl/wp-content/uploads/2013/02/lista.pdf
+1 FAMC @F1599@
 0 @I3182@ INDI
 1 NAME Andrija /Gregus/
 1 SEX M
@@ -47062,6 +47064,7 @@
 1 SOUR
 2 TITL State Archive in Przemyśl, fonds 56/142, file 7777: the bishop's copies of the registers of the Greek Catholic parish of Mołodycz, 1784-1846. Read for this: baptisms, marriages and deaths of the village 1826-1830, and parts of 1834 and 1843
 2 NOTE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/18066095
+1 FAMS @F1600@
 0 @I3186@ INDI
 1 NAME Petrus /Winiarz/
 1 SEX M
@@ -47075,6 +47078,7 @@
 2 TITL State Archive in Przemyśl, fonds 56/142, file 7777: the bishop's copies of the registers of the Greek Catholic parish of Mołodycz, 1784-1846. Read for this: baptisms, marriages and deaths of the village 1826-1830, and parts of 1834 and 1843
 2 NOTE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/18066095
 1 FAMS @F1573@
+1 FAMC @F1600@
 0 @I3187@ INDI
 1 NAME Maria /Gawan/
 1 SEX F
@@ -47125,6 +47129,7 @@
 1 SOUR
 2 TITL Passenger list of the Kronprinzessin Cecilie, Bremen to New York, arrived 4 December 1907, line 29: Walko Wimiarz, 24, farm labourer, of Mołodycz, Galicia; father Constantin Wimiarz of the same place; bound for Plymouth, Pennsylvania (image
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:JXLV-7M6
+1 FAMS @F1601@
 0 @I3191@ INDI
 1 NAME Walko /Wimiarz/
 1 SEX M
@@ -47137,6 +47142,7 @@
 1 SOUR
 2 TITL Passenger list of the Kronprinzessin Cecilie, Bremen to New York, arrived 4 December 1907, line 29: Walko Wimiarz, 24, farm labourer, of Mołodycz, Galicia; father Constantin Wimiarz of the same place; bound for Plymouth, Pennsylvania (image
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:JXLV-7M6
+1 FAMC @F1601@
 0 @I3192@ INDI
 1 NAME Angélique /Winiarz/
 1 SEX F
@@ -54816,4 +54822,13 @@
 1 WIFE @I3275@
 1 CHIL @I3276@
 1 CHIL @I3277@
+0 @F1599@ FAM
+1 HUSB @I3180@
+1 CHIL @I3181@
+0 @F1600@ FAM
+1 HUSB @I3185@
+1 CHIL @I3186@
+0 @F1601@ FAM
+1 HUSB @I3190@
+1 CHIL @I3191@
 0 TRLR
