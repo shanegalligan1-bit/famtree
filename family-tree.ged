@@ -18165,6 +18165,8 @@
 1 NOTE Beside him at Tonyin in Griffith's Valuation is an Edward McEnroe, under the same landlord, Robert Burrowes. James named a son Edward in 1859, so the neighbour may be his brother or father
 1 NOTE A daughter, Margaret, is now found. Aged 23 and of Tonyin, daughter of James McEnroe, farmer, she married Andrew McConnell of Drumelton at Kill on 10 February 1878. The priest was a Fr Peter Donohoe (image read)
 1 NOTE More of the McEnroes of Tonyin are now in view. James McEnroe, 32, of Tonyin, who married Anne Maguire in January 1876, was the son of Edward McEnroe, by then dead: the neighbour of Griffith's Valuation. And a Bridget McEnroe of Tunnyin, 19, who married Pat Rudden in February 1872, named her father as Phil McEnroe. With James and Charles that makes four McEnroe fathers in one small townland, very probably close kin, but no record says how
+1 NOTE Griffith's Valuation, printed in 1857, puts him on plots 4, 5 and 6 at Tonyin and the other McEnroe father of the townland, Edward, on plots 6 and 7, both holding from Robert Burrowes. The two shared plot 6
+1 NOTE Edward McEnroe died at Tonyin on 7 October 1874, a widower of 72, so he was born about 1802 and was within five years of James. Nothing found yet says in words how the two were related (image read)
 1 SOUR
 2 TITL Kilsherdany RC parish register, National Library of Ireland microfilm 05342/03, page 173: baptism, 24 Jan 1859, townland Tunnyin (Tonyin): Edward, son of James McEnroe and Mary Donohoe; sponsors Charles McEnroe and Ann Caufield. Read from t
 2 NOTE https://registers.nli.ie/pages/vtls000634857_173
@@ -18216,6 +18218,9 @@
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 61, 8 February 1872: Pat Rudden of Cordoggin and Bridget McEnroe, 19, of Tunnyin, father Phil McEnroe, at Kill (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1872/11298/8144888.pdf
+1 SOUR
+2 TITL Civil death register, Cootehill union, Tullyvin district, Co. Cavan, 1874, entry 127: Edward McEnrue, widower, 72, farmer, died at Tonyin on 7 October 1874 of natural causes with no medical attendant; James McEnrue of Tonyin, present at the death, made his mark as informant; registered 22 October 1874 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1874/20642/7242161.pdf
 1 FAMS @F7@
 1 FAMC @F777@
 0 @I1442@ INDI
@@ -44364,12 +44369,27 @@
 1 NAME Edward /McEnroe/
 1 SEX M
 1 DEAT
-2 DATE BEF JAN 1876
+2 DATE 7 OCT 1874
+1 BIRT
+2 DATE ABT 1802
 1 NOTE Farmer of Tonyin, named as the father, and by then dead, when James McEnroe of Tonyin married Anne Maguire in January 1876 (image read)
 1 NOTE He and Mary Brady's father James held land in the same small townland, and James named a son Edward in 1859. They were probably brothers, but no record says so. The names of his parents here rest on that guess
+1 NOTE His own death record has now been found: Edward McEnrue, farmer, a widower of 72, died at Tonyin on 7 October 1874 of natural causes with no medical attendant. James McEnrue of Tonyin was present at the death and made his mark as the informant, and it was registered on 22 October 1874 (image read). That is the James who married Anne Maguire fifteen months later as the son of a dead Edward McEnroe, so the two records hold together
+1 NOTE An age of 72 in October 1874 puts his birth about 1802, five years before Mary Brady's father James, who farmed in the same townland and died there in 1887 aged 80. The two men were close in age and were neighbours for at least thirty years
+1 NOTE Griffith's Valuation, printed in 1857, has both of them at Tonyin holding from the one landlord, Robert Burrowes: James on plots 4, 5 and 6 and Edward on plots 6 and 7. They shared plot 6, which is the shape a family farm takes when it is divided between two men, though a valuation never says how people are related
+1 NOTE Two other ways of joining the houses have been tried and closed. The 1821 census does not survive for Kildrumsherdan, only for parishes in the south of the county, and the index of Kilsherdany baptisms holds only eighteen McEnroe entries, none of them an Edward or a James born between 1802 and 1810
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
+1 SOUR
+2 TITL Civil death register, Cootehill union, Tullyvin district, Co. Cavan, 1874, entry 127: Edward McEnrue, widower, 72, farmer, died at Tonyin on 7 October 1874 of natural causes with no medical attendant; James McEnrue of Tonyin, present at the death, made his mark as informant; registered 22 October 1874 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1874/20642/7242161.pdf
+1 SOUR
+2 TITL Griffith's Valuation of Kildrumsherdan parish, printed 1857: at Tonyin, James McEnroe on plots 4, 5 and 6 and Edward McEnroe on plots 6 and 7, both holding from Robert Burrowes
+2 NOTE https://griffiths.librariesireland.ie/search/name/results?surname=McEnroe&county=Cavan&parish=Kildrumsherdan
+1 SOUR
+2 TITL The surviving 1821 census returns for Co. Cavan, searched for the McEnroe name: they cover Castlerahan, Munterconnaught, Crosserlough, Kilbride, Ballymachugh and Annagelliff, and not Kildrumsherdan
+2 NOTE https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1821&surname__icontains=enro&county=Cavan&limit=200
 1 FAMC @F777@
 1 FAMS @F1548@
 0 @I3090@ INDI
@@ -44382,6 +44402,7 @@
 1 NOTE Married Anne Maguire of Gorteen at Corick on 27 January 1876, aged 32, son of Edward McEnroe, deceased (image read)
 1 NOTE Aged 69 at Tonyin in 1911, in the house beside Bernard McEnroe's, with his wife and three grown children, Eddie, Patrick and Bridget. They had ten children, of whom six were living (index)
 1 NOTE His wife was a widow by April 1926
+1 NOTE He was at his father's death at Tonyin on 7 October 1874 and reported it, making his mark on the register. That was fifteen months before his own marriage, where his father is named as dead (image read)
 1 SOUR
 2 TITL Civil marriage register, Tullyvin district, Cootehill, entry 49, 27 January 1876: James McEnroe, 32, of Tonyin, son of Edward McEnroe, deceased, and Anne Maguire of Gorteen, at Corick (image read)
 2 NOTE https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1876/11159/8088015.pdf
@@ -44391,6 +44412,9 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Tonyin, Co. Cavan, household Form A read from the image: Edward McEnroe, head, 45, farm labourer, born Tunnyin; Bridget, wife, 28, born Co. Monaghan; Anne, mother, 73, widow, born Gorteen; and four children, among them James, 3 years 4 months
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname__icontains=Enroe&county=Cavan&a_id=2639983
+1 SOUR
+2 TITL Civil death register, Cootehill union, Tullyvin district, Co. Cavan, 1874, entry 127: Edward McEnrue, widower, 72, farmer, died at Tonyin on 7 October 1874 of natural causes with no medical attendant; James McEnrue of Tonyin, present at the death, made his mark as informant; registered 22 October 1874 (image read)
+2 NOTE https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1874/20642/7242161.pdf
 1 FAMC @F1548@
 1 FAMS @F1549@
 0 @I3091@ INDI
