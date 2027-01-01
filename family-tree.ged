@@ -24743,7 +24743,7 @@
 2 DATE 14 APR 1776
 2 PLAC Madeley, Staffordshire, England
 1 DEAT
-2 DATE 1856
+2 DATE 20 APR 1854
 1 NOTE Places, from the shared tree and not yet checked: born at Madeley, Staffordshire, England; died at Staffordshire, England
 1 NOTE First taken from the FamilySearch shared family tree; the records that now support the link are described below
 1 NOTE Tree dates: 1786–1856
@@ -24753,6 +24753,7 @@
 1 NOTE At Madeley in 1851 with his wife Ann. He was born there about 1777, so he is very probably the Thomas baptised there on 14 April 1776, son of John Malpass (indexes)
 1 NOTE Eight children were baptised at Madeley between 1799 and 1821. The first came eight months after the marriage of 1798
 1 NOTE Proved as James's father by the baptism of 1821 and by the census of 1871, where Thomas's widow Ann is called James's mother
+1 NOTE His burial is found, and the shared tree's date is two years out. Thomas Malpass was buried at Madeley on 20 April 1854, his age given as 77, which is exactly the age of the man in the 1851 census there. The death was registered in the Newcastle-under-Lyme district, which covers Madeley, in the same year
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
@@ -24774,6 +24775,9 @@
 1 SOUR
 2 TITL 1871 census index, Madeley, Staffordshire: James Malpass, publican, with his mother Ann, 90, and brother George, 62
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:KDD8-2SR
+1 SOUR
+2 TITL England, Staffordshire, Church Records: the burial of Thomas Malpass at Madeley on 20 April 1854, his birth given as 1777
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Malpas~&q.givenName=Thomas&q.deathLikePlace=Newcastle%20Under%20Lyme%2C%20Staffordshire%2C%20England&q.deathLikeDate.from=1845&q.deathLikeDate.to=1875&count=50
 1 FAMS @F923@
 1 FAMC @F926@
 0 @I1714@ INDI
@@ -24789,6 +24793,7 @@
 1 NOTE Tree dates: 1781–1871
 1 NOTE A Thomas Malpas married Ann Shaw at Norton le Moors, Staffordshire, on 5 November 1798 (index). Their first child was baptised at Madeley eight months later, so this is very probably her marriage
 1 NOTE Called James's mother in the 1871 census of Madeley, when she was 90 and living in his house. In 1851 she was there with her husband Thomas. Both censuses say she was born at Madeley (indexes)
+1 NOTE Her death is in the register index as well: Anne Malpas, Newcastle-under-Lyme district, 1871, birth given as 1781. She had been a widow for seventeen years and was living in her son James's house
 1 SOUR
 2 TITL FamilySearch shared Family Tree, pedigree of Francis Kavanaugh Verling (G6VY-63J), viewed 15 Nov 2026 — compiled by other researchers, unverified
 2 NOTE https://www.familysearch.org/en/tree/pedigree/fanchart/G6VY-63J
@@ -24804,6 +24809,9 @@
 1 SOUR
 2 TITL Church baptism index, Madeley, Staffordshire, 22 July 1799: John, son of Thomas Malpas
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:N8R7-3MK
+1 SOUR
+2 TITL England and Wales, Death Registration Index: the death of Anne Malpas in the Newcastle-under-Lyme district in 1871, her birth given as 1781
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Malpas~&q.deathLikePlace=Madeley%2C%20Staffordshire%2C%20England&q.deathLikeDate.from=1820&q.deathLikeDate.to=1880&count=50
 1 FAMS @F923@
 0 @I1715@ INDI
 1 NAME William /Philips/
@@ -37009,6 +37017,7 @@
 1 NOTE Still living at Llandybie in 1911, aged 70 (index)
 1 NOTE Her death is found. Gladys Hopkins died on 6 March 1927 and probate was granted in Carmarthenshire on 25 July, to Daniel John Morgan Hopkins and Griffith Hopkins, plainly two of her sons (index). She was about 86, and had been a widow for eighteen years
 1 NOTE One of her own boys was being brought up at her father's farm: John Hopkin, 8, is in John Harries's house at Bettws in 1871 (index), entered as the grandson
+1 NOTE Her brothers and sisters are known at last. The 1851 census of Bettws puts four of them beside her: John, born about 1839, Hannah about 1843, William about 1845 and Owen about 1849
 1 SOUR
 2 TITL Ohio death certificate: William Thomas Hopkins of Weirton, West Virginia, 13 May 1948, Steubenville; born 28 May 1866, Pontarddulais, Wales; parents Thomas Hopkins and Gladys Harris; informant Archie Hopkins (image read)
 2 NOTE https://www.familysearch.org/ark:/61903/3:1:S3HY-6657-8H9
@@ -37027,6 +37036,9 @@
 1 SOUR
 2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 SOUR
+2 TITL Wales, Marriage Bonds, 1650-1900: the bond of 26 April 1837 for John Harries and Hannah Jones, ten days before the wedding
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Harries&q.givenName=John&q.spouseGivenName=Hannah&q.residencePlace=Llandilofawr%2C%20Carmarthenshire%2C%20Wales&count=20
 1 FAMC @F1450@
 1 FAMS @F1449@
 0 @I2606@ INDI
@@ -37038,7 +37050,9 @@
 1 NOTE A farmer at Betws in 1851, aged 37, born at Llandeilo, with his wife Hannah and their daughter Gwladys, 10 (index)
 1 NOTE In 1861 he was farming 65 acres at Panty, Bettws, aged 47, with his wife Hanah, 47, and two more children at home, Hanah, 18, and William, 16, both born at Bettws. Gwladys had married two years before and was gone
 1 NOTE That return gives his birthplace as Cwmamman rather than Llandeilo. The two answers are the same place told two ways, because Cwmamman was a chapelry of Llandeilo Fawr, and it matters: his wife is given the same birthplace
-1 NOTE He was still head at Bettws in 1871, aged 58, with a servant and a grandson, John Hopkin, 8, who is one of Gwladys's sons. Hanah is not in that house, so she died between the two censuses
+1 NOTE He was still head at Bettws in 1871, aged 58, a farmer, and the page read in full puts his wife Hanah there beside him at 58, with their sons William, 26, and Owen, 21, a servant, and a grandson, John Hopkin, 8, who is one of Gwladys's sons
+1 NOTE The household is fuller than the tree had it. At Bettws in 1851 he was 37, a farmer, with Hannah, 36, and five children, all born at Bettws: John 12, Gwladys 10, Hannah 8, William 6 and Owen 2, with two servants in the house
+1 NOTE The marriage of 6 May 1837 now has a second record behind it. A Welsh marriage bond was entered for a John Harries and a Hannah Jones on 26 April 1837, ten days before the wedding at Llandeilo Fawr
 1 SOUR
 2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
@@ -37048,6 +37062,9 @@
 1 SOUR
 2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 SOUR
+2 TITL Wales, Marriage Bonds, 1650-1900: the bond of 26 April 1837 for John Harries and Hannah Jones, ten days before the wedding
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Harries&q.givenName=John&q.spouseGivenName=Hannah&q.residencePlace=Llandilofawr%2C%20Carmarthenshire%2C%20Wales&count=20
 1 FAMS @F1450@
 0 @I2607@ INDI
 1 NAME Hannah //
@@ -37057,7 +37074,9 @@
 2 PLAC Betws, Carmarthenshire, Wales
 1 NOTE Wife of John Harries of Betws, born about 1815 (index)
 1 NOTE The 1861 census gives her birthplace as Cwmamman, in the parish of Llandeilo Fawr, the same place her husband came from. That is what makes the Llandeilo Fawr marriage of 6 May 1837, to a Hannah Jones, much more likely to be theirs
-1 NOTE She had died by 1871, when John was head at Bettws without her, with only a servant and a grandson in the house. No death entry has been identified for her: the Hannah Harries registered at Llandilofawr in 1869 was a child of eight
+1 NOTE The Hannah Harries whose death was registered at Llandilofawr in 1869 is not her: that one was a child of eight
+1 NOTE She was alive in 1871. The Bettws page of that year, read in full, has her as Hanah Harries, wife, 58, born at Llandilo, with her husband and their sons William and Owen, so the earlier reading that she died between 1861 and 1871 was wrong
+1 NOTE Five of her children are named in the 1851 census: John, Gwladys, Hannah, William and Owen, all born at Bettws
 1 SOUR
 2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
@@ -37067,6 +37086,9 @@
 1 SOUR
 2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 SOUR
+2 TITL Wales, Marriage Bonds, 1650-1900: the bond of 26 April 1837 for John Harries and Hannah Jones, ten days before the wedding
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Harries&q.givenName=John&q.spouseGivenName=Hannah&q.residencePlace=Llandilofawr%2C%20Carmarthenshire%2C%20Wales&count=20
 1 FAMS @F1450@
 0 @I2608@ INDI
 1 NAME Hester //
@@ -43733,9 +43755,13 @@
 2 DATE 22 JUL 1799
 1 NOTE Baptised at Madeley on 22 July 1799, son of Thomas Malpas (index)
 1 NOTE The entry does not name the mother
+1 NOTE What became of him is not known. Madeley has no marriage of a John Malpas between 1815 and 1850 and no burial of one, and the only John Malpass to marry in the Newcastle-under-Lyme district, which covers Madeley, did so in 1847, too late to be placed with any confidence. He either left the parish young or died away from it
 1 SOUR
 2 TITL Church baptism index, Madeley, Staffordshire, 22 July 1799: John, son of Thomas Malpas
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:N8R7-3MK
+1 SOUR
+2 TITL England, Staffordshire, Church Records: the marriage of Elizabeth Malpas and William Skerrett at Madeley on 27 September 1824, with banns on the 12th
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Malpas~&q.marriagePlace=Madeley%2C%20Staffordshire%2C%20England&q.marriageLikeDate.from=1815&q.marriageLikeDate.to=1850&count=50
 1 FAMC @F923@
 0 @I3032@ INDI
 1 NAME Elizabeth /Malpass/
@@ -43744,9 +43770,14 @@
 2 DATE 16 JUL 1800
 1 NOTE Baptised at Madeley on 16 July 1800, daughter of Thomas Malpas (index)
 1 NOTE The entry does not name the mother
+1 NOTE She very probably married William Skerrett at Madeley on 27 September 1824, banns read on the 12th. She was 24, and she is the only Elizabeth Malpas baptised at Madeley in that whole generation, so there is no rival for the bride
+1 NOTE After that she cannot be followed for certain. An Elizabeth Skerratt of about her age is at Wolstanton, the next parish, in 1841, but that return gives only the county for a birthplace
 1 SOUR
 2 TITL Church baptism index, Madeley, Staffordshire, 16 July 1800: Elizabeth, daughter of Thomas Malpas
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:N8R7-39K
+1 SOUR
+2 TITL England, Staffordshire, Church Records: the marriage of Elizabeth Malpas and William Skerrett at Madeley on 27 September 1824, with banns on the 12th
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Malpas~&q.marriagePlace=Madeley%2C%20Staffordshire%2C%20England&q.marriageLikeDate.from=1815&q.marriageLikeDate.to=1850&count=50
 1 FAMC @F923@
 0 @I3033@ INDI
 1 NAME Thomas /Malpass/
@@ -43755,9 +43786,14 @@
 2 DATE 27 SEP 1802
 1 NOTE Baptised at Madeley on 27 September 1802, son of Thomas Malpas (index)
 1 NOTE The entry does not name the mother
+1 NOTE He is very probably the Thomas Malpass who was a collier at Shelton in Stoke-upon-Trent. The 1851 census gives him as born at Madeley about 1803, with his wife Mary, 52, born at Crewe, and sons Thomas, George, James and William; the 1861 census has the same couple still at Shelton, he born at Madeley and she at Crewe
+1 NOTE Only two men of the name were baptised at Madeley in those years, and the other, Edward's son of 1795, was buried at Betley in 1860 aged 65, so he is not the Shelton man
 1 SOUR
 2 TITL Church baptism index, Madeley, Staffordshire, 27 September 1802: Thomas, son of Thomas Malpas
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:N8R7-Q9K
+1 SOUR
+2 TITL England and Wales censuses of 1851 and 1861: the household of Thomas Malpass, born at Madeley about 1803, at Shelton in Stoke-upon-Trent
+2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Malpas~&q.givenName=Thomas&q.birthLikePlace=Madeley%2C%20Staffordshire%2C%20England&q.birthLikeDate.from=1795&q.birthLikeDate.to=1810&count=50
 1 FAMC @F923@
 0 @I3034@ INDI
 1 NAME George /Malpass/
@@ -44967,6 +45003,71 @@
 2 TITL California Birth Index, 1905-1995: the two Verling children born in Santa Clara County to a mother surnamed Campbell
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Verling&q.fatherGivenName=Walter&q.motherSurname=Campbell&count=50
 1 FAMC @F1553@
+0 @I3102@ INDI
+1 NAME John /Harries/
+1 SEX M
+1 BIRT
+2 DATE ABT 1839
+1 NOTE Aged 12 at his father's farm in Bettws in 1851, the eldest of the five children at home
+1 NOTE He is not in the house in 1861 or 1871, so he had left or died by his early twenties
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 SOUR
+2 TITL England and Wales Census of 1861: John Harries, farmer of 65 acres at Panty, Bettws, Carmarthenshire (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M7C2-42S
+1 SOUR
+2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 FAMC @F1450@
+0 @I3103@ INDI
+1 NAME Hannah /Harries/
+1 SEX F
+1 BIRT
+2 DATE ABT 1843
+1 NOTE Aged 8 at Bettws in 1851 and 18 there in 1861, still at home with her parents
+1 NOTE She is gone from the house by 1871, so she married or left in the 1860s
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 SOUR
+2 TITL England and Wales Census of 1861: John Harries, farmer of 65 acres at Panty, Bettws, Carmarthenshire (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M7C2-42S
+1 SOUR
+2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 FAMC @F1450@
+0 @I3104@ INDI
+1 NAME William /Harries/
+1 SEX M
+1 BIRT
+2 DATE ABT 1845
+1 NOTE Aged 6 at Bettws in 1851, 16 there in 1861 and 26 there in 1871, still in his father's house
+1 NOTE He and his brother Owen were the two who stayed on the farm
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 SOUR
+2 TITL England and Wales Census of 1861: John Harries, farmer of 65 acres at Panty, Bettws, Carmarthenshire (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:M7C2-42S
+1 SOUR
+2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 FAMC @F1450@
+0 @I3105@ INDI
+1 NAME Owen /Harries/
+1 SEX M
+1 BIRT
+2 DATE ABT 1849
+1 NOTE Aged 2 at Bettws in 1851 and 21 there in 1871, in his father's house both times
+1 NOTE He is the youngest of the five children named in 1851
+1 SOUR
+2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
+1 SOUR
+2 TITL England and Wales Census of 1871: John Harries at Bettws with his grandson John Hopkin (index)
+2 NOTE https://www.familysearch.org/ark:/61903/1:1:V557-QVK
+1 FAMC @F1450@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -50680,6 +50781,10 @@
 1 HUSB @I2606@
 1 WIFE @I2607@
 1 CHIL @I2605@
+1 CHIL @I3102@
+1 CHIL @I3103@
+1 CHIL @I3104@
+1 CHIL @I3105@
 0 @F1451@ FAM
 1 HUSB @I1823@
 1 WIFE @I2609@
