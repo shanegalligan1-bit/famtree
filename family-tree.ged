@@ -37155,9 +37155,17 @@
 1 BIRT
 2 DATE ABT 1880
 1 NOTE At home at Monelty in 1901, aged 21, and not there in 1911 (index)
+1 NOTE Her birth was looked for in the civil register and is not there. Monelty lay in the Tullyvin registrar's district, in the Cootehill union, which is where her brother Michael's birth was entered in 1887. Every Catherine or Kate Brady born in the Cootehill and Cavan districts between 1876 and 1884 has been read from the register page, seventeen of them in all, and not one is a daughter of Michael Brady and Mary McEnroe. Her age of 21 in 1901 puts her birth in 1879 or 1880, and the five entries of those two years belong to families at Killashandra, Bogesby, Ginaway, Drumcrow, Lappan, Killyclare and Drumlane
+1 NOTE So her birth was either never registered or entered under a name the index does not carry. That would not be out of character for the house: her brother Michael, born 29 September 1886, was not registered until November 1887, more than a year late
 1 SOUR
 2 TITL Census of Ireland 1901 and 1911, Monelty, Larah South DED, Co. Cavan — 1901 house 4: Michael Brady 70, Mary 50, James 30, Kate 21, Michael 16; 1911 house 9: James 40, Bridget 26, Mary 68, Andrew 30, Michael 26 (index read)
 2 NOTE https://nationalarchives.ie/collections/search-the-census/
+1 SOUR
+2 TITL General Register Office, civil birth index for the Cootehill and Cavan superintendent registrars' districts, 1876 to 1884, every Catherine and Kate Brady entry read as an image
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Catherine&lastname=Brady&location=cootehill&yearStart=1876&yearEnd=1884&event-birth=1
+1 SOUR
+2 TITL General Register Office, births registered in the district of Tullyvin, union of Cootehill, 1886, entry 56, read as an image
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cibi-10601390
 1 FAMC @F779@
 0 @I2626@ INDI
 1 NAME Rose /Heal/
