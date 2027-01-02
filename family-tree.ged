@@ -41466,8 +41466,12 @@
 1 NAME Patrick /Donnelly/
 1 SEX M
 1 BIRT
-2 DATE ABT FEB 1908
+2 DATE 6 FEB 1908
+1 NOTE Born at Mullagh on 6 February 1908, registered at Granard to Francis Donnelly and a mother born Fagan. The index enters his sex as female, which both censuses correct
 1 NOTE Aged 3 at Mullagh in 1911, and 18 years and 2 months in April 1926, when he was helping on his father's farm (household form read)
+1 SOUR
+2 TITL Civil birth index, Granard district, surname Donnelly with the mother’s birth surname Fagan, 1905 to 1923: seven entries and no more, which matches the seven children living on the 1926 form
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Donnelly&mothers-surname=Fagan&location=granard&yearStart=1905&yearEnd=1923&event-birth=1
 1 SOUR
 2 TITL Census of Ireland 1911, Mullagh, Glore DED, Co. Westmeath, house 6 (index): Francis Donnelly, 39, farmer; Mary, wife, married 5 years, two children born and living; Patrick, 3; Elizabeth, 1
 2 NOTE https://api-census.nationalarchives.ie/census/query?census_year=1911&surname=Donnelly&county=Westmeath&townland=Mullagh
@@ -41528,7 +41532,7 @@
 1 NAME John /Donnelly/
 1 SEX M
 1 BIRT
-2 DATE ABT 1911
+2 DATE 15 APR 1911
 1 NOTE At home at Mullagh in April 1926, aged 15 and at school (household form read)
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
@@ -41538,7 +41542,7 @@
 1 NAME Michael /Donnelly/
 1 SEX M
 1 BIRT
-2 DATE ABT JUN 1913
+2 DATE 23 MAY 1913
 1 NOTE At home at Mullagh in April 1926, aged 12 years and 10 months and at school (household form read). He had the same name as his uncle the priest
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
@@ -41548,7 +41552,7 @@
 1 NAME Francis /Donnelly/
 1 SEX M
 1 BIRT
-2 DATE ABT JUL 1915
+2 DATE 15 JUL 1915
 1 NOTE At home at Mullagh in April 1926, aged 10 years and 9 months and at school (household form read)
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
@@ -41558,8 +41562,12 @@
 1 NAME James /Donnelly/
 1 SEX M
 1 BIRT
-2 DATE ABT FEB 1922
+2 DATE 20 FEB 1922
+1 NOTE Born at Mullagh on 20 February 1922, the youngest of the seven
 1 NOTE At home at Mullagh in April 1926, aged 4 years and 2 months (household form read)
+1 SOUR
+2 TITL Civil birth index, Granard district, surname Donnelly with the mother’s birth surname Fagan, 1905 to 1923: seven entries and no more, which matches the seven children living on the 1926 form
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Donnelly&mothers-surname=Fagan&location=granard&yearStart=1905&yearEnd=1923&event-birth=1
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Donnelly&county=Westmeath&townland=Mullagh&a_id=2309835
@@ -49882,6 +49890,22 @@
 2 TITL Baptism index: Rosanna Rudden, June 1876, Laragh — parents John Rudden and Ann Reilly
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:6KZQ-T3GN
 1 FAMC @F1629@
+0 @I3410@ INDI
+1 NAME Mary /Donnelly/
+1 SEX F
+1 BIRT
+2 DATE 20 AUG 1906
+2 PLAC Mullagh, near Coole, Co. Westmeath
+1 NOTE Born at Mullagh on 20 August 1906, the eldest of the seven children of Francis Donnelly and Mary Fagan, registered at Granard
+1 NOTE She is the seventh child the family had been looking for. The 1926 census form says the couple had seven children living, but only six were at home that April; she was then 19, and away
+1 NOTE No marriage, death or sailing of hers has been found yet under the name Donnelly
+1 SOUR
+2 TITL Civil birth index, Granard district, surname Donnelly with the mother’s birth surname Fagan, 1905 to 1923: seven entries and no more, which matches the seven children living on the 1926 form
+2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Donnelly&mothers-surname=Fagan&location=granard&yearStart=1905&yearEnd=1923&event-birth=1
+1 SOUR
+2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
+2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Donnelly&county=Westmeath&townland=Mullagh&a_id=2309835
+1 FAMC @F1504@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -55953,6 +55977,7 @@
 1 CHIL @I2836@
 1 CHIL @I2837@
 1 CHIL @I2838@
+1 CHIL @I3410@
 0 @F1505@ FAM
 1 HUSB @I2834@
 1 WIFE @I2833@
