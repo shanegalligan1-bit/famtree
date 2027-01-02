@@ -1339,6 +1339,7 @@ nav.tabs button[hidden]{display:none}nav.tabs button{white-space:nowrap}#qcount{
 .keyrow .legend{gap:4px 12px;font-size:.78rem}#legend-hint{display:none}.welcome .welcome-act #jn-open{flex:1 1 100%!important;background:var(--accent);color:var(--accent-fg);padding:11px 16px}}
 @media(max-width:380px){.shareb+.whoami select{max-width:31vw}}
 /* /VISITOR-CSS */
+@media(max-width:700px){.bigctl{left:8px;right:8px;bottom:8px;justify-content:space-between}.bigctl button{white-space:nowrap;min-height:44px;min-width:44px}.bigctl #big-lvl{display:none}}
 
 </style>
 
@@ -8182,7 +8183,7 @@ function fitLabel(t,a0,a1,r1,r2,max){const L=[...t.querySelectorAll('tspan')].ma
   const inside=(x,y)=>{const r=Math.hypot(x,y);if(r<r1+3||r>r2-3)return false;let a=Math.atan2(y,x)*D-mid;a-=360*Math.round(a/360);return Math.abs(a)<=(a1-a0)/2-3/r*D};
   const ok=(k,dx,dy)=>L.every(l=>{const y=yc+dy+(l.y-yc)*k,w=l.w*k/2,h=l.f*k*.72;return [xc+dx-w,xc+dx,xc+dx+w].every(x=>inside(x,y)&&inside(x,y-h))});
   const step=(r2-r1)/12,N=[0,1,-1,2,-2,3,-3,4,-4];for(let k=Math.max(1,max/fs);k>=.58;k-=.06)for(const i of N)for(const j of N)if(ok(k,i*step,j*step)){t.setAttribute('font-size',(fs*k).toFixed(1));L.forEach(l=>{l.s.setAttribute('x',(l.x+i*step).toFixed(1));l.s.setAttribute('y',(yc+j*step+(l.y-yc)*k).toFixed(1));if(l.s.hasAttribute('font-size'))l.s.setAttribute('font-size',(l.f*k).toFixed(1))});return}}
-function buildFan(root){if(!window.descMode&&(window.fanRings||6)>6&&pedDepth(root)>6)return buildBig(root,Math.min(window.fanRings,pedDepth(root)));leaveBig();if(window.descMode)return buildDesc(root);fanRoot=root;fan.innerHTML='';const R=540,r0=window.innerWidth<700?110:84,margin=14;const mob=window.innerWidth<700;const n=Math.min(window.fanRings||6,6,Math.max(1,pedDepth(root)));window.fanMaxN=pedDepth(root);const WT=[0,1,1,1,1,1,1].slice(0,n+1);const tot=WT.reduce((a,b)=>a+b,0);const RW=WT.map(w=>w/tot*(R-r0-margin));const rIn=g=>r0+RW.slice(1,g).reduce((a,b)=>a+b,0);const rw0=(R-r0-margin)/n;
+function buildFan(root){if(!window.descMode&&Math.min(window.fanRings||6,pedDepth(root))>(window.innerWidth<700?4:6))return buildBig(root,Math.min(window.fanRings,pedDepth(root)));leaveBig();if(window.descMode)return buildDesc(root);fanRoot=root;fan.innerHTML='';const R=540,r0=window.innerWidth<700?110:84,margin=14;const mob=window.innerWidth<700;const n=Math.min(window.fanRings||6,6,Math.max(1,pedDepth(root)));window.fanMaxN=pedDepth(root);const WT=[0,1,1,1,1,1,1].slice(0,n+1);const tot=WT.reduce((a,b)=>a+b,0);const RW=WT.map(w=>w/tot*(R-r0-margin));const rIn=g=>r0+RW.slice(1,g).reduce((a,b)=>a+b,0);const rw0=(R-r0-margin)/n;
   const rad=d=>d*Math.PI/180;const few=mob&&n<=4;const FU=few?(n<=3?25:21):mob?13:11.5;const FS=[0,FU,FU,FU,FU,FU,FU];const GAP=mob?3.2:2.6; // degrees either side of the top seam, where the generation labels sit
   const g=el('g',{});fan.appendChild(g);
   function wedge(id,gen,a0,a1,side){const p=P[id];const r1=rIn(gen),r2=r1+RW[gen],rw=RW[gen];const w=el('g',{class:'wedge node '+p.st+' '+side+(id===myPerson?' me':''),'data-id':id,tabindex:0,role:'button','aria-label':p.n});
@@ -8242,7 +8243,7 @@ function buildBig(root,n){
   let reps=0;
   // rings with few people hold names along the ring and can be thin; crowded rings hold names along the radius
   const along=[];for(let i=1;i<=n;i++)along[i]=i<=3||(i>6&&cnt[i]<=6);
-  const r0=84,rs=[0,r0];for(let i=1;i<=n;i++)rs[i+1]=rs[i]+(i<=3?66:along[i]?44:136);
+  const sm=window.innerWidth<700&&n<=6,r0=sm?58:84,rs=[0,r0];for(let i=1;i<=n;i++)rs[i+1]=rs[i]+(i<=3?(sm?50:66):along[i]?44:136);
   const G=2.8*Math.PI/180,mid=i=>(rs[i]+rs[i+1])/2;
   let memo;const need=(id,gen,key)=>{const home=first.get(id)===key,k=id+'|'+gen+'|'+home;if(memo.has(k))return memo.get(k);const own=(along[gen]?(gen===1?96:gen===2?142:158):17)/mid(gen);const v=gen<n&&home?Math.max(own,kids(id).reduce((a,q)=>a+need(q,gen+1,key+'/'+q),0)):own;memo.set(k,v);return v};
   const top=kids(root),room=2*Math.PI-2*G;let tot;
@@ -8265,10 +8266,10 @@ function buildBig(root,n){
   split(top,1,-Math.PI/2+G,1.5*Math.PI-G,'');
   const ringName=i=>['','Parents','Grandparents','Great-grand'][i]||(i-2)+'× great';
   for(let i=1;i<=n;i++)fan.appendChild(el('text',{transform:`translate(0 ${(-mid(i)).toFixed(1)}) rotate(-90)`,class:'fanlab','text-anchor':'middle','font-size':i<=3?9.5:along[i]?8.5:12},ringName(i)));
-  const rp=P[root],c=el('g',{class:'fancore node '+rp.st+(root===myPerson?' me':''),'data-id':root});c.appendChild(el('circle',{cx:0,cy:0,r:r0-6}));const parts=shortName(rp.n).split(' '),ln=parts.pop();c.appendChild(el('text',{x:0,y:-5,'font-size':15},parts.join(' ')));c.appendChild(el('text',{x:0,y:13,'font-size':15},ln));const yr=yearsOf(rp);if(yr)c.appendChild(el('text',{x:0,y:30,class:'yr','font-size':10.5},yr));c.addEventListener('click',()=>{if(!big.drag)select(root,'tree')});fan.appendChild(c);
+  const rp=P[root],c=el('g',{class:'fancore node '+rp.st+(root===myPerson?' me':''),'data-id':root});c.appendChild(el('circle',{cx:0,cy:0,r:r0-6}));const parts=shortName(rp.n).split(' '),ln=parts.pop();c.appendChild(el('text',{x:0,y:-5,'font-size':sm?13:15},parts.join(' ')));c.appendChild(el('text',{x:0,y:13,'font-size':sm?13:15},ln));const yr=yearsOf(rp);if(yr)c.appendChild(el('text',{x:0,y:30,class:'yr','font-size':10.5},yr));c.addEventListener('click',()=>{if(!big.drag)select(root,'tree')});fan.appendChild(c);
   fan.setAttribute('viewBox',`${-R} ${-R} ${2*R} ${2*R}`);document.body.classList.add('bigfan');big={n,size:2*R,z:same?same.z:1,drag:false,reps};
   if(same){bigZoom(same.z);fwrap.scrollLeft=same.l;fwrap.scrollTop=same.t}else bigZoom(1,false);
-  fanCrumb();if(window.updRings)updRings();try{mmRefresh()}catch(e){}}
+  fanCrumb();{const h=document.getElementById('crumb');if(window.innerWidth<700&&!same&&(h.hidden||h.classList.contains('soft'))){document.getElementById('taphint').hidden=true;h.hidden=false;h.classList.add('soft');h.textContent='Drag to follow any line further back.';fwrap.addEventListener('pointerdown',()=>{if(big&&h.classList.contains('soft'))h.hidden=true},{once:true})}}if(window.updRings)updRings();try{mmRefresh()}catch(e){}}
 { // drag to move with a mouse; touch uses the browser's own scrolling
   let d=null;fwrap.addEventListener('pointerdown',e=>{if(!big)return;big.drag=false;if(e.pointerType==='mouse'&&e.button===0&&e.target!==fwrap)d={x:e.clientX,y:e.clientY,l:fwrap.scrollLeft,t:fwrap.scrollTop}});
   window.addEventListener('pointermove',e=>{if(!d||!big)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dx)+Math.abs(dy)>5){big.drag=true;hideTip()}if(big.drag){fwrap.scrollLeft=d.l-dx;fwrap.scrollTop=d.t-dy}});window.addEventListener('pointerup',()=>{d=null});
