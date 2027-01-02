@@ -37634,6 +37634,8 @@
 1 BIRT
 2 DATE ABT 1814
 2 PLAC Llandeilo
+1 DEAT
+2 DATE 23 MAR 1880
 1 NOTE A farmer at Betws in 1851, aged 37, born at Llandeilo, with his wife Hannah and their daughter Gwladys, 10 (index)
 1 NOTE In 1861 he was farming 65 acres at Panty, Bettws, aged 47, with his wife Hanah, 47, and two more children at home, Hanah, 18, and William, 16, both born at Bettws. Gwladys had married two years before and was gone
 1 NOTE That return gives his birthplace as Cwmamman rather than Llandeilo. The two answers are the same place told two ways, because Cwmamman was a chapelry of Llandeilo Fawr, and it matters: his wife is given the same birthplace
@@ -37642,6 +37644,9 @@
 1 NOTE The marriage of 6 May 1837 now has a second record behind it. A Welsh marriage bond was entered for a John Harries and a Hannah Jones on 26 April 1837, ten days before the wedding at Llandeilo Fawr
 1 NOTE The two rival baptisms have now been looked at properly, and neither one will do. Findmypast's index of the Carmarthenshire baptisms holds only one John born to a William at Llandeilo Fawr in those years, the entry of 28 November 1814, and its register page was read: John, son of William and Margaret Harries, abode Llandilo Town, the father's trade parish clerk, baptised by David Prothero, vicar. Our John was a farmer who gave Cwmamman for his birthplace in two censuses, and Llandilo town is not Cwmamman.
 1 NOTE The other candidate turns out not to exist as it was described. The 1812 baptism said to be of a John to a William Harris and an Ann is indexed here as John Harris, 1812, son of David and Sarah. So between 1805 and 1830 the parish register holds no baptism that fits him, and his own entry is either in the Cwmamman part of the books that this index does not carry, or under a spelling that no search has caught.
+1 NOTE His death is found. John Harries, aged 66, was buried at Y Betws on 23 March 1880, page 79 of the burial register, and his is the only John Harries burial in that parish in the whole Carmarthenshire set. An age of 66 in March 1880 means he was born in 1813 or 1814, which is what the censuses of 1851 and 1861 said.
+1 NOTE That settles which of the two baptisms is his, as far as it can be settled. Of the two John Harrieses baptised at Llandeilo Fawr in the right years, the one of 28 November 1814, son of William Harries and Margaret, fits; the one of 10 December 1812, son of William Harris and Ann, would have made him 67 or 68 at his burial and 38 in 1851 rather than 37. Still a probability, since ages of that date can be a year or two out, but the weight is now all on one side.
+1 NOTE He was found only because the burial index was searched under Harri, which catches Harries, Harris and Harry together. A search under Harries alone had been the reason his death was thought untraceable.
 1 SOUR
 2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
@@ -37657,6 +37662,9 @@
 1 SOUR
 2 TITL Findmypast, Carmarthenshire Baptisms, Llandeilo Fawr: every John Harries, Harris and Harry, with the 1814 register page read
 2 NOTE https://www.findmypast.co.uk/search/results?datasetname=carmarthenshire+baptisms&lastname=harr*&firstname=john&place=llandeilo+fawr
+1 SOUR
+2 TITL Carmarthenshire Burials: John Harries, aged 66, buried at Y Betws on 23 March 1880, page 79 of the burial register; the only John Harries burial in that parish in the whole record set (transcript read)
+2 NOTE https://www.findmypast.co.uk/transcript?id=GBPRS%2FD%2F870021415%2F1
 1 FAMS @F1450@
 0 @I2607@ INDI
 1 NAME Hannah //
@@ -37664,11 +37672,15 @@
 1 BIRT
 2 DATE ABT 1815
 2 PLAC Betws, Carmarthenshire, Wales
+1 DEAT
+2 DATE 22 JAN 1881
 1 NOTE Wife of John Harries of Betws, born about 1815 (index)
 1 NOTE The 1861 census gives her birthplace as Cwmamman, in the parish of Llandeilo Fawr, the same place her husband came from. That is what makes the Llandeilo Fawr marriage of 6 May 1837, to a Hannah Jones, much more likely to be theirs
 1 NOTE The Hannah Harries whose death was registered at Llandilofawr in 1869 is not her: that one was a child of eight
 1 NOTE She was alive in 1871. The Bettws page of that year, read in full, has her as Hanah Harries, wife, 58, born at Llandilo, with her husband and their sons William and Owen, so the earlier reading that she died between 1861 and 1871 was wrong
 1 NOTE Five of her children are named in the 1851 census: John, Gwladys, Hannah, William and Owen, all born at Bettws
+1 NOTE Her death is found, ten months after her husband's. Hannah Harries, aged 67, was buried at Y Betws on 22 January 1881, page 80 of the burial register, and hers is the only Hannah Harries burial in that parish in the whole Carmarthenshire set. An age of 67 in January 1881 means she was born in 1813 or 1814, which fits the 47 she gave in 1861 and the 58 in 1871.
+1 NOTE So the search for her death after 1871 is over, and the pair of them lie at Y Betws, where their children were christened.
 1 SOUR
 2 TITL 1851 census index, Betws, Carmarthenshire: John Harries, 37, farmer, wife Hannah, and daughter Gwladys, 10
 2 NOTE https://www.familysearch.org/ark:/61903/1:1:SGZ3-KBL
@@ -37681,6 +37693,9 @@
 1 SOUR
 2 TITL Wales, Marriage Bonds, 1650-1900: the bond of 26 April 1837 for John Harries and Hannah Jones, ten days before the wedding
 2 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Harries&q.givenName=John&q.spouseGivenName=Hannah&q.residencePlace=Llandilofawr%2C%20Carmarthenshire%2C%20Wales&count=20
+1 SOUR
+2 TITL Carmarthenshire Burials: Hannah Harries, aged 67, buried at Y Betws on 22 January 1881, page 80 of the burial register; the only Hannah Harries burial in that parish in the whole record set (transcript read)
+2 NOTE https://www.findmypast.co.uk/transcript?id=GBPRS%2FD%2F870021420%2F1
 1 FAMS @F1450@
 0 @I2608@ INDI
 1 NAME Hester //
@@ -48636,12 +48651,17 @@
 1 NOTE Named in the Betws baptism register of 20 February 1831 as the mother of Thomas, base son of Thomas Hopkin by Anne Hopkin, of Bodiste-uchaf
 1 NOTE She and Thomas Hopkin were not married, and the boy was brought up by Anthony and Anne Howells of Llandybie. Anne Howells was born Anne Hopkin of Betws and married at Betws in 1812, so Anne the mother was very probably her sister or her niece
 1 NOTE Nothing else is known of her yet. Betws baptisms have a gap of about 1779 to 1806, which is where her own would fall
+1 NOTE Her own baptism cannot be settled, but the field is now narrow. In the whole Carmarthenshire index there are eight Anne Hopkin baptisms at Y Betws, and of those only two could belong to a woman bearing a child in February 1831: 5 April 1807 and 1812, both daughters of a John Hopkin and an Anne. So if she was christened in her own parish she was a daughter of that couple. The Betws registers before 1813 give no abode, so the two cannot be told apart.
+1 NOTE She had gone from Betws by 1841. The only grown Ann Hopkin in the parish in that census is a woman of 35 at Penemewidd, living with a William Hopkin of 55 and no child in the house, which does not fit. Nor is she among the Betws burials: of the ten Anne Hopkin burials there, those between 1831 and 1841 are a woman of about 55 in 1834, a woman of about 58 in 1839 and two small children. So she left the parish, as the boy's father did.
 1 SOUR
 2 TITL Carmarthenshire Baptisms, Y Betws parish register, page 32, entry 253: on 20 February 1831 Thomas, base son of Thomas Hopkin by Anne Hopkin, of Bodiste-uchaf, farmer, baptised by John Williams (transcript and register image read)
 2 NOTE https://www.findmypast.co.uk/transcript?id=GBPRS%2FB%2F871075690%2F1
 1 SOUR
 2 TITL Carmarthenshire Marriages and Banns: Anthony Howell of Llandybie married Anne Hopkin of Betws at Betws on 10 December 1812; witnesses Thomas Evans and William Hopkin (transcript read)
 2 NOTE https://www.findmypast.co.uk/transcript?id=GBPRS%2FM%2FWAL537252%2F1
+1 SOUR
+2 TITL 1841 census of Bettws, Carmarthenshire, Llandilofawr registration district: all 27 people surnamed Hopkin or Hopkins in the parish were listed, and not one is a Thomas
+2 NOTE https://www.findmypast.co.uk/search/results?datasetname=1841+england%2C+wales+%26+scotland+census&lastname=hopkin*&parish=bettws&county=carmarthenshire
 1 FAMS @F1574@
 0 @F1@ FAM
 1 HUSB @I1479@
