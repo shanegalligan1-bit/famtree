@@ -41469,6 +41469,8 @@
 2 DATE 6 FEB 1908
 1 NOTE Born at Mullagh on 6 February 1908, registered at Granard to Francis Donnelly and a mother born Fagan. The index enters his sex as female, which both censuses correct
 1 NOTE Aged 3 at Mullagh in 1911, and 18 years and 2 months in April 1926, when he was helping on his father's farm (household form read)
+1 NOTE He stayed on the land. He married Eileen Frances Gilsenan at St Mary's, Streete, on 28 July 1948, and the register gives him as Patrick Joseph Donnelly, bachelor, farmer, of Mullagh, Coole, Co. Westmeath, son of Francis Donnelly, farmer (register page read)
+1 NOTE One of the two witnesses was a James Donnelly, very probably his youngest brother, who was 26
 1 SOUR
 2 TITL Civil birth index, Granard district, surname Donnelly with the mother’s birth surname Fagan, 1905 to 1923: seven entries and no more, which matches the seven children living on the 1926 form
 2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Donnelly&mothers-surname=Fagan&location=granard&yearStart=1905&yearEnd=1923&event-birth=1
@@ -41478,7 +41480,11 @@
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Donnelly&county=Westmeath&townland=Mullagh&a_id=2309835
+1 SOUR
+2 TITL Civil marriage register, Coole district, 28 July 1948, image read: Patrick Joseph Donnelly, farmer of Mullagh, father Francis Donnelly, and Eileen Frances Gilsenan of Float, father William Gilsenan, at Streete
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1029912
 1 FAMC @F1504@
+1 FAMS @F1638@
 0 @I2833@ INDI
 1 NAME Elizabeth /Donnelly/
 1 SEX F
@@ -41565,12 +41571,16 @@
 2 DATE 20 FEB 1922
 1 NOTE Born at Mullagh on 20 February 1922, the youngest of the seven
 1 NOTE At home at Mullagh in April 1926, aged 4 years and 2 months (household form read)
+1 NOTE A James Donnelly was a witness at his brother Patrick's marriage at Streete on 28 July 1948. He is the likeliest of the name, though the register says nothing of the witness beyond it (register page read)
 1 SOUR
 2 TITL Civil birth index, Granard district, surname Donnelly with the mother’s birth surname Fagan, 1905 to 1923: seven entries and no more, which matches the seven children living on the 1926 form
 2 NOTE https://www.irishgenealogy.ie/search/?church-or-civil=civil&lastname=Donnelly&mothers-surname=Fagan&location=granard&yearStart=1905&yearEnd=1923&event-birth=1
 1 SOUR
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Donnelly&county=Westmeath&townland=Mullagh&a_id=2309835
+1 SOUR
+2 TITL Civil marriage register, Coole district, 28 July 1948, image read: Patrick Joseph Donnelly, farmer of Mullagh, father Francis Donnelly, and Eileen Frances Gilsenan of Float, father William Gilsenan, at Streete
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1029912
 1 FAMC @F1504@
 0 @I2839@ INDI
 1 NAME Mary /Walsh/
@@ -49906,6 +49916,18 @@
 2 TITL Census of Ireland 1926, Mullagh, Co. Westmeath, household Form A read from the image: Francis Donnelly, head, 53, farmer of 26½ statute acres, born at Mullagh; Mary, wife, 44, born at Derrycrave, married 20 years 6 months, 7 children living; Patrick, 18 years 2 months; Lizzie, 16 years 10 months; John, 15; Michael, 12 years 10 months; Francis, 10 years 9 months; James, 4 years 2 months, all born at Mullagh
 2 NOTE https://nationalarchives.ie/collections/search-the-1926-census/census-record/#surname=Donnelly&county=Westmeath&townland=Mullagh&a_id=2309835
 1 FAMC @F1504@
+0 @I3411@ INDI
+1 NAME Eileen Frances /Gilsenan/
+1 SEX F
+1 BIRT
+2 PLAC Float, Co. Westmeath; then Mullagh, near Coole
+1 NOTE She married Patrick Joseph Donnelly of Mullagh at St Mary's, Streete, on 28 July 1948. The register gives her as Eileen Frances Gilsenan, spinster, of Float, Co. Westmeath, daughter of William Gilsenan (register page read)
+1 NOTE She was of full age, so born in 1927 or before
+1 NOTE Whether her Gilsenans are the Coole Gilsenans of this tree is not settled: her father is a William, and the Coole house was Michael's. It is the second marriage between the two names in two generations
+1 SOUR
+2 TITL Civil marriage register, Coole district, 28 July 1948, image read: Patrick Joseph Donnelly, farmer of Mullagh, father Francis Donnelly, and Eileen Frances Gilsenan of Float, father William Gilsenan, at Streete
+2 NOTE https://www.irishgenealogy.ie/view?record_id=cima-1029912
+1 FAMS @F1638@
 0 @F1@ FAM
 1 HUSB @I1479@
 1 WIFE @I1482@
@@ -56618,4 +56640,7 @@
 0 @F1637@ FAM
 1 HUSB @I3379@
 1 WIFE @I3380@
+0 @F1638@ FAM
+1 HUSB @I2832@
+1 WIFE @I3411@
 0 TRLR
